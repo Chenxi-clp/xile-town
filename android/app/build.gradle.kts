@@ -12,7 +12,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.xile.town"
+        applicationId = "com.xile.town.open"
         minSdk = 26
         targetSdk = 35
         versionCode = 13

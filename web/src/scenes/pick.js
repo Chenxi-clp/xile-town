@@ -58,7 +58,7 @@ export function pickScreen() {
   el.append(
     h('h1', '喜乐小镇'),
     kids,
-    h('button', { class: 'big-btn ghost both', onClick: () => enter('both', 'common:c03') }, '姐姐和弟弟一起玩'),
+    h('button', { class: 'big-btn ghost both', onClick: () => enter('both', 'common:c03') }, '一起玩'),
     h('div', { class: 'buddies' }, character('yuanyuan', { size: '8rem' })),
     h('div', { class: 'buddies buddies-r' }, character('tuantuan', { size: '8rem' })),
   )

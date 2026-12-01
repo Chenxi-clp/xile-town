@@ -8,6 +8,14 @@
 
 <p align="center"><img src="docs/images/town.jpg" width="820" alt="小镇首页：一条水墨小街，节气花园、爷爷奶奶的小店、节日庙会、诗词小船、成语剧场"></p>
 
+## 下载试玩
+
+**[⬇ 下载安卓安装包（1.8.2，约 300MB）](https://github.com/Chenxi-clp/xile-town/releases/latest/download/xile-town-1.8.2.apk)**　　[所有版本](https://github.com/Chenxi-clp/xile-town/releases)
+
+- 安卓手机或平板都能用，横屏玩。安装时手机会问"是否允许安装未知来源的应用"，选允许。
+- 全部内容装在安装包里，装好后不用联网。
+- 打开后有两个示例孩子"大宝"和"小宝"，点一个进小镇；也可以选"一起玩"。
+
 ## 一眼看全
 
 | | |
@@ -144,6 +152,6 @@ npm run dev
 ## 说明
 
 - 公开版里，孩子的名字换成了"大宝""小宝"，生日等隐私信息已经去掉。
-- 配音和安装包没有放进仓库。
+- 仓库里没有放配音文件；完整配音在安装包里。
 - 字体用的是霞鹜文楷（SIL Open Font License 1.1）。
 - 这个仓库是个人作品展示，保留所有权利。

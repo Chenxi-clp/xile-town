@@ -1,12 +1,12 @@
 # 依赖和构建产物
-web/node_modules/
+web/node_modules
 web/dist/
 android/app/build/
 android/.gradle/
 android/out/
 android/app/src/main/assets/
-tools/.venv/
-tools/.audio_cache/
+tools/.venv
+tools/.audio_cache
 __pycache__/
 .DS_Store
 
@@ -24,3 +24,4 @@ android/local.properties
 *.jks
 *.keystore
 *.apk
+android/.kotlin/
