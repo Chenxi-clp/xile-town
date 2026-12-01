@@ -1,0 +1,967 @@
+{
+ "id": "story-libingxiudujiangyan",
+ "title": "李冰修都江堰",
+ "season": "夏",
+ "cover": {
+  "art": "dam",
+  "bg": "#dde9ee"
+ },
+ "links": [
+  "story-lichunjianzhaozhouqiao",
+  "story-zhougongceying"
+ ],
+ "titleLine": [
+  "旁白",
+  "李冰修都江堰",
+  {
+   "py": "lǐ bīng xiū dū jiāng yàn"
+  }
+ ],
+ "stamp": "都江堰",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "peaks",
+      "x": 700,
+      "y": 540,
+      "s": 1.6,
+      "id": "pk"
+     },
+     {
+      "art": "sailboat",
+      "x": 1100,
+      "y": 560,
+      "s": 0.8,
+      "id": "bt"
+     },
+     {
+      "art": "rice",
+      "x": 300,
+      "y": 640,
+      "s": 1,
+      "id": "rc",
+      "arg": false
+     },
+     {
+      "art": "man",
+      "x": 1350,
+      "y": 650,
+      "s": 1,
+      "id": "lb",
+      "arg": "#3d6fa5"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "两千多年前，四川有一条大江，叫岷江。",
+     {
+      "do": [
+       {
+        "id": "bt",
+        "act": "swing"
+       }
+      ],
+      "py": "liǎng qiān duō nián qián sì chuān yǒu yī tiáo dà jiāng jiào mín jiāng"
+     }
+    ],
+    [
+     "旁白",
+     "夏天雨水多，江水又急又大，会冲到田里。",
+     {
+      "do": [
+       {
+        "id": "pk",
+        "act": "glow"
+       }
+      ],
+      "py": "xià tiān yǔ shuǐ duō jiāng shuǐ yòu jí yòu dà huì chōng dào tián lǐ"
+     }
+    ],
+    [
+     "旁白",
+     "到了没有雨的时候，田里又缺水。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "rc",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pk",
+     "line": [
+      "旁白",
+      "山上的雪水雨水，都流进了岷江。",
+      {
+       "py": "shān shàng de xuě shuǐ yǔ shuǐ dōu liú jìn le mín jiāng"
+      }
+     ],
+     "do": [
+      {
+       "id": "pk",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "bt",
+     "line": [
+      "旁白",
+      "江里有小船。"
+     ],
+     "do": [
+      {
+       "id": "bt",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "江水好大呀！",
+      {
+       "py": "jiāng shuǐ hǎo dà ya"
+      }
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "man",
+      "x": 700,
+      "y": 650,
+      "s": 1,
+      "id": "lb",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "scroll",
+      "x": 450,
+      "y": 650,
+      "s": 0.8,
+      "id": "sr"
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "art": "boat",
+      "x": 1350,
+      "y": 545,
+      "s": 0.7,
+      "id": "bt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "后来，有一位太守，叫李冰，来管这个地方。",
+     {
+      "do": [
+       {
+        "id": "lb",
+        "act": "bounce"
+       }
+      ],
+      "py": "hòu lái yǒu yī wèi tài shǒu jiào lǐ bīng lái guǎn zhè ge dì fāng"
+     }
+    ],
+    [
+     "旁白",
+     "他和大家一起想办法，不把水堵起来。",
+     {
+      "do": [
+       {
+        "id": "sr",
+        "act": "glow"
+       }
+      ],
+      "py": "tā hé dà jiā yì qǐ xiǎng bàn fǎ bù bǎ shuǐ dǔ qǐ lái"
+     }
+    ],
+    [
+     "旁白",
+     "他们要把水引到该去的地方。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "tā men yào bǎ shuǐ yǐn dào gāi qù de dì fāng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lb",
+     "line": [
+      "旁白",
+      "这位是李冰。",
+      {
+       "py": "zhè wèi shì lǐ bīng"
+      }
+     ],
+     "do": [
+      {
+       "id": "lb",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "sr",
+     "line": [
+      "旁白",
+      "先看地图，想办法。",
+      {
+       "py": "xiān kàn dì tú xiǎng bàn fǎ"
+      }
+     ],
+     "do": [
+      {
+       "id": "sr",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "堵住不行吗？",
+      {
+       "py": "dǔ zhù bù xíng ma"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "dam",
+      "x": 800,
+      "y": 560,
+      "s": 1.4,
+      "id": "dm",
+      "hidden": true
+     },
+     {
+      "art": "stone",
+      "x": 420,
+      "y": 640,
+      "s": 0.8,
+      "id": "sn"
+     },
+     {
+      "art": "man",
+      "x": 1300,
+      "y": 650,
+      "s": 1,
+      "id": "lb",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "boat",
+      "x": 1000,
+      "y": 545,
+      "s": 0.7,
+      "id": "bt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1500,
+      "y": 660,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他们在江中间，修了一道长长的分水堤。",
+     {
+      "do": [
+       {
+        "id": "dm",
+        "act": "show"
+       }
+      ],
+      "py": "tā men zài jiāng zhōng jiān xiū le yī dào cháng cháng de fēn shuǐ dī"
+     }
+    ],
+    [
+     "旁白",
+     "江水被分成两股，一股走大路，一股去田里。",
+     {
+      "do": [
+       {
+        "id": "bt",
+        "act": "swing"
+       }
+      ],
+      "py": "jiāng shuǐ bèi fēn chéng liǎng gǔ yī gǔ zǒu dà lù yī gǔ qù tián lǐ"
+     }
+    ],
+    [
+     "旁白",
+     "山边还凿开一个口子，让水慢慢流进来。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sn",
+        "act": "shake"
+       }
+      ],
+      "py": "shān biān hái záo kāi yí gè kǒu zi ràng shuǐ màn màn liú jìn lái"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dm",
+     "line": [
+      "旁白",
+      "这道堤，把江水分成了两股。",
+      {
+       "py": "zhè dào dī bǎ jiāng shuǐ fēn chéng le liǎng gǔ"
+      }
+     ],
+     "do": [
+      {
+       "id": "dm",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "sn",
+     "line": [
+      "旁白",
+      "山边的石头，被凿开了一个口。"
+     ],
+     "do": [
+      {
+       "id": "sn",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "水乖乖地分开啦！",
+      {
+       "py": "shuǐ guāi guāi de fēn kāi la"
+      }
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "rice",
+      "x": 400,
+      "y": 640,
+      "s": 1,
+      "id": "rc1",
+      "arg": true
+     },
+     {
+      "art": "rice",
+      "x": 560,
+      "y": 640,
+      "s": 1,
+      "id": "rc2",
+      "arg": true
+     },
+     {
+      "art": "rice",
+      "x": 720,
+      "y": 640,
+      "s": 1,
+      "id": "rc3",
+      "arg": true
+     },
+     {
+      "art": "waterwheel",
+      "x": 1150,
+      "y": 620,
+      "s": 1,
+      "id": "ww"
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "char": "tuantuan",
+      "x": 900,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "从此，田里不怕水多，也不怕水少。",
+     {
+      "do": [
+       {
+        "id": "rc1",
+        "act": "grow"
+       },
+       {
+        "id": "rc2",
+        "act": "grow"
+       },
+       {
+        "id": "rc3",
+        "act": "grow"
+       }
+      ],
+      "py": "cóng cǐ tián lǐ bù pà shuǐ duō yě bù pà shuǐ shǎo"
+     }
+    ],
+    [
+     "旁白",
+     "成都平原，变成了粮食满仓的好地方。",
+     {
+      "do": [
+       {
+        "id": "ww",
+        "act": "spin"
+       }
+      ],
+      "py": "chéng dū píng yuán biàn chéng le liáng shí mǎn cāng de hǎo dì fāng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "两千多年了，都江堰，到今天还在用。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "liǎng qiān duō nián le dū jiāng yàn dào jīn tiān hái zài yòng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ww",
+     "line": [
+      "旁白",
+      "水车，也靠流水转起来。"
+     ],
+     "do": [
+      {
+       "id": "ww",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "rc2",
+     "line": [
+      "旁白",
+      "稻子，喝饱了水。"
+     ],
+     "do": [
+      {
+       "id": "rc2",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "不堵水，而是引水，真聪明。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "大堤、小船、大山，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "dam",
+      "x": 800,
+      "y": 560,
+      "s": 1.4,
+      "id": "a"
+     },
+     {
+      "art": "boat",
+      "x": 420,
+      "y": 545,
+      "s": 0.8,
+      "id": "b"
+     },
+     {
+      "art": "peaks",
+      "x": 1150,
+      "y": 540,
+      "s": 1.2,
+      "id": "c"
+     },
+     {
+      "art": "rice",
+      "x": 1400,
+      "y": 640,
+      "s": 1,
+      "id": "e",
+      "arg": true
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "一道长长的大堤。",
+      {
+       "py": "yī dào cháng cháng de dà dī"
+      }
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "小船摇啊摇。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "大山，高高的。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "稻子熟了。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "李冰是怎么治水的？排一排！",
+     {
+      "py": "lǐ bīng shì zěn me zhì shuǐ de pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "peaks",
+      "line": [
+       "旁白",
+       "江水又急又大，会冲到田里。",
+       {
+        "py": "jiāng shuǐ yòu jí yòu dà huì chōng dào tián lǐ"
+       }
+      ]
+     },
+     {
+      "art": "dam",
+      "line": [
+       "旁白",
+       "修一道堤，把水分成两股。",
+       {
+        "py": "xiū yī dào dī bǎ shuǐ fēn chéng liǎng gǔ"
+       }
+      ]
+     },
+     {
+      "art": "rice",
+      "arg": true,
+      "line": [
+       "旁白",
+       "田里有了水，稻子长得好。",
+       {
+        "py": "tián lǐ yǒu le shuǐ dào zi zhǎng de hǎo"
+       }
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "不堵水，引着水走，真聪明！",
+     {
+      "py": "bù dǔ shuǐ yǐn zhe shuǐ zǒu zhēn cōng míng"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "李冰是把水堵住，还是把水引走？",
+       {
+        "py": "lǐ bīng shì bǎ shuǐ dǔ zhù hái shì bǎ shuǐ yǐn zǒu"
+       }
+      ],
+      "opts": [
+       {
+        "text": "引走",
+        "ok": true
+       },
+       {
+        "text": "堵住"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "引走。让水去该去的地方。",
+       {
+        "py": "yǐn zǒu ràng shuǐ qù gāi qù de dì fāng"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "都江堰在哪个省？",
+      {
+       "py": "dū jiāng yàn zài nǎ ge shěng"
+      }
+     ],
+     "opts": [
+      {
+       "text": "四川",
+       "ok": true
+      },
+      {
+       "text": "江西"
+      },
+      {
+       "text": "北京"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "在四川，岷江上。",
+      {
+       "py": "zài sì chuān mín jiāng shàng"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "李冰修都江堰，故事记在哪本书里？",
+      {
+       "py": "lǐ bīng xiū dū jiāng yàn gù shì jì zài nǎ běn shū lǐ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "史记",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "西游记"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《史记》里的《河渠书》，记着这件事。",
+      {
+       "py": "shǐ jì lǐ de hé qú shū jì zhe zhè jiàn shì"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "分水堤把江水分成了几股？",
+      {
+       "py": "fēn shuǐ dī bǎ jiāng shuǐ fēn chéng le jǐ gǔ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "两股",
+       "ok": true
+      },
+      {
+       "text": "三股"
+      },
+      {
+       "text": "一股"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "分成两股，一股走大路，一股去田里。",
+      {
+       "py": "fēn chéng liǎng gǔ yī gǔ zǒu dà lù yī gǔ qù tián lǐ"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么堵水不好，要引水？",
+    {
+     "py": "wèi shén me dǔ shuǐ bù hǎo yào yǐn shuǐ"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "dam",
+      "x": 800,
+      "y": 560,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "水总是往低的地方流，很有力气。",
+     {
+      "py": "shuǐ zǒng shì wǎng dī de dì fāng liú hěn yǒu lì qì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "把水堵住，水越积越多，会冲破大堤。",
+     {
+      "py": "bǎ shuǐ dǔ zhù shuǐ yuè jī yuè duō huì chōng pò dà dī"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "给水修一条路，它就乖乖地走了。",
+     {
+      "py": "gěi shuǐ xiū yī tiáo lù tā jiù guāi guāi de zǒu le"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "都江堰是怎么管住大水的？",
+    {
+     "py": "dū jiāng yàn shì zěn me guǎn zhù dà shuǐ de"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "dam",
+      "x": 800,
+      "y": 560,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "分水堤像鱼的嘴巴，把江水一分为二。",
+     {
+      "py": "fēn shuǐ dī xiàng yú de zuǐ bā bǎ jiāng shuǐ yī fēn wéi èr"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "水大的时候，多余的水从另一边的大路流走了。"
+    ],
+    [
+     "乌龟爷爷",
+     "山边凿开的口子比较窄，像瓶口，只让合适的水流进田里。"
+    ],
+    [
+     "乌龟爷爷",
+     "水里的沙石，也会被冲到外面去，不会堵住水路。",
+     {
+      "py": "shuǐ lǐ de shā shí yě huì bèi chōng dào wài miàn qù bú huì dǔ zhù shuǐ lù"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来玩一玩水怎么走！"
+  ],
+  "text": "在大盆或沙坑里堆一堆沙，用手挖几条小沟，从高处倒一杯水，看水怎么顺着沟流。再试试用沙堵住沟，水会怎么样。让孩子自己想办法让水流到“小田地”里。",
+  "safety": "玩水时大人全程在旁；盆里水不要太深；玩完擦干地面防滑；沙子别入口、别进眼睛。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

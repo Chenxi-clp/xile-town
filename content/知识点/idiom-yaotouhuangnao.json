@@ -1,0 +1,698 @@
+{
+ "id": "idiom-yaotouhuangnao",
+ "module": "idiom",
+ "title": "摇头晃脑",
+ "group": "颜色",
+ "cover": {
+  "art": "student",
+  "bg": "#f0e6d0"
+ },
+ "links": [
+  "idiom-shouwuzudao",
+  "poem-yonge"
+ ],
+ "titleLine": [
+  "旁白",
+  "摇头晃脑"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "academy",
+      "x": 1280,
+      "y": 610,
+      "s": 1.0,
+      "id": "ac"
+     },
+     {
+      "art": "student",
+      "x": 800,
+      "y": 655,
+      "s": 1.3,
+      "arg": "#5a7a9a",
+      "id": "st"
+     },
+     {
+      "art": "slips",
+      "x": 950,
+      "y": 640,
+      "s": 0.7,
+      "id": "bk"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 420,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 220,
+      "y": 665,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "古时候的小书童，正在大声读书。",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "bounce"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "脑袋左摇摇，右晃晃，读得真起劲！",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "swing"
+       },
+       {
+        "id": "tt",
+        "act": "shake"
+       }
+      ],
+      "py": "nǎo dài zuǒ yáo yáo yòu huàng huàng dú de zhēn qǐ jìn"
+     }
+    ],
+    [
+     "圆圆",
+     "摇头晃脑，样子美滋滋的。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "小书童读呀读。"
+     ],
+     "do": [
+      {
+       "id": "st",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "bk",
+     "line": [
+      "圆圆",
+      "古时候的竹简书。"
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也晃一晃！",
+      {
+       "py": "wǒ yě huàng yī huàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "table",
+      "x": 820,
+      "y": 650,
+      "s": 1.0,
+      "id": "tb"
+     },
+     {
+      "art": "bowl",
+      "x": 780,
+      "y": 555,
+      "s": 0.9,
+      "id": "bw"
+     },
+     {
+      "art": "tangyuan",
+      "x": 900,
+      "y": 555,
+      "s": 0.8,
+      "id": "ty",
+      "hidden": true
+     },
+     {
+      "art": "notes",
+      "x": 700,
+      "y": 330,
+      "s": 1.3,
+      "id": "nt",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 560,
+      "y": 655,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1100,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "art": "dog",
+      "x": 1340,
+      "y": 655,
+      "s": 1.0,
+      "id": "dg"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "团团吃到甜甜的汤圆，晃起小脑袋。",
+     {
+      "do": [
+       {
+        "id": "ty",
+        "act": "show"
+       },
+       {
+        "id": "tt",
+        "act": "shake"
+       }
+      ],
+      "py": "tuán tuán chī dào tián tián de tāng yuán huàng qǐ xiǎo nǎo dài"
+     }
+    ],
+    [
+     "旁白",
+     "摇头晃脑，嘴里还哼着歌。",
+     {
+      "do": [
+       {
+        "id": "nt",
+        "act": "show"
+       },
+       {
+        "id": "tt",
+        "act": "shake"
+       },
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "你看他，多得意呀！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "dg",
+        "act": "shake"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "常用来形容自得其乐、很享受的样子。",
+     "树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ty",
+     "line": [
+      "团团",
+      "甜甜的汤圆。"
+     ],
+     "do": [
+      {
+       "id": "ty",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "nt",
+     "line": [
+      "旁白",
+      "啦啦啦。"
+     ],
+     "do": [
+      {
+       "id": "nt",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "dg",
+     "line": [
+      "圆圆",
+      "小狗也晃脑袋。",
+      {
+       "py": "xiǎo gǒu yě huàng nǎo dài"
+      }
+     ],
+     "do": [
+      {
+       "id": "dg",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "谁在晃脑袋？点一点！",
+    {
+     "py": "shuí zài huàng nǎo dài diǎn yì diǎn"
+    }
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "student",
+      "x": 360,
+      "y": 655,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "char": "tuantuan",
+      "x": 700,
+      "y": 655,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "art": "dog",
+      "x": 1020,
+      "y": 655,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "notes",
+      "x": 1300,
+      "y": 400,
+      "s": 1.6,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "书童摇摇头。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我晃晃脑！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "小狗晃一晃。",
+      {
+       "py": "xiǎo gǒu huàng yī huàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "唱起歌。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "摇头晃脑，是哪里在动？"
+      ],
+      "opts": [
+       {
+        "text": "头",
+        "ok": true
+       },
+       {
+        "text": "脚"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "是脑袋摇来摇去。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "故事里，团团吃了什么晃脑袋？",
+       {
+        "py": "gù shì lǐ tuán tuán chī le shén me huàng nǎo dài"
+       }
+      ],
+      "opts": [
+       {
+        "art": "tangyuan",
+        "label": "汤圆",
+        "ok": true
+       },
+       {
+        "art": "watermelon",
+        "label": "西瓜"
+       },
+       {
+        "art": "larou",
+        "label": "腊肉"
+       }
+      ],
+      "after": [
+       "团团",
+       "吃了甜甜的汤圆。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "跟我一起读一读吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "摇头晃脑"
+     ],
+     [
+      "旁白读诗",
+      "摇头晃脑读书声。"
+     ]
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "摇头晃脑，常形容什么样子？"
+      ],
+      "opts": [
+       {
+        "art": "happykids",
+        "label": "自得其乐很享受",
+        "ok": true
+       },
+       {
+        "art": "sadkid",
+        "label": "伤心掉眼泪"
+       },
+       {
+        "art": "personlying",
+        "label": "一动不动睡着"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "形容很有乐趣、很得意。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪一句话用对了摇头晃脑？"
+      ],
+      "opts": [
+       {
+        "art": "student",
+        "label": "他摇头晃脑背诗",
+        "ok": true
+       },
+       {
+        "art": "brick",
+        "label": "砖头摇头晃脑"
+       },
+       {
+        "art": "well",
+        "label": "水井摇头晃脑"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "脑袋晃来晃去，才这么说。",
+       {
+        "py": "nǎo dài huàng lái huàng qù cái zhè me shuō"
+       }
+      ]
+     },
+     {
+      "q": [
+       "乌龟爷爷",
+       "古时候读书的小孩，常叫什么？"
+      ],
+      "opts": [
+       {
+        "text": "书童",
+        "ok": true
+       },
+       {
+        "text": "农夫"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "画里这样读书的孩子，叫书童。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "听到好听的歌，为什么想晃一晃？",
+    {
+     "py": "tīng dào hǎo tīng de gē wèi shén me xiǎng huàng yī huàng"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "notes",
+      "x": 620,
+      "y": 380,
+      "s": 1.8,
+      "id": "nt"
+     },
+     {
+      "art": "drum",
+      "x": 900,
+      "y": 640,
+      "s": 1.2,
+      "id": "dr"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "歌里有一下一下的节拍。"
+    ],
+    [
+     "乌龟爷爷",
+     "我们的耳朵听到节拍，身体就想跟着动。"
+    ],
+    [
+     "乌龟爷爷",
+     "点点头、晃晃脑，很开心。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "古时候的人怎么读书？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "student",
+      "x": 520,
+      "y": 655,
+      "s": 1.3,
+      "id": "st"
+     },
+     {
+      "art": "slips",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "bk"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "古时候很多人读书，会拖长声音唱着读。"
+    ],
+    [
+     "乌龟爷爷",
+     "这叫吟诵。"
+    ],
+    [
+     "乌龟爷爷",
+     "跟着节奏轻轻晃，容易记住。",
+     {
+      "py": "gēn zhe jié zòu qīng qīng huàng róng yì jì zhù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "晃得太快会头晕，轻轻地就好。",
+     {
+      "py": "huàng de tài kuài huì tóu yūn qīng qīng de jiù hǎo"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们摇头晃脑背一句诗吧！"
+  ],
+  "text": "选一首孩子熟悉的诗，全家跟着节奏轻轻晃脑袋读一遍，再拍手读一遍，比比哪种更好记。",
+  "safety": "只轻轻晃，别使劲甩头；两岁弟弟吃汤圆要切小块、大人看着。"
+ },
+ "stamp": "晃脑"
+}

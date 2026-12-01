@@ -1,0 +1,777 @@
+{
+ "id": "idiom-chunhuidadi",
+ "module": "idiom",
+ "title": "春回大地",
+ "group": "季节",
+ "season": "春",
+ "cover": {
+  "art": "grass",
+  "bg": "#e2f1d6"
+ },
+ "links": [
+  "jieqi-lichun",
+  "jieqi-yushui",
+  "poem-yongliu",
+  "idiom-chunnuanhuakai"
+ ],
+ "titleLine": [
+  "旁白",
+  "春回大地"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "tree",
+      "id": "wt",
+      "x": 520,
+      "y": 600,
+      "s": 1.2,
+      "arg": "winter"
+     },
+     {
+      "art": "tree",
+      "id": "st",
+      "x": 520,
+      "y": 600,
+      "s": 1.2,
+      "arg": "spring",
+      "hidden": true
+     },
+     {
+      "art": "sun",
+      "id": "sun",
+      "x": 1300,
+      "y": 210,
+      "s": 0.9,
+      "hidden": true
+     },
+     {
+      "art": "frost",
+      "id": "fr",
+      "x": 900,
+      "y": 650,
+      "s": 1.3
+     },
+     {
+      "art": "grass",
+      "id": "g1",
+      "x": 900,
+      "y": 650,
+      "s": 1.6,
+      "hidden": true
+     },
+     {
+      "art": "grass",
+      "id": "g2",
+      "x": 1150,
+      "y": 640,
+      "s": 1.4,
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 1320,
+      "y": 665,
+      "s": 0.9
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 240,
+      "y": 665,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "冬天走啦，太阳暖起来了。",
+     {
+      "do": [
+       {
+        "id": "sun",
+        "act": "show"
+       },
+       {
+        "id": "sun",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "霜化了，小草钻出了地面。",
+     {
+      "do": [
+       {
+        "id": "fr",
+        "act": "hide"
+       },
+       {
+        "id": "g1",
+        "act": "grow"
+       },
+       {
+        "id": "g2",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "光光的大树，长出了新叶子。",
+     {
+      "do": [
+       {
+        "id": "wt",
+        "act": "hide"
+       },
+       {
+        "id": "st",
+        "act": "grow"
+       }
+      ],
+      "py": "guāng guāng de dà shù zhǎng chū le xīn yè zi"
+     }
+    ],
+    [
+     "旁白",
+     "春天又回到大地上，叫春回大地。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "g1",
+     "line": [
+      "旁白",
+      "嫩嫩的小草。"
+     ]
+    },
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "大树发芽啦。"
+     ]
+    },
+    {
+     "id": "sun",
+     "line": [
+      "旁白",
+      "太阳暖烘烘。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "willow",
+      "id": "wl",
+      "x": 240,
+      "y": 600,
+      "s": 1.1
+     },
+     {
+      "art": "pond",
+      "id": "pd",
+      "x": 800,
+      "y": 650,
+      "s": 1.4
+     },
+     {
+      "art": "frog",
+      "id": "fg",
+      "x": 760,
+      "y": 630,
+      "s": 1.4,
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "id": "sw",
+      "x": 950,
+      "y": 280,
+      "s": 1.6,
+      "hidden": true
+     },
+     {
+      "art": "rapeseed",
+      "id": "r1",
+      "x": 1360,
+      "y": 640,
+      "s": 1.4,
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 480,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1130,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "睡了一冬的青蛙醒来了。",
+     {
+      "do": [
+       {
+        "id": "fg",
+        "act": "show"
+       },
+       {
+        "id": "fg",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "小燕子也飞回来了。",
+     {
+      "do": [
+       {
+        "id": "sw",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "sw",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "油菜花开了，春天回来啦！",
+     {
+      "do": [
+       {
+        "id": "r1",
+        "act": "grow"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "到处都热闹起来，真有精神。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wl",
+        "act": "swing"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“春回大地”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是春天又来到了大地，天气变暖。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "常用它来说春天来了，比如冰雪化了，春回大地。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "fg",
+     "line": [
+      "团团",
+      "呱呱，青蛙！"
+     ]
+    },
+    {
+     "id": "sw",
+     "line": [
+      "旁白",
+      "燕子回来啦。"
+     ]
+    },
+    {
+     "id": "r1",
+     "line": [
+      "圆圆",
+      "黄黄的花。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "春天回来啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "grass",
+      "id": "a",
+      "x": 330,
+      "y": 630,
+      "s": 2.0
+     },
+     {
+      "art": "frog",
+      "id": "b",
+      "x": 650,
+      "y": 630,
+      "s": 1.8
+     },
+     {
+      "art": "swallow",
+      "id": "c",
+      "x": 950,
+      "y": 300,
+      "s": 1.7
+     },
+     {
+      "art": "willow",
+      "id": "d",
+      "x": 1300,
+      "y": 610,
+      "s": 1.0
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "小草发芽。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "青蛙醒啦！"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "燕子飞回来。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "柳树绿啦。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "slider",
+    "knob": "sun",
+    "ends": [
+     "冬天",
+     "春天"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": "green",
+     "ground": "earth",
+     "items": [
+      {
+       "art": "sun",
+       "id": "s",
+       "x": 0,
+       "y": 0,
+       "s": 1.0,
+       "bind": {
+        "x": [
+         300,
+         1300
+        ],
+        "y": [
+         440,
+         200
+        ]
+       }
+      },
+      {
+       "art": "tree",
+       "id": "a",
+       "x": 700,
+       "y": 610,
+       "s": 1.2,
+       "arg": "winter",
+       "bind": {
+        "o": [
+         1,
+         0
+        ]
+       }
+      },
+      {
+       "art": "tree",
+       "id": "b",
+       "x": 700,
+       "y": 610,
+       "s": 1.2,
+       "arg": "spring",
+       "bind": {
+        "o": [
+         0,
+         1
+        ]
+       }
+      },
+      {
+       "art": "flowers",
+       "id": "f",
+       "x": 1100,
+       "y": 640,
+       "s": 1.6,
+       "bind": {
+        "o": [
+         0,
+         1
+        ],
+        "s": [
+         0.4,
+         1.6
+        ]
+       }
+      }
+     ]
+    },
+    "marks": [
+     {
+      "at": 0.8,
+      "line": [
+       "旁白",
+       "发芽啦，开花啦！"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "春回大地！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "春回大地，哪个会出现？"
+      ],
+      "opts": [
+       {
+        "art": "grass",
+        "label": "小草发芽",
+        "ok": true
+       },
+       {
+        "art": "snowman",
+        "label": "堆起雪人"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，小草发芽，春天回来了。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "春回大地"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "春回大地的“回”，是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "回来",
+        "ok": true
+       },
+       {
+        "text": "回答"
+       },
+       {
+        "text": "一回事"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "春天好像出去了一圈，又回来了。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "一年里，哪个节气是春天的开头？"
+      ],
+      "opts": [
+       {
+        "text": "立春",
+        "ok": true
+       },
+       {
+        "text": "立秋"
+       },
+       {
+        "text": "冬至"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是立春。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "春回大地"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "春天为什么会一年一年回来？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sun",
+      "id": "s",
+      "x": 900,
+      "y": 240,
+      "s": 1.0
+     },
+     {
+      "art": "tree",
+      "id": "t",
+      "x": 550,
+      "y": 610,
+      "s": 1.0,
+      "arg": "spring"
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "地球带着我们，绕着太阳转。",
+     {
+      "py": "dì qiú dài zhe wǒ men rào zhe tài yáng zhuàn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "转一圈是一年。",
+     {
+      "py": "zhuàn yī quān shì yī nián"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "春夏秋冬，一个接一个，转完又从头来。",
+     {
+      "py": "chūn xià qiū dōng yí gè jiē yí gè zhuàn wán yòu cóng tóu lái"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "大树冬天光光的，是怎么熬过去的？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "tree",
+      "id": "t",
+      "x": 650,
+      "y": 610,
+      "s": 1.2,
+      "arg": "winter"
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 360,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "冬天，很多树落了叶子，省下水分和力气。",
+     {
+      "py": "dōng tiān hěn duō shù luò le yè zi shěng xià shuǐ fèn hé lì qì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "树枝上藏着小小的芽。",
+     {
+      "py": "shù zhī shàng cáng zhe xiǎo xiǎo de yá"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "芽裹得严严实实，在里面过冬。"
+    ],
+    [
+     "乌龟爷爷",
+     "天一暖，芽就长成新叶子。",
+     {
+      "py": "tiān yī nuǎn yá jiù zhǎng chéng xīn yè zi"
+     }
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "新叶子是从哪里长出来的？",
+      {
+       "py": "xīn yè zi shì cóng nǎ lǐ zhǎng chū lái de"
+      }
+     ],
+     "opts": [
+      {
+       "text": "小芽",
+       "ok": true
+      },
+      {
+       "text": "石头"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "从树枝上的小芽里长出来。",
+      {
+       "py": "cóng shù zhī shàng de xiǎo yá lǐ zhǎng chū lái"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "去找一找树枝上的小芽吧！"
+  ],
+  "text": "和孩子找一根低处的树枝，看看上面的小芽，隔几天再去看一次，画下它的变化。",
+  "safety": "只看不掰树枝；地上的虫子和青蛙看看就好，摸过泥土要洗手。"
+ },
+ "stamp": "春回"
+}

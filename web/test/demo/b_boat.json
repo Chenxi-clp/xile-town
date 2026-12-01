@@ -1,0 +1,3 @@
+{"play":{"t":"fill","scene":{"sky":"day","mountains":"green","water":520,"items":[{"art":"boat","x":800,"y":560,"s":1.5,"id":"boat"}]},"mark":{"id":"boat"},
+"piece":{"art":"stone","s":0.5},"slots":[{"x":740,"y":500},{"x":800,"y":500},{"x":860,"y":500},{"x":770,"y":470},{"x":830,"y":470},{"x":800,"y":440}],"into":"boat",
+"each":[{"id":"boat","act":"move","dy":9}],"final":{"line":["旁白","船沉到刻的线啦！"]},"done":["乌龟爷爷","石头有多重，大象就有多重。"]}}

@@ -1,0 +1,909 @@
+{
+ "id": "story-shenkuoyumengxibitan",
+ "title": "沈括与梦溪笔谈",
+ "season": "秋",
+ "cover": {
+  "art": "compass",
+  "bg": "#e8e2d0"
+ },
+ "links": [
+  "story-bishengzaohuozi",
+  "story-sinan"
+ ],
+ "titleLine": [
+  "旁白",
+  "沈括与梦溪笔谈",
+  {
+   "py": "shěn kuò yǔ mèng xī bǐ tán"
+  }
+ ],
+ "stamp": "梦溪",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "sk",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "book",
+      "x": 480,
+      "y": 640,
+      "s": 1,
+      "id": "bk",
+      "hidden": true
+     },
+     {
+      "art": "brush",
+      "x": 1150,
+      "y": 640,
+      "s": 1,
+      "id": "bh"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "宋朝有位学问家，叫沈括。",
+     {
+      "do": [
+       {
+        "id": "sk",
+        "act": "wave"
+       }
+      ],
+      "py": "sòng cháo yǒu wèi xué wèn jiā jiào shěn kuò"
+     }
+    ],
+    [
+     "旁白",
+     "他爱到处看、爱动手试、爱问为什么。",
+     {
+      "do": [
+       {
+        "id": "sk",
+        "act": "nod"
+       }
+      ],
+      "py": "tā ài dào chù kàn ài dòng shǒu shì ài wèn wèi shén me"
+     }
+    ],
+    [
+     "旁白",
+     "看到什么有意思的事，他都写下来。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "show"
+       }
+      ],
+      "py": "kàn dào shén me yǒu yì si de shì tā dōu xiě xià lái"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sk",
+     "line": [
+      "旁白",
+      "这位是沈括。",
+      {
+       "py": "zhè wèi shì shěn kuò"
+      }
+     ],
+     "do": [
+      {
+       "id": "sk",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "他写的书，叫《梦溪笔谈》。",
+      {
+       "py": "tā xiě de shū jiào mèng xī bǐ tán"
+      }
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "bh",
+     "line": [
+      "旁白",
+      "毛笔，写呀写。"
+     ],
+     "do": [
+      {
+       "id": "bh",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "compass",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "cp"
+     },
+     {
+      "art": "man",
+      "x": 1200,
+      "y": 650,
+      "s": 1,
+      "id": "sk",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "needle",
+      "x": 480,
+      "y": 640,
+      "s": 1,
+      "id": "nd"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "沈括做过实验：用磁石摩擦一根针。",
+     {
+      "do": [
+       {
+        "id": "nd",
+        "act": "shake"
+       }
+      ],
+      "py": "shěn kuò zuò guò shí yàn yòng cí shí mó cā yī gēn zhēn"
+     }
+    ],
+    [
+     "旁白",
+     "针会指着南北，可是，不是正正的南北。",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "spin"
+       }
+      ],
+      "py": "zhēn huì zhǐ zhe nán běi kě shì bú shì zhèng zhèng de nán běi"
+     }
+    ],
+    [
+     "旁白",
+     "它会稍微偏一点，偏向东边。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "sk",
+        "act": "nod"
+       }
+      ],
+      "py": "tā huì shāo wēi piān yì diǎn piān xiàng dōng biān"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cp",
+     "line": [
+      "旁白",
+      "指南针，指着南北。",
+      {
+       "py": "zhǐ nán zhēn zhǐ zhe nán běi"
+      }
+     ],
+     "do": [
+      {
+       "id": "cp",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "nd",
+     "line": [
+      "旁白",
+      "磁石磨过的针。"
+     ],
+     "do": [
+      {
+       "id": "nd",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "咦，怎么偏了一点？"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "hill",
+      "x": 500,
+      "y": 640,
+      "s": 1.6,
+      "id": "hl"
+     },
+     {
+      "art": "inkstone",
+      "x": 1000,
+      "y": 650,
+      "s": 1,
+      "id": "ik"
+     },
+     {
+      "art": "man",
+      "x": 1300,
+      "y": 650,
+      "s": 1,
+      "id": "sk",
+      "arg": "#3d6fa5"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "沈括在山里，看见地里冒出黑黑的油。",
+     {
+      "do": [
+       {
+        "id": "hl",
+        "act": "glow"
+       }
+      ],
+      "py": "shěn kuò zài shān lǐ kàn jiàn dì lǐ mào chū hēi hēi de yóu"
+     }
+    ],
+    [
+     "旁白",
+     "他给它起名字，叫石油。",
+     {
+      "do": [
+       {
+        "id": "sk",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他还用石油烧出来的黑烟，做成了墨。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ik",
+        "act": "glow"
+       }
+      ],
+      "py": "tā hái yòng shí yóu shāo chū lái de hēi yān zuò chéng le mò"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "hl",
+     "line": [
+      "旁白",
+      "黑黑的油，从石头里冒出来。"
+     ],
+     "do": [
+      {
+       "id": "hl",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ik",
+     "line": [
+      "旁白",
+      "墨，是用黑烟做成的。"
+     ],
+     "do": [
+      {
+       "id": "ik",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "sk",
+     "line": [
+      "旁白",
+      "石油这个名字，是沈括起的。",
+      {
+       "py": "shí yóu zhè ge míng zì shì shěn kuò qǐ de"
+      }
+     ],
+     "do": [
+      {
+       "id": "sk",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "book",
+      "x": 800,
+      "y": 630,
+      "s": 1.2,
+      "id": "bk"
+     },
+     {
+      "char": "turtle",
+      "x": 1150,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "art": "printblocks",
+      "x": 460,
+      "y": 640,
+      "s": 0.9,
+      "id": "pb"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "《梦溪笔谈》里，写了好多科学的事。",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "glow"
+       }
+      ],
+      "py": "mèng xī bǐ tán lǐ xiě le hǎo duō kē xué de shì"
+     }
+    ],
+    [
+     "旁白",
+     "毕昇的活字，也是沈括写下来，才传给后来人的。",
+     {
+      "do": [
+       {
+        "id": "pb",
+        "act": "glow"
+       }
+      ],
+      "py": "bì shēng de huó zì yě shì shěn kuò xiě xià lái cái chuán gěi hòu lái rén de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "看一看，试一试，写下来，就是科学家。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "一本书，记着很多发明。",
+      {
+       "py": "yī běn shū jì zhe hěn duō fā míng"
+      }
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "pb",
+     "line": [
+      "旁白",
+      "活字，也记在书里。",
+      {
+       "py": "huó zì yě jì zài shū lǐ"
+      }
+     ],
+     "do": [
+      {
+       "id": "pb",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "你今天，看到什么有意思的事了吗？"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "指南针、书、墨，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "compass",
+      "x": 500,
+      "y": 640,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "book",
+      "x": 900,
+      "y": 640,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "inkstone",
+      "x": 1250,
+      "y": 650,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "printblocks",
+      "x": 1450,
+      "y": 640,
+      "s": 0.8,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "指南针，转呀转。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "一本书。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "黑黑的墨。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "活字块。",
+      {
+       "py": "huó zì kuài"
+      }
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "沈括把写满发现的书，取名叫什么？",
+       {
+        "py": "shěn kuò bǎ xiě mǎn fā xiàn de shū qǔ míng jiào shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "梦溪笔谈",
+        "ok": true
+       },
+       {
+        "text": "西游记"
+       },
+       {
+        "text": "三字经"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "叫《梦溪笔谈》。",
+       {
+        "py": "jiào mèng xī bǐ tán"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "指南针，指的是哪两个方向？"
+      ],
+      "opts": [
+       {
+        "text": "南和北",
+        "ok": true
+       },
+       {
+        "text": "上和下"
+       },
+       {
+        "text": "左和右"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "指着南北。",
+       {
+        "py": "zhǐ zhe nán běi"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "“石油”这个名字，是谁起的？"
+     ],
+     "opts": [
+      {
+       "text": "沈括",
+       "ok": true
+      },
+      {
+       "text": "张衡"
+      },
+      {
+       "text": "毕昇"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是沈括，他看到地里冒出的黑油，就叫它石油。",
+      {
+       "py": "shì shěn kuò tā kàn dào dì lǐ mào chū de hēi yóu jiù jiào tā shí yóu"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "沈括发现，指南针指的方向，是不是正正的南北？",
+      {
+       "py": "shěn kuò fā xiàn zhǐ nán zhēn zhǐ de fāng xiàng shì bú shì zhèng zhèng de nán běi"
+      }
+     ],
+     "opts": [
+      {
+       "text": "稍微有一点偏",
+       "ok": true
+      },
+      {
+       "text": "正正的南北"
+      },
+      {
+       "text": "指着东西"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "稍微偏一点点，这叫磁偏角。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "《梦溪笔谈》是什么样的书？",
+      {
+       "py": "mèng xī bǐ tán shì shén me yàng de shū"
+      }
+     ],
+     "opts": [
+      {
+       "text": "记着很多科学和发明",
+       "ok": true
+      },
+      {
+       "text": "只有故事"
+      },
+      {
+       "text": "只有诗"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "里面记了医学、天文、发明，很多很多。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "指南针为什么能指方向？",
+    {
+     "py": "zhǐ nán zhēn wèi shén me néng zhǐ fāng xiàng"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "compass",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "大地像一块大磁铁。",
+     {
+      "py": "dà dì xiàng yī kuài dà cí tiě"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "磁针被地球的磁力拉着，一头总是指向南，一头指向北。",
+     {
+      "py": "cí zhēn bèi dì qiú de cí lì lā zhe yī tóu zǒng shì zhǐ xiàng nán yī tóu zhǐ xiàng běi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以迷路的时候，指南针能帮忙。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么指南针会偏一点？",
+    {
+     "py": "wèi shén me zhǐ nán zhēn huì piān yì diǎn"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "compass",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "地球的磁极，和地球转动的南北极，不在同一个地方。",
+     {
+      "py": "dì qiú de cí jí hé dì qiú zhuǎn dòng de nán běi jí bù zài tóng yī gè dì fāng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以磁针指的南，和真正的南，差了一点点。",
+     {
+      "py": "suǒ yǐ cí zhēn zhǐ de nán hé zhēn zhèng de nán chà le yì diǎn diǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这个差，叫磁偏角，沈括是最早写下它的人之一。",
+     {
+      "py": "zhè ge chà jiào cí piān jiǎo shěn kuò shì zuì zǎo xiě xià tā de rén zhī yī"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "不同的地方，偏的多少也不一样。",
+     {
+      "py": "bù tóng de dì fāng piān de duō shǎo yě bù yí yàng"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来试试磁铁！"
+  ],
+  "text": "找一块家里的小磁铁，让孩子试试它能吸住哪些东西、吸不住哪些东西（铁勺、纸、塑料……）。再把一根针用磁铁在同一个方向擦几十下，放在水面的小泡沫上，看它转向哪里。",
+  "safety": "磁铁和针都由大人保管，孩子只在大人看着时玩；小磁铁、针千万别放进嘴里或鼻子里（两岁的孩子不要接触小磁铁）；水盆边大人在旁。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

@@ -1,0 +1,1001 @@
+{
+ "id": "poem-jiangxue",
+ "module": "poem",
+ "title": "江雪",
+ "group": "四季",
+ "season": "冬",
+ "cover": {
+  "art": "boat",
+  "bg": "#e4ebf3"
+ },
+ "links": [
+  "jieqi-daxue"
+ ],
+ "titleLine": [
+  "旁白",
+  "江雪"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "weather": "snow",
+    "items": [
+     {
+      "art": "pine",
+      "x": 300,
+      "y": 610,
+      "s": 1,
+      "arg": true,
+      "id": "pine"
+     },
+     {
+      "art": "pine",
+      "x": 1200,
+      "y": 610,
+      "s": 0.9,
+      "arg": true,
+      "id": "p2"
+     },
+     {
+      "art": "cloud",
+      "x": 800,
+      "y": 200,
+      "s": 1.3,
+      "id": "cloud"
+     },
+     {
+      "art": "scholar",
+      "x": 600,
+      "y": 650,
+      "id": "poet",
+      "hidden": true
+     },
+     {
+      "art": "bird",
+      "arg": "#c0392b",
+      "x": 900,
+      "y": 300,
+      "id": "bird"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一个大雪天，诗人柳宗元，来到江边。",
+     {
+      "do": [
+       {
+        "id": "poet",
+        "act": "enter",
+        "from": "left"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "山上，看不到一只小鸟。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bird",
+        "act": "move",
+        "dx": 500,
+        "dy": -220
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "路上，也没有一个人。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "p2",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pine",
+     "line": [
+      "旁白",
+      "松树上，盖着厚厚的雪。"
+     ]
+    },
+    {
+     "id": "cloud",
+     "line": [
+      "旁白",
+      "天上的小鸟都飞走了。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": false,
+    "weather": "snow",
+    "water": 540,
+    "items": [
+     {
+      "art": "boat",
+      "x": 800,
+      "y": 560,
+      "s": 1.5,
+      "id": "boat",
+      "anim": "float",
+      "hidden": true
+     },
+     {
+      "art": "fisherman",
+      "x": 800,
+      "y": 500,
+      "s": 1.1,
+      "id": "fisherman",
+      "hidden": true
+     },
+     {
+      "art": "hill",
+      "x": 1300,
+      "y": 570,
+      "s": 1.1,
+      "id": "hill"
+     },
+     {
+      "art": "pine",
+      "arg": true,
+      "x": 300,
+      "y": 560,
+      "s": 0.8
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "江上，有一条小船。",
+     {
+      "do": [
+       {
+        "id": "boat",
+        "act": "enter",
+        "from": "left"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "船上有一位老爷爷，戴着斗笠，披着蓑衣。",
+     {
+      "do": [
+       {
+        "id": "fisherman",
+        "act": "show"
+       },
+       {
+        "id": "fisherman",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他在钓鱼。",
+     {
+      "do": [
+       {
+        "id": "fisherman",
+        "act": "swing"
+       },
+       {
+        "id": "boat",
+        "act": "swing"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "boat",
+     "line": [
+      "旁白",
+      "小船在水上，轻轻地晃。"
+     ]
+    },
+    {
+     "id": "fisherman",
+     "line": [
+      "旁白",
+      "老爷爷钓鱼，一动也不动。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": false,
+    "weather": "snow",
+    "water": 540,
+    "items": [
+     {
+      "art": "boat",
+      "x": 800,
+      "y": 560,
+      "s": 1.5,
+      "id": "boat"
+     },
+     {
+      "art": "fisherman",
+      "x": 800,
+      "y": 500,
+      "s": 1.1,
+      "id": "fisherman"
+     },
+     {
+      "art": "snowflake",
+      "x": 400,
+      "y": 200,
+      "s": 1,
+      "arg": "#9db7d6",
+      "id": "f1",
+      "anim": "float"
+     },
+     {
+      "art": "snowflake",
+      "x": 1250,
+      "y": 260,
+      "s": 0.8,
+      "arg": "#9db7d6",
+      "id": "f2",
+      "anim": "float"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "雪花静静地飘，大地静悄悄。",
+     {
+      "do": [
+       {
+        "id": "f1",
+        "act": "move",
+        "dx": 40,
+        "dy": 150
+       },
+       {
+        "id": "f2",
+        "act": "move",
+        "dx": -40,
+        "dy": 150
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "江面上，只有这位老爷爷和他的小船。",
+     {
+      "do": [
+       {
+        "id": "boat",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他安安静静地，钓着鱼。",
+     {
+      "do": [
+       {
+        "id": "fisherman",
+        "act": "swing"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "f1",
+     "line": [
+      "旁白",
+      "雪花轻轻地飘。"
+     ]
+    },
+    {
+     "id": "f2",
+     "line": [
+      "旁白",
+      "雪花落在江面上。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": false,
+    "weather": "snow",
+    "water": 540,
+    "items": [
+     {
+      "art": "boat",
+      "x": 800,
+      "y": 560,
+      "s": 1.5,
+      "id": "boat"
+     },
+     {
+      "art": "fisherman",
+      "x": 800,
+      "y": 500,
+      "s": 1.1,
+      "id": "fisherman"
+     },
+     {
+      "art": "bird",
+      "arg": "#c0392b",
+      "x": 500,
+      "y": 300,
+      "id": "bird"
+     },
+     {
+      "art": "snowflake",
+      "arg": "#9db7d6",
+      "x": 1100,
+      "y": 250,
+      "id": "sn",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "千山鸟飞绝，",
+     {
+      "do": [
+       {
+        "id": "bird",
+        "act": "move",
+        "dx": 700,
+        "dy": -250
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "万径人踪灭。",
+     {
+      "do": [
+       {
+        "id": "sn",
+        "act": "show"
+       },
+       {
+        "id": "sn",
+        "act": "fall"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "孤舟蓑笠翁，",
+     {
+      "do": [
+       {
+        "id": "boat",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "独钓寒江雪。",
+     {
+      "do": [
+       {
+        "id": "fisherman",
+        "act": "swing"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "boat",
+     "line": [
+      "旁白",
+      "小船静静的。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "大雪天的江边，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": false,
+    "weather": "snow",
+    "water": 540,
+    "items": [
+     {
+      "art": "boat",
+      "x": 700,
+      "y": 560,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "fisherman",
+      "x": 700,
+      "y": 500,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "pine",
+      "x": 250,
+      "y": 610,
+      "s": 0.9,
+      "arg": true,
+      "id": "c"
+     },
+     {
+      "art": "snowflake",
+      "x": 1200,
+      "y": 300,
+      "s": 1,
+      "arg": "#9db7d6",
+      "id": "d",
+      "anim": "float"
+     },
+     {
+      "art": "cloud",
+      "x": 1000,
+      "y": 180,
+      "s": 1.1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "小小的一条船。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "老爷爷在钓鱼。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "松树戴上了雪帽子。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "雪花飘呀飘。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "圆圆",
+      "雪花是从云里来的。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "readalong",
+    "record": true,
+    "lines": [
+     [
+      "旁白读诗",
+      "千山鸟飞绝，"
+     ],
+     [
+      "旁白读诗",
+      "万径人踪灭。"
+     ],
+     [
+      "旁白读诗",
+      "孤舟蓑笠翁，"
+     ],
+     [
+      "旁白读诗",
+      "独钓寒江雪。"
+     ]
+    ],
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ]
+   },
+   {
+    "t": "poempic",
+    "intro": [
+     "圆圆",
+     "我们一起，给这首诗配上画吧！"
+    ],
+    "done": [
+     "团团",
+     "一幅画，画好啦！"
+    ],
+    "scene": {
+     "sky": "snow",
+     "mountains": "snow",
+     "ground": false,
+     "water": 560,
+     "weather": "snow"
+    },
+    "steps": [
+     {
+      "line": [
+       "旁白读诗",
+       "千山鸟飞绝，"
+      ],
+      "art": "peaks",
+      "x": 620,
+      "y": 500,
+      "s": 1.3,
+      "act": "bounce",
+      "wrong": [
+       {
+        "art": "house"
+       },
+       {
+        "art": "tower"
+       }
+      ]
+     },
+     {
+      "line": [
+       "旁白读诗",
+       "万径人踪灭。"
+      ],
+      "art": "shanlu",
+      "x": 1050,
+      "y": 560,
+      "s": 1.1,
+      "act": "bounce",
+      "wrong": [
+       {
+        "art": "bridge"
+       },
+       {
+        "art": "fence"
+       }
+      ]
+     },
+     {
+      "line": [
+       "旁白读诗",
+       "孤舟蓑笠翁，"
+      ],
+      "art": "fisherman",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "act": "float",
+      "wrong": [
+       {
+        "art": "sailboat"
+       },
+       {
+        "art": "pine"
+       }
+      ]
+     },
+     {
+      "line": [
+       "旁白读诗",
+       "独钓寒江雪。"
+      ],
+      "art": "fishingrod",
+      "x": 960,
+      "y": 640,
+      "s": 1.2,
+      "act": "bounce",
+      "wrong": [
+       {
+        "art": "umbrella"
+       },
+       {
+        "art": "fish"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "小船上的老爷爷，在做什么？"
+      ],
+      "opts": [
+       {
+        "art": "fish",
+        "label": "钓鱼",
+        "ok": true
+       },
+       {
+        "art": "kite",
+        "label": "放风筝"
+       },
+       {
+        "art": "bed",
+        "label": "睡觉"
+       }
+      ],
+      "after": [
+       "旁白",
+       "他在江上钓鱼。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "这首诗里，江上下的是什么？"
+      ],
+      "opts": [
+       {
+        "art": "snowflake",
+        "arg": "#9db7d6",
+        "label": "雪",
+        "ok": true
+       },
+       {
+        "art": "umbrella",
+        "label": "雨"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是雪，大雪天。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "readalong",
+    "record": true,
+    "lines": [
+     [
+      "旁白读诗",
+      "千山鸟飞绝，"
+     ],
+     [
+      "旁白读诗",
+      "万径人踪灭。"
+     ],
+     [
+      "旁白读诗",
+      "孤舟蓑笠翁，"
+     ],
+     [
+      "旁白读诗",
+      "独钓寒江雪。"
+     ]
+    ],
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ]
+   },
+   {
+    "t": "poempic",
+    "intro": [
+     "圆圆",
+     "我们一起，给这首诗配上画吧！"
+    ],
+    "done": [
+     "团团",
+     "一幅画，画好啦！"
+    ],
+    "scene": {
+     "sky": "snow",
+     "mountains": "snow",
+     "ground": false,
+     "water": 560,
+     "weather": "snow"
+    },
+    "steps": [
+     {
+      "line": [
+       "旁白读诗",
+       "千山鸟飞绝，"
+      ],
+      "art": "peaks",
+      "x": 620,
+      "y": 500,
+      "s": 1.3,
+      "act": "bounce",
+      "wrong": [
+       {
+        "art": "house"
+       },
+       {
+        "art": "tower"
+       }
+      ]
+     },
+     {
+      "line": [
+       "旁白读诗",
+       "万径人踪灭。"
+      ],
+      "art": "shanlu",
+      "x": 1050,
+      "y": 560,
+      "s": 1.1,
+      "act": "bounce",
+      "wrong": [
+       {
+        "art": "bridge"
+       },
+       {
+        "art": "fence"
+       }
+      ]
+     },
+     {
+      "line": [
+       "旁白读诗",
+       "孤舟蓑笠翁，"
+      ],
+      "art": "fisherman",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "act": "float",
+      "wrong": [
+       {
+        "art": "sailboat"
+       },
+       {
+        "art": "pine"
+       }
+      ]
+     },
+     {
+      "line": [
+       "旁白读诗",
+       "独钓寒江雪。"
+      ],
+      "art": "fishingrod",
+      "x": 960,
+      "y": 640,
+      "s": 1.2,
+      "act": "bounce",
+      "wrong": [
+       {
+        "art": "umbrella"
+       },
+       {
+        "art": "fish"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "《江雪》是谁写的？"
+      ],
+      "opts": [
+       {
+        "text": "柳宗元",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "杨万里"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是唐朝的柳宗元。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“千山鸟飞绝”，山上看不到什么？"
+      ],
+      "opts": [
+       {
+        "art": "bird",
+        "label": "小鸟",
+        "ok": true
+       },
+       {
+        "art": "pine",
+        "label": "松树"
+       }
+      ],
+      "after": [
+       "旁白",
+       "看不到小鸟，鸟都飞走了。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "老爷爷坐在什么上钓鱼？"
+      ],
+      "opts": [
+       {
+        "art": "boat",
+        "label": "小船",
+        "ok": true
+       },
+       {
+        "art": "bridge",
+        "label": "桥"
+       }
+      ],
+      "after": [
+       "旁白",
+       "孤舟，就是一条小船。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么下雪的时候，特别安静？"
+   ],
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "weather": "snow",
+    "items": [
+     {
+      "art": "pine",
+      "x": 600,
+      "y": 610,
+      "s": 1,
+      "arg": true
+     },
+     {
+      "char": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "新下的雪，软软的，里面有很多小空隙。"
+    ],
+    [
+     "乌龟爷爷",
+     "声音跑进小空隙里，就被吸走了。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以下雪的时候，四周静悄悄的。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "团团",
+    "为什么新下的雪，能让世界变安静？"
+   ],
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "weather": "snow",
+    "items": [
+     {
+      "art": "pine",
+      "x": 600,
+      "y": 610,
+      "s": 1,
+      "arg": true
+     },
+     {
+      "char": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "声音是一种会传的波。"
+    ],
+    [
+     "乌龟爷爷",
+     "新下的雪很蓬松，里面有很多小空气洞。"
+    ],
+    [
+     "乌龟爷爷",
+     "声音钻进去，在里面绕来绕去，就变弱了。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以大雪天，我们会觉得特别安静。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "下雪的时候，听一听，安不安静？"
+  ],
+  "text": "下雪天，让孩子站在窗边或院子里，闭上眼睛听一听，周围是不是特别安静。再念一遍《江雪》。南方不常下雪，可以看看北方雪景的图片和视频。",
+  "safety": "雪天出门要穿暖、戴手套，大人牵手；江边、河边不要靠近。"
+ },
+ "stamp": "江雪"
+}

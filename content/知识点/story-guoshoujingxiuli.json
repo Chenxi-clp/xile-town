@@ -1,0 +1,1005 @@
+{
+ "id": "story-guoshoujingxiuli",
+ "title": "郭守敬修历",
+ "season": "冬",
+ "cover": {
+  "art": "pole",
+  "bg": "#e8e2d0"
+ },
+ "links": [
+  "story-zhougongceying",
+  "story-susongshuiyunyixiangtai",
+  "festival-dongzhi"
+ ],
+ "titleLine": [
+  "旁白",
+  "郭守敬修历",
+  {
+   "py": "guō shǒu jìng xiū lì"
+  }
+ ],
+ "stamp": "历法",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "gs",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "pole",
+      "x": 450,
+      "y": 640,
+      "s": 1.2,
+      "id": "pl"
+     },
+     {
+      "art": "shadow",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "sh"
+     },
+     {
+      "art": "sun",
+      "x": 1300,
+      "y": 120,
+      "s": 1,
+      "id": "sn"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "七百多年前，元朝有位科学家，叫郭守敬。",
+     {
+      "do": [
+       {
+        "id": "gs",
+        "act": "wave"
+       }
+      ],
+      "py": "qī bǎi duō nián qián yuán cháo yǒu wèi kē xué jiā jiào guō shǒu jìng"
+     }
+    ],
+    [
+     "旁白",
+     "他想弄清楚：一年，到底有多少天？",
+     {
+      "do": [
+       {
+        "id": "sn",
+        "act": "glow"
+       }
+      ],
+      "py": "tā xiǎng nòng qīng chǔ yī nián dào dǐ yǒu duō shǎo tiān"
+     }
+    ],
+    [
+     "旁白",
+     "有了准确的日历，农民才知道，什么时候种地。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gs",
+        "act": "nod"
+       }
+      ],
+      "py": "yǒu le zhǔn què de rì lì nóng mín cái zhī dào shén me shí hòu zhòng dì"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "gs",
+     "line": [
+      "旁白",
+      "这位是郭守敬。",
+      {
+       "py": "zhè wèi shì guō shǒu jìng"
+      }
+     ],
+     "do": [
+      {
+       "id": "gs",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "pl",
+     "line": [
+      "旁白",
+      "一根高高的杆子。"
+     ],
+     "do": [
+      {
+       "id": "pl",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "sn",
+     "line": [
+      "旁白",
+      "太阳，每天都不一样。",
+      {
+       "py": "tài yáng měi tiān dōu bù yí yàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "sn",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pole",
+      "x": 800,
+      "y": 640,
+      "s": 1.6,
+      "id": "pl"
+     },
+     {
+      "art": "shadow",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "sh"
+     },
+     {
+      "art": "man",
+      "x": 1200,
+      "y": 650,
+      "s": 1,
+      "id": "gs",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "ruler",
+      "x": 450,
+      "y": 650,
+      "s": 1.2,
+      "id": "ru"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他用一根很高的杆子，立在地上，量太阳照出来的影子。",
+     {
+      "do": [
+       {
+        "id": "sh",
+        "act": "glow"
+       }
+      ],
+      "py": "tā yòng yī gēn hěn gāo de gān zi lì zài dì shàng liàng tài yáng zhào chū lái de yǐng zi"
+     }
+    ],
+    [
+     "旁白",
+     "冬天，影子最长；夏天，影子最短。",
+     {
+      "do": [
+       {
+        "id": "pl",
+        "act": "shake"
+       }
+      ],
+      "py": "dōng tiān yǐng zi zuì cháng xià tiān yǐng zi zuì duǎn"
+     }
+    ],
+    [
+     "旁白",
+     "影子最长的那一天，到下一次最长，就是一年。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gs",
+        "act": "nod"
+       }
+      ],
+      "py": "yǐng zi zuì cháng de nà yī tiān dào xià yī cì zuì cháng jiù shì yī nián"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pl",
+     "line": [
+      "旁白",
+      "杆子立在地上，影子随太阳变。",
+      {
+       "py": "gān zi lì zài dì shàng yǐng zi suí tài yáng biàn"
+      }
+     ],
+     "do": [
+      {
+       "id": "pl",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "sh",
+     "line": [
+      "旁白",
+      "影子，长长的。",
+      {
+       "py": "yǐng zi cháng cháng de"
+      }
+     ],
+     "do": [
+      {
+       "id": "sh",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ru",
+     "line": [
+      "旁白",
+      "尺子，用来量影子。"
+     ],
+     "do": [
+      {
+       "id": "ru",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "abacus",
+      "x": 470,
+      "y": 640,
+      "s": 1.1,
+      "id": "ab"
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "gs",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "paper",
+      "x": 1250,
+      "y": 650,
+      "s": 1.1,
+      "id": "pp",
+      "hidden": true
+     },
+     {
+      "art": "star",
+      "x": 700,
+      "y": 160,
+      "s": 1,
+      "id": "st"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "art": "armillary",
+      "x": 1150,
+      "y": 640,
+      "s": 0.9,
+      "id": "ar"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他还造了很多仪器，白天量日，晚上看星。",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "glow"
+       },
+       {
+        "id": "ar",
+        "act": "spin"
+       }
+      ],
+      "py": "tā hái zào le hěn duō yí qì bái tiān liàng rì wǎn shàng kàn xīng"
+     }
+    ],
+    [
+     "旁白",
+     "一年又一年，记下数，算出数。",
+     {
+      "do": [
+       {
+        "id": "ab",
+        "act": "shake"
+       }
+      ],
+      "py": "yī nián yòu yī nián jì xià shù suàn chū shù"
+     }
+    ],
+    [
+     "旁白",
+     "最后算出来：一年，是三百六十五天多一点点。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ab",
+     "line": [
+      "旁白",
+      "算盘，噼里啪啦。"
+     ],
+     "do": [
+      {
+       "id": "ab",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "晚上看星星。"
+     ],
+     "do": [
+      {
+       "id": "st",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "pp",
+     "line": [
+      "旁白",
+      "三百六十五天多一点。"
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ar",
+     "line": [
+      "旁白",
+      "铜环做的仪器，晚上看星。"
+     ],
+     "do": [
+      {
+       "id": "ar",
+       "act": "spin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "paper",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "pp"
+     },
+     {
+      "char": "turtle",
+      "x": 450,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "art": "rice",
+      "x": 1150,
+      "y": 640,
+      "s": 1,
+      "id": "rc",
+      "arg": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "郭守敬和朋友们，编出了新的历法，叫《授时历》。",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "glow"
+       }
+      ],
+      "py": "guō shǒu jìng hé péng yǒu men biān chū le xīn de lì fǎ jiào shòu shí lì"
+     }
+    ],
+    [
+     "旁白",
+     "它算出的一年，和我们今天算的，只差了几十秒。",
+     {
+      "do": [
+       {
+        "id": "rc",
+        "act": "shake"
+       }
+      ],
+      "py": "tā suàn chū de yī nián hé wǒ men jīn tiān suàn de zhǐ chà le jǐ shí miǎo"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "认真量、认真算，时间也能被大家管好。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "rèn zhēn liàng rèn zhēn suàn shí jiān yě néng bèi dà jiā guǎn hǎo"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pp",
+     "line": [
+      "旁白",
+      "新的历法，叫《授时历》。",
+      {
+       "py": "xīn de lì fǎ jiào shòu shí lì"
+      }
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "rc",
+     "line": [
+      "旁白",
+      "农民看日历，知道什么时候种。",
+      {
+       "py": "nóng mín kàn rì lì zhī dào shén me shí hòu zhòng"
+      }
+     ],
+     "do": [
+      {
+       "id": "rc",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "一年是三百六十五天多。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "杆子、影子、太阳，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pole",
+      "x": 500,
+      "y": 640,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "shadow",
+      "x": 500,
+      "y": 650,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "abacus",
+      "x": 1000,
+      "y": 640,
+      "s": 1.1,
+      "id": "c"
+     },
+     {
+      "art": "sun",
+      "x": 1350,
+      "y": 120,
+      "s": 1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "高高的杆子。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "杆子的影子。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "算盘，算数用。",
+      {
+       "py": "suàn pán suàn shù yòng"
+      }
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "太阳，照出影子。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "影子最长，是在什么时候？",
+       {
+        "py": "yǐng zi zuì cháng shì zài shén me shí hòu"
+       }
+      ],
+      "opts": [
+       {
+        "art": "snowflake",
+        "arg": "#9db7d6",
+        "label": "冬天",
+        "ok": true
+       },
+       {
+        "art": "sun",
+        "label": "夏天"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "冬天，太阳低，影子长。",
+       {
+        "py": "dōng tiān tài yáng dī yǐng zi cháng"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "郭守敬用什么东西量影子？",
+       {
+        "py": "guō shǒu jìng yòng shén me dōng xī liàng yǐng zi"
+       }
+      ],
+      "opts": [
+       {
+        "art": "pole",
+        "ok": true
+       },
+       {
+        "art": "kite"
+       },
+       {
+        "art": "bell"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "一根高高的杆子。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "郭守敬算出，一年有多少天？",
+      {
+       "py": "guō shǒu jìng suàn chū yī nián yǒu duō shǎo tiān"
+      }
+     ],
+     "opts": [
+      {
+       "text": "三百六十五天多一点",
+       "ok": true
+      },
+      {
+       "text": "三百天"
+      },
+      {
+       "text": "四百天"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "三百六十五天多一点。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "郭守敬编的历法，叫什么？",
+      {
+       "py": "guō shǒu jìng biān de lì fǎ jiào shén me"
+      }
+     ],
+     "opts": [
+      {
+       "text": "授时历",
+       "ok": true
+      },
+      {
+       "text": "梦溪历"
+      },
+      {
+       "text": "春秋历"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "叫《授时历》。",
+      {
+       "py": "jiào shòu shí lì"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "他用什么办法，量出一年的长短？",
+      {
+       "py": "tā yòng shén me bàn fǎ liàng chū yī nián de cháng duǎn"
+      }
+     ],
+     "opts": [
+      {
+       "text": "量影子",
+       "ok": true
+      },
+      {
+       "text": "数人头"
+      },
+      {
+       "text": "数云朵"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "量杆子的影子，最长的那天，到下一次最长。",
+      {
+       "py": "liàng gān zi de yǐng zi zuì cháng de nà tiān dào xià yī cì zuì cháng"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "为什么一年里，影子会长短不同？",
+      {
+       "py": "wèi shén me yī nián lǐ yǐng zi huì cháng duǎn bù tóng"
+      }
+     ],
+     "opts": [
+      {
+       "text": "太阳的高低不同",
+       "ok": true
+      },
+      {
+       "text": "杆子在长高"
+      },
+      {
+       "text": "风吹的"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "太阳低，影子长；太阳高，影子短。",
+      {
+       "py": "tài yáng dī yǐng zi cháng tài yáng gāo yǐng zi duǎn"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么冬天影子长，夏天影子短？",
+    {
+     "py": "wèi shén me dōng tiān yǐng zi cháng xià tiān yǐng zi duǎn"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pole",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "k"
+     },
+     {
+      "art": "shadow",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "sh"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "夏天，太阳爬得很高，影子短短的。",
+     {
+      "py": "xià tiān tài yáng pá de hěn gāo yǐng zi duǎn duǎn de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "冬天，太阳爬得很低，影子长长的。",
+     {
+      "py": "dōng tiān tài yáng pá de hěn dī yǐng zi cháng cháng de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以量影子，就能知道到了哪个季节。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么一年大约是三百六十五天？",
+    {
+     "py": "wèi shén me yī nián dà yuē shì sān bǎi liù shí wǔ tiān"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pole",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "k"
+     },
+     {
+      "art": "shadow",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "sh"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "地球绕着太阳转一圈，就是一年，大约三百六十五天多一点。",
+     {
+      "py": "dì qiú rào zhe tài yáng zhuǎn yī quān jiù shì yī nián dà yuē sān bǎi liù shí wǔ tiān duō yì diǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以日历里，要每四年多放一天，叫闰年。"
+    ],
+    [
+     "乌龟爷爷",
+     "郭守敬时候没有望远镜，只靠杆子的影子，就量得这样准。",
+     {
+      "py": "guō shǒu jìng shí hòu méi yǒu wàng yuǎn jìng zhǐ kào gān zi de yǐng zi jiù liàng de zhè yàng zhǔn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "节气，也是根据太阳的位置定的。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来量一量影子！"
+  ],
+  "text": "晴天的早上、中午、下午，各选一个时间，在同一个地方立一根筷子或小木棍，用粉笔在地上描出影子，再比一比长短。让孩子发现：中午影子最短，早晚影子长。",
+  "safety": "不要直视太阳；夏天中午别在太阳下晒太久，戴帽子、多喝水；筷子头朝下，别戳到人。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

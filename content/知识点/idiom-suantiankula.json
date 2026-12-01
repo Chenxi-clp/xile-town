@@ -1,0 +1,805 @@
+{
+ "id": "idiom-suantiankula",
+ "module": "idiom",
+ "title": "酸甜苦辣",
+ "group": "吃饭生活",
+ "cover": {
+  "art": "meizi",
+  "bg": "#f6ecd4"
+ },
+ "links": [
+  "idiom-jinjinyouwei",
+  "idiom-liangyaokukou",
+  "story-shennongchangbaicao",
+  "idiom-tonggangongku"
+ ],
+ "titleLine": [
+  "旁白",
+  "酸甜苦辣"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "window",
+      "x": 1400,
+      "y": 420,
+      "s": 0.9
+     },
+     {
+      "art": "table",
+      "x": 760,
+      "y": 665,
+      "s": 1.9
+     },
+     {
+      "art": "meizi",
+      "x": 500,
+      "y": 505,
+      "s": 0.8,
+      "id": "suan",
+      "hidden": true
+     },
+     {
+      "art": "orange",
+      "x": 680,
+      "y": 505,
+      "s": 1.2,
+      "id": "tian",
+      "hidden": true
+     },
+     {
+      "art": "medjar",
+      "x": 860,
+      "y": 505,
+      "s": 0.8,
+      "id": "ku",
+      "hidden": true
+     },
+     {
+      "art": "ricenoodles",
+      "x": 1050,
+      "y": 505,
+      "s": 0.8,
+      "id": "la",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 270,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1280,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "梅子酸，南丰蜜橘甜。",
+     {
+      "do": [
+       {
+        "id": "suan",
+        "act": "show"
+       },
+       {
+        "id": "tian",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "药汤苦，加了辣椒的米粉辣。",
+     {
+      "do": [
+       {
+        "id": "ku",
+        "act": "show"
+       },
+       {
+        "id": "la",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "哎呀，辣辣的，我要喝水！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "酸甜苦辣，就是各种各样的味道。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       },
+       {
+        "id": "suan",
+        "act": "bounce"
+       },
+       {
+        "id": "tian",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "suan",
+     "line": [
+      "团团",
+      "酸酸的梅子！"
+     ],
+     "do": [
+      {
+       "id": "suan",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tian",
+     "line": [
+      "圆圆",
+      "甜甜的蜜橘！"
+     ],
+     "do": [
+      {
+       "id": "tian",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "ku",
+     "line": [
+      "旁白",
+      "苦苦的药汤。"
+     ],
+     "do": [
+      {
+       "id": "ku",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "house",
+      "x": 280,
+      "y": 600,
+      "s": 1.2,
+      "id": "jia"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 700,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 960,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "art": "kite",
+      "x": 1150,
+      "y": 280,
+      "s": 1,
+      "id": "ky",
+      "hidden": true
+     },
+     {
+      "art": "darkcloud",
+      "x": 560,
+      "y": 180,
+      "s": 1.2,
+      "id": "yun",
+      "hidden": true
+     },
+     {
+      "art": "oldwoman",
+      "x": 1300,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#b0563a",
+      "id": "nn"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "日子里有开心，也有不开心。",
+     {
+      "do": [
+       {
+        "id": "ky",
+        "act": "show"
+       },
+       {
+        "id": "yun",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "这些经历，也可以叫酸甜苦辣。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ky",
+        "act": "swing"
+       },
+       {
+        "id": "yun",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "风筝飞起来，心里甜甜的。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "奶奶说：开心难过，都是生活的味道。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "nn",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“酸甜苦辣”。"
+    ],
+    [
+     "乌龟爷爷",
+     "各种味道，也比喻生活中的各种经历。",
+     "苗树",
+     {
+      "py": "gè zhǒng wèi dào yě bǐ yù shēng huó zhōng de gè zhǒng jīng lì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "说各种滋味，比如长大要尝过酸甜苦辣。",
+     "苗树",
+     {
+      "py": "shuō gè zhǒng zī wèi bǐ rú zhǎng dà yào cháng guò suān tián kǔ là"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ky",
+     "line": [
+      "旁白",
+      "风筝飞高啦。"
+     ],
+     "do": [
+      {
+       "id": "ky",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "yun",
+     "line": [
+      "旁白",
+      "乌云来啦。"
+     ],
+     "do": [
+      {
+       "id": "yun",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "nn",
+     "line": [
+      "旁白",
+      "奶奶抱抱你。"
+     ],
+     "do": [
+      {
+       "id": "nn",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "尝一尝味道，点一点！"
+   ],
+   "need": 4,
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 760,
+      "y": 665,
+      "s": 1.9
+     },
+     {
+      "art": "meizi",
+      "x": 500,
+      "y": 505,
+      "s": 0.8,
+      "id": "a"
+     },
+     {
+      "art": "orange",
+      "x": 690,
+      "y": 505,
+      "s": 1.3,
+      "id": "b"
+     },
+     {
+      "art": "medjar",
+      "x": 880,
+      "y": 505,
+      "s": 0.8,
+      "id": "c"
+     },
+     {
+      "art": "ricenoodles",
+      "x": 1080,
+      "y": 505,
+      "s": 0.8,
+      "id": "d"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1330,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "酸！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "甜！"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "苦苦的。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "辣辣的米粉。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "嘴巴张大啦！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪个吃起来甜甜的？"
+      ],
+      "opts": [
+       {
+        "art": "orange",
+        "label": "南丰蜜橘",
+        "ok": true
+       },
+       {
+        "art": "medjar",
+        "label": "药汤"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，蜜橘甜甜的。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪个吃起来酸酸的？"
+      ],
+      "opts": [
+       {
+        "art": "meizi",
+        "label": "梅子",
+        "ok": true
+       },
+       {
+        "art": "bowl",
+        "label": "白米饭"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，梅子酸酸的。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪个喝起来苦苦的？"
+      ],
+      "opts": [
+       {
+        "art": "medjar",
+        "label": "药汤",
+        "ok": true
+       },
+       {
+        "art": "watermelon",
+        "label": "西瓜"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，很多药汤是苦的。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "甜的放进箩筐，酸的放进碗里。"
+    ],
+    "targets": [
+     {
+      "id": "tian",
+      "art": "basket",
+      "x": 500,
+      "y": 600,
+      "s": 2
+     },
+     {
+      "id": "suan",
+      "art": "bowl",
+      "x": 1100,
+      "y": 600,
+      "s": 1.7
+     }
+    ],
+    "pieces": [
+     {
+      "art": "orange",
+      "to": "tian",
+      "line": [
+       "旁白",
+       "蜜橘，甜的。"
+      ]
+     },
+     {
+      "art": "watermelon",
+      "to": "tian",
+      "line": [
+       "旁白",
+       "西瓜，甜的。"
+      ]
+     },
+     {
+      "art": "meizi",
+      "to": "suan",
+      "line": [
+       "旁白",
+       "梅子，酸的。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "味道分好啦！"
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "酸甜苦辣。"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "酸甜苦辣，还能用来比喻什么？"
+      ],
+      "opts": [
+       {
+        "text": "生活里的经历",
+        "ok": true
+       },
+       {
+        "text": "天上的云"
+       },
+       {
+        "text": "衣服大小"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "比喻开心、难过等各种各样的经历。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪句话用对了？"
+      ],
+      "opts": [
+       {
+        "text": "爷爷尝过酸甜苦辣",
+        "ok": true
+       },
+       {
+        "text": "这块布酸甜苦辣"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是说爷爷经历过很多事。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "酸甜苦辣。"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "我们是用什么尝出味道的？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "tuantuan",
+      "x": 560,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "art": "orange",
+      "x": 800,
+      "y": 620,
+      "s": 1.5
+     },
+     {
+      "char": "turtle",
+      "x": 1220,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "舌头上有很多小小的味蕾。",
+     {
+      "py": "shé tou shàng yǒu hěn duō xiǎo xiǎo de wèi lěi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "味蕾尝到味道，就告诉大脑。"
+    ],
+    [
+     "乌龟爷爷",
+     "鼻子闻到香味，也帮忙尝味道。"
+    ],
+    [
+     "乌龟爷爷",
+     "捏着鼻子吃东西，味道就淡了。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "辣，也是一种味道吗？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "ricenoodles",
+      "x": 480,
+      "y": 620,
+      "s": 1.2
+     },
+     {
+      "char": "yuanyuan",
+      "x": 800,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1220,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "舌头尝出的味道，有酸、甜、苦、咸、鲜。"
+    ],
+    [
+     "乌龟爷爷",
+     "辣不太一样，它是一种热热、痛痛的感觉。"
+    ],
+    [
+     "乌龟爷爷",
+     "不过大家说话时，常把酸甜苦辣放在一起。"
+    ],
+    [
+     "乌龟爷爷",
+     "我们江西很多大人爱吃辣，小朋友不用学。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "和大人一起尝一尝味道！"
+  ],
+  "text": "准备一点橘子、一点柠檬水，让孩子尝一尝、说一说是什么味道。再聊聊今天一件开心的事和一件不开心的事。",
+  "safety": "两岁的孩子不尝辣；梅子有核，去核切小再给；药不能当游戏尝。"
+ },
+ "stamp": "百味"
+}

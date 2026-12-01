@@ -1,0 +1,1043 @@
+{
+ "id": "story-zhougongceying",
+ "title": "周公测影",
+ "season": "夏",
+ "cover": {
+  "art": "pole",
+  "bg": "#e8e2d0"
+ },
+ "links": [
+  "jieqi-xiazhi",
+  "festival-dongzhi",
+  "story-guoshoujingxiuli"
+ ],
+ "titleLine": [
+  "旁白",
+  "周公测影",
+  {
+   "py": "zhōu gōng cè yǐng"
+  }
+ ],
+ "stamp": "测影",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "zg",
+      "arg": "#7a5a2f"
+     },
+     {
+      "art": "pole",
+      "x": 450,
+      "y": 640,
+      "s": 1.3,
+      "id": "pl"
+     },
+     {
+      "art": "shadow",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "sh"
+     },
+     {
+      "art": "sun",
+      "x": 1300,
+      "y": 120,
+      "s": 1,
+      "id": "sn"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "三千多年前，有位很有学问的人，叫周公。",
+     {
+      "do": [
+       {
+        "id": "zg",
+        "act": "wave"
+       }
+      ],
+      "py": "sān qiān duō nián qián yǒu wèi hěn yǒu xué wèn de rén jiào zhōu gōng"
+     }
+    ],
+    [
+     "旁白",
+     "他在院子里，立了一根杆子。",
+     {
+      "do": [
+       {
+        "id": "pl",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "太阳一照，地上，就有了影子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sh",
+        "act": "glow"
+       }
+      ],
+      "py": "tài yáng yī zhào dì shàng jiù yǒu le yǐng zi"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zg",
+     "line": [
+      "旁白",
+      "这位是周公。",
+      {
+       "py": "zhè wèi shì zhōu gōng"
+      }
+     ],
+     "do": [
+      {
+       "id": "zg",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "pl",
+     "line": [
+      "旁白",
+      "一根杆子，立在地上。",
+      {
+       "py": "yī gēn gān zi lì zài dì shàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "pl",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "sh",
+     "line": [
+      "旁白",
+      "影子，长长的。",
+      {
+       "py": "yǐng zi cháng cháng de"
+      }
+     ],
+     "do": [
+      {
+       "id": "sh",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 1150,
+      "y": 650,
+      "s": 1,
+      "id": "zg",
+      "arg": "#7a5a2f"
+     },
+     {
+      "art": "pole",
+      "x": 700,
+      "y": 640,
+      "s": 1.3,
+      "id": "pl"
+     },
+     {
+      "art": "shadow",
+      "x": 700,
+      "y": 650,
+      "s": 1.3,
+      "id": "sh"
+     },
+     {
+      "art": "sun",
+      "x": 350,
+      "y": 160,
+      "s": 1,
+      "id": "sn"
+     },
+     {
+      "art": "ruler",
+      "x": 500,
+      "y": 650,
+      "s": 1,
+      "id": "ru"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "早上，太阳低，影子长长的。",
+     {
+      "do": [
+       {
+        "id": "sh",
+        "act": "glow"
+       }
+      ],
+      "py": "zǎo shàng tài yáng dī yǐng zi cháng cháng de"
+     }
+    ],
+    [
+     "旁白",
+     "中午，太阳高，影子短短的。",
+     {
+      "do": [
+       {
+        "id": "sn",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "周公一天一天地量，把影子记下来。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ru",
+        "act": "shake"
+       }
+      ],
+      "py": "zhōu gōng yī tiān yī tiān de liàng bǎ yǐng zi jì xià lái"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sn",
+     "line": [
+      "旁白",
+      "太阳，早晚低，中午高。"
+     ],
+     "do": [
+      {
+       "id": "sn",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ru",
+     "line": [
+      "旁白",
+      "尺子，量影子。"
+     ],
+     "do": [
+      {
+       "id": "ru",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "zg",
+     "line": [
+      "旁白",
+      "周公，认真地量。",
+      {
+       "py": "zhōu gōng rèn zhēn de liàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "zg",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pole",
+      "x": 500,
+      "y": 640,
+      "s": 1.3,
+      "id": "pl"
+     },
+     {
+      "art": "shadow",
+      "x": 500,
+      "y": 650,
+      "s": 0.5,
+      "id": "sh1"
+     },
+     {
+      "art": "pole",
+      "x": 1000,
+      "y": 640,
+      "s": 1.3,
+      "id": "p2"
+     },
+     {
+      "art": "shadow",
+      "x": 1000,
+      "y": 650,
+      "s": 1.6,
+      "id": "sh2"
+     },
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "zg",
+      "arg": "#7a5a2f"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "夏天，中午的影子，最短最短。",
+     {
+      "do": [
+       {
+        "id": "sh1",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "冬天，中午的影子，最长最长。",
+     {
+      "do": [
+       {
+        "id": "sh2",
+        "act": "glow"
+       }
+      ],
+      "py": "dōng tiān zhōng wǔ de yǐng zi zuì cháng zuì cháng"
+     }
+    ],
+    [
+     "旁白",
+     "影子最短的那天，就是夏至；最长的那天，就是冬至。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zg",
+        "act": "nod"
+       }
+      ],
+      "py": "yǐng zi zuì duǎn de nà tiān jiù shì xià zhì zuì cháng de nà tiān jiù shì dōng zhì"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sh1",
+     "line": [
+      "旁白",
+      "夏天，影子短。"
+     ],
+     "do": [
+      {
+       "id": "sh1",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "sh2",
+     "line": [
+      "旁白",
+      "冬天，影子长。",
+      {
+       "py": "dōng tiān yǐng zi cháng"
+      }
+     ],
+     "do": [
+      {
+       "id": "sh2",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "影子会变魔术！",
+      {
+       "py": "yǐng zi huì biàn mó shù"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "turtle"
+     },
+     {
+      "art": "pole",
+      "x": 450,
+      "y": 640,
+      "s": 1.2,
+      "id": "pl"
+     },
+     {
+      "art": "book",
+      "x": 1150,
+      "y": 640,
+      "s": 1,
+      "id": "bk"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "古时候的人，就是这样，用杆子和影子，找到了四季。",
+     {
+      "do": [
+       {
+        "id": "pl",
+        "act": "glow"
+       }
+      ],
+      "py": "gǔ shí hòu de rén jiù shì zhè yàng yòng gān zi hé yǐng zi zhǎo dào le sì jì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "《周髀算经》里，记着周公和商高，讲数学的话。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "glow"
+       }
+      ],
+      "py": "zhōu bì suàn jīng lǐ jì zhe zhōu gōng hé shāng gāo jiǎng shù xué de huà"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "你也可以，立一根小棍子，看看影子怎么变。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pl",
+     "line": [
+      "乌龟爷爷",
+      "杆子，也叫表。"
+     ],
+     "do": [
+      {
+       "id": "pl",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "古书里，记着测影的办法。",
+      {
+       "py": "gǔ shū lǐ jì zhe cè yǐng de bàn fǎ"
+      }
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "试一试，看一看。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "杆子、影子、太阳，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pole",
+      "x": 500,
+      "y": 640,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "shadow",
+      "x": 500,
+      "y": 650,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "sun",
+      "x": 1000,
+      "y": 130,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "ruler",
+      "x": 1300,
+      "y": 650,
+      "s": 1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "高高的杆子。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "杆子的影子。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "太阳，照出影子。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "尺子，量影子。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "slider",
+    "knob": "sun",
+    "ends": [
+     "早上",
+     "中午"
+    ],
+    "intro": [
+     "圆圆",
+     "拖一拖，看太阳变高，影子怎么变！"
+    ],
+    "done": [
+     "乌龟爷爷",
+     "太阳越高，影子越短。"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": "green",
+     "ground": "grass",
+     "items": [
+      {
+       "art": "sun",
+       "x": 300,
+       "y": 400,
+       "s": 1,
+       "id": "sn",
+       "bind": {
+        "x": [
+         300,
+         800
+        ],
+        "y": [
+         400,
+         120
+        ]
+       }
+      },
+      {
+       "art": "pole",
+       "x": 800,
+       "y": 640,
+       "s": 1.3,
+       "id": "pl"
+      },
+      {
+       "art": "shadow",
+       "x": 800,
+       "y": 650,
+       "s": 1,
+       "id": "sh",
+       "bind": {
+        "sx": [
+         1.6,
+         0.3
+        ]
+       }
+      }
+     ]
+    },
+    "marks": [
+     {
+      "at": 0.5,
+      "line": [
+       "旁白",
+       "太阳升高了，影子在变短。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "影子最短，是什么时候？"
+      ],
+      "opts": [
+       {
+        "text": "中午",
+        "ok": true
+       },
+       {
+        "text": "早上"
+       },
+       {
+        "text": "晚上"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "中午太阳最高，影子最短。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "周公用什么东西测影子？",
+      {
+       "py": "zhōu gōng yòng shén me dōng xī cè yǐng zi"
+      }
+     ],
+     "opts": [
+      {
+       "art": "pole",
+       "ok": true
+      },
+      {
+       "art": "kite"
+      },
+      {
+       "art": "bell"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "一根杆子，叫“表”。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "一年里，中午影子最短的那天，是什么节气？"
+     ],
+     "opts": [
+      {
+       "text": "夏至",
+       "ok": true
+      },
+      {
+       "text": "冬至"
+      },
+      {
+       "text": "立春"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "夏至，太阳最高。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "一年里，影子最长的那天，是什么节气？",
+      {
+       "py": "yī nián lǐ yǐng zi zuì cháng de nà tiān shì shén me jié qì"
+      }
+     ],
+     "opts": [
+      {
+       "text": "冬至",
+       "ok": true
+      },
+      {
+       "text": "夏至"
+      },
+      {
+       "text": "清明"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "冬至，太阳最低，影子最长。",
+      {
+       "py": "dōng zhì tài yáng zuì dī yǐng zi zuì cháng"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "周公测影，是在哪本书里？",
+      {
+       "py": "zhōu gōng cè yǐng shì zài nǎ běn shū lǐ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "周髀算经",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "西游记"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《周髀算经》，是一本很老的数学和天文书。",
+      {
+       "py": "zhōu bì suàn jīng shì yī běn hěn lǎo de shù xué hé tiān wén shū"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "太阳高低，影子为什么会变？",
+    {
+     "py": "tài yáng gāo dī yǐng zi wèi shén me huì biàn"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sun",
+      "x": 800,
+      "y": 150,
+      "s": 1,
+      "id": "s"
+     },
+     {
+      "art": "pole",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "p"
+     },
+     {
+      "art": "shadow",
+      "x": 800,
+      "y": 650,
+      "s": 0.6,
+      "id": "sh"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "光是直直走的，杆子挡住了光，就有影子。"
+    ],
+    [
+     "乌龟爷爷",
+     "太阳低低的，光是斜着的，影子被拉得长长的。",
+     {
+      "py": "tài yáng dī dī de guāng shì xié zhe de yǐng zi bèi lā de cháng cháng de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "太阳高高的，光差不多直着照下来，影子就短短的。",
+     {
+      "py": "tài yáng gāo gāo de guāng chà bu duō zhí zhe zhào xià lái yǐng zi jiù duǎn duǎn de"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么夏天太阳高，冬天低？",
+    {
+     "py": "wèi shén me xià tiān tài yáng gāo dōng tiān dī"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sun",
+      "x": 800,
+      "y": 150,
+      "s": 1,
+      "id": "s"
+     },
+     {
+      "art": "pole",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "p"
+     },
+     {
+      "art": "shadow",
+      "x": 800,
+      "y": 650,
+      "s": 0.6,
+      "id": "sh"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "地球是歪着身子，绕着太阳转的。",
+     {
+      "py": "dì qiú shì wāi zhe shēn zi rào zhe tài yáng zhuǎn de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "夏天，我们这边朝着太阳，太阳在天上爬得很高，影子最短。",
+     {
+      "py": "xià tiān wǒ men zhè biān cháo zhe tài yáng tài yáng zài tiān shàng pá de hěn gāo yǐng zi zuì duǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "冬天，我们这边背着一点，太阳爬得低，影子最长。",
+     {
+      "py": "dōng tiān wǒ men zhè biān bèi zhe yì diǎn tài yáng pá de dī yǐng zi zuì cháng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "古人量影子，就是为了找到夏至和冬至，把一年分成四季。",
+     {
+      "py": "gǔ rén liàng yǐng zi jiù shì wèi le zhǎo dào xià zhì hé dōng zhì bǎ yī nián fēn chéng sì jì"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来量影子！"
+  ],
+  "text": "晴天，在院子里立一根小棍子（或让孩子站好），早上、中午、下午各看一次影子，用粉笔描出来，比一比长短。可以对着节气里的夏至和冬至再做一次。",
+  "safety": "不要直视太阳；夏天中午别在太阳下晒太久，戴帽子、多喝水；棍子头朝下，别戳到人。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

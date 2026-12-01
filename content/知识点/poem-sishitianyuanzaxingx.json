@@ -1,0 +1,870 @@
+{
+ "id": "poem-sishitianyuanzaxingx",
+ "module": "poem",
+ "title": "四时田园杂兴（昼出耘田夜绩麻）",
+ "group": "四季",
+ "date": {
+  "type": "jieqi",
+  "name": "芒种"
+ },
+ "season": "夏",
+ "cover": {
+  "art": "watermelon",
+  "bg": "#e2f0d8"
+ },
+ "links": [
+  "jieqi-mangzhong",
+  "poem-sishitianyuanzaxing",
+  "poem-suojian"
+ ],
+ "titleLine": [
+  "旁白",
+  "四时田园杂兴，昼出耘田夜绩麻",
+  {
+   "py": "sì shí tián yuán zá xìng zhòu chū yún tián yè jì má",
+   "tts": "四时田园杂幸，昼出耘田夜绩麻"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "farmer",
+      "x": 500,
+      "y": 620,
+      "id": "fm",
+      "hidden": true
+     },
+     {
+      "art": "hoe",
+      "x": 650,
+      "y": 620,
+      "id": "ho",
+      "hidden": true
+     },
+     {
+      "art": "paddy",
+      "x": 1000,
+      "y": 630,
+      "id": "pd"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1300,
+      "y": 650,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "这是宋朝的范成大，写的夏天农村。"
+    ],
+    [
+     "旁白",
+     "白天，大人们到田里除草。",
+     {
+      "do": [
+       {
+        "id": "fm",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "ho",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "他们好辛苦呀！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "fm",
+     "line": [
+      "旁白",
+      "农民伯伯在田里干活。"
+     ],
+     "do": [
+      {
+       "id": "fm",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "pd",
+     "line": [
+      "旁白",
+      "稻田绿绿的。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "night",
+    "mountains": "ink",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "house",
+      "x": 1100,
+      "y": 600,
+      "id": "hs"
+     },
+     {
+      "art": "oillamp",
+      "x": 700,
+      "y": 560,
+      "id": "lp",
+      "hidden": true
+     },
+     {
+      "art": "woman",
+      "x": 500,
+      "y": 620,
+      "arg": "#8a5a9a",
+      "id": "wm"
+     },
+     {
+      "art": "spinningwheel",
+      "x": 620,
+      "y": 620,
+      "id": "sw"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 900,
+      "y": 650,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "晚上，家里点起了灯。",
+     {
+      "do": [
+       {
+        "id": "lp",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "大人们在灯下，把麻搓成线。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sw",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "每个人都有自己的活儿！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sw",
+     "line": [
+      "旁白",
+      "纺车转呀转。",
+      {
+       "py": "fǎng chē zhuàn ya zhuàn",
+       "tts": "纺车赚呀赚。"
+      }
+     ],
+     "do": [
+      {
+       "id": "sw",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "lp",
+     "line": [
+      "旁白",
+      "灯亮亮的。"
+     ],
+     "do": [
+      {
+       "id": "lp",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "mulberry",
+      "x": 350,
+      "y": 600,
+      "s": 1.4,
+      "id": "mb"
+     },
+     {
+      "art": "boy",
+      "x": 700,
+      "y": 620,
+      "id": "by",
+      "hidden": true
+     },
+     {
+      "art": "watermelon",
+      "x": 900,
+      "y": 640,
+      "id": "wm",
+      "hidden": true
+     },
+     {
+      "art": "seedling",
+      "x": 1000,
+      "y": 630,
+      "arg": 1,
+      "id": "sd",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 650,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "小孙子还不会种地，也不会织布。",
+     {
+      "do": [
+       {
+        "id": "by",
+        "act": "enter",
+        "from": "right"
+       }
+      ],
+      "py": "xiǎo sūn zi hái bú huì zhòng dì yě bú huì zhī bù",
+      "tts": "小孙子还不会众地，也不会织布。"
+     }
+    ],
+    [
+     "旁白",
+     "他躲在桑树的绿荫下，也学着种瓜。",
+     {
+      "do": [
+       {
+        "id": "sd",
+        "act": "grow"
+       },
+       {
+        "id": "wm",
+        "act": "show"
+       }
+      ],
+      "py": "tā duǒ zài sāng shù de lǜ yīn xià yě xué zhe zhòng guā",
+      "tts": "他躲在桑树的绿荫下，也学着众瓜。"
+     }
+    ],
+    [
+     "圆圆",
+     "我也来学种瓜！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "wǒ yě lái xué zhòng guā",
+      "tts": "我也来学众瓜！"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "mb",
+     "line": [
+      "旁白",
+      "桑树的绿荫凉凉的。"
+     ],
+     "do": [
+      {
+       "id": "mb",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "by",
+     "line": [
+      "旁白",
+      "小孙子认真地学。"
+     ],
+     "do": [
+      {
+       "id": "by",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "farmer",
+      "x": 300,
+      "y": 620,
+      "id": "fm"
+     },
+     {
+      "art": "spinningwheel",
+      "x": 600,
+      "y": 620,
+      "id": "sw"
+     },
+     {
+      "art": "mulberry",
+      "x": 900,
+      "y": 600,
+      "s": 1.2,
+      "id": "mb"
+     },
+     {
+      "art": "watermelon",
+      "x": 1200,
+      "y": 640,
+      "id": "wm"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "昼出耘田夜绩麻，",
+     {
+      "do": [
+       {
+        "id": "fm",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "村庄儿女各当家。",
+     {
+      "do": [
+       {
+        "id": "sw",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "童孙未解供耕织，",
+     {
+      "do": [
+       {
+        "id": "mb",
+        "act": "sway"
+       }
+      ],
+      "py": "tóng sūn wèi jiě gòng gēng zhī",
+      "tts": "童孙未解共耕织，"
+     }
+    ],
+    [
+     "旁白读诗",
+     "也傍桑阴学种瓜。",
+     {
+      "do": [
+       {
+        "id": "wm",
+        "act": "bounce"
+       }
+      ],
+      "py": "yě bàng sāng yīn xué zhòng guā",
+      "tts": "也傍桑阴学众瓜。"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "mb",
+     "line": [
+      "旁白",
+      "桑树下，学种瓜。",
+      {
+       "py": "sāng shù xià xué zhòng guā",
+       "tts": "桑树下，学众瓜。"
+      }
+     ]
+    },
+    {
+     "id": "wm",
+     "line": [
+      "旁白",
+      "瓜长大啦。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "夏天的农村，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "farmer",
+      "x": 300,
+      "y": 620,
+      "id": "a"
+     },
+     {
+      "art": "hoe",
+      "x": 500,
+      "y": 620,
+      "id": "b"
+     },
+     {
+      "art": "mulberry",
+      "x": 800,
+      "y": 600,
+      "s": 1.2,
+      "id": "c"
+     },
+     {
+      "art": "watermelon",
+      "x": 1100,
+      "y": 640,
+      "id": "d"
+     },
+     {
+      "art": "spinningwheel",
+      "x": 1350,
+      "y": 620,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "农民伯伯在干活。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "锄头用来除草。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "桑树的绿荫凉凉的。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "大西瓜！"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "纺车转呀转。",
+      {
+       "py": "fǎng chē zhuàn ya zhuàn",
+       "tts": "纺车赚呀赚。"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "readalong",
+    "record": true,
+    "lines": [
+     [
+      "旁白读诗",
+      "昼出耘田夜绩麻，"
+     ],
+     [
+      "旁白读诗",
+      "村庄儿女各当家。"
+     ],
+     [
+      "旁白读诗",
+      "童孙未解供耕织，",
+      {
+       "py": "tóng sūn wèi jiě gòng gēng zhī",
+       "tts": "童孙未解共耕织，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "也傍桑阴学种瓜。",
+      {
+       "py": "yě bàng sāng yīn xué zhòng guā",
+       "tts": "也傍桑阴学众瓜。"
+      }
+     ]
+    ],
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "白天，大人们在田里做什么？"
+      ],
+      "opts": [
+       {
+        "art": "hoe",
+        "label": "除草",
+        "ok": true
+       },
+       {
+        "art": "book",
+        "label": "看书"
+       },
+       {
+        "art": "kite",
+        "label": "放风筝"
+       }
+      ],
+      "after": [
+       "旁白",
+       "白天，大人们在田里除草。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "小孙子在桑树下学种什么？",
+       {
+        "py": "xiǎo sūn zi zài sāng shù xià xué zhòng shén me",
+        "tts": "小孙子在桑树下学众什么？"
+       }
+      ],
+      "opts": [
+       {
+        "art": "watermelon",
+        "label": "瓜",
+        "ok": true
+       },
+       {
+        "art": "pear",
+        "label": "梨"
+       },
+       {
+        "art": "orange",
+        "label": "橘子"
+       }
+      ],
+      "after": [
+       "旁白",
+       "他学着种瓜。",
+       {
+        "py": "tā xué zhe zhòng guā",
+        "tts": "他学着众瓜。"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "readalong",
+    "record": true,
+    "lines": [
+     [
+      "旁白读诗",
+      "昼出耘田夜绩麻，"
+     ],
+     [
+      "旁白读诗",
+      "村庄儿女各当家。"
+     ],
+     [
+      "旁白读诗",
+      "童孙未解供耕织，",
+      {
+       "py": "tóng sūn wèi jiě gòng gēng zhī",
+       "tts": "童孙未解共耕织，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "也傍桑阴学种瓜。",
+      {
+       "py": "yě bàng sāng yīn xué zhòng guā",
+       "tts": "也傍桑阴学众瓜。"
+      }
+     ]
+    ],
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "《四时田园杂兴（昼出耘田夜绩麻）》是谁写的？",
+       {
+        "py": "sì shí tián yuán zá xìng zhòu chū yún tián yè jì má shì shuí xiě de",
+        "tts": "《四时田园杂幸（昼出耘田夜绩麻）》是谁写的？"
+       }
+      ],
+      "opts": [
+       {
+        "text": "范成大",
+        "ok": true
+       },
+       {
+        "text": "陆游"
+       },
+       {
+        "text": "苏轼"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是宋朝的范成大。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "“耘田”，是做什么？"
+      ],
+      "opts": [
+       {
+        "text": "给田里除草",
+        "ok": true
+       },
+       {
+        "text": "给田里盖房"
+       },
+       {
+        "text": "给田里浇酒"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "耘田，就是在田里除草。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“绩麻”，是做什么？"
+      ],
+      "opts": [
+       {
+        "text": "把麻搓成线",
+        "ok": true
+       },
+       {
+        "text": "吃麻糕"
+       },
+       {
+        "text": "种麻"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "绩麻，是把麻搓成线，用来织布。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么要给田里除草？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "farmer",
+      "x": 700,
+      "y": 620
+     },
+     {
+      "art": "hoe",
+      "x": 900,
+      "y": 620
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "草会和庄稼抢水喝、抢肥料吃、抢太阳晒。"
+    ],
+    [
+     "乌龟爷爷",
+     "把草拔掉，庄稼才能长得又高又壮。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "夏天的农民，为什么这么忙？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "farmer",
+      "x": 700,
+      "y": 620
+     },
+     {
+      "art": "sun",
+      "x": 300,
+      "y": 150
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "夏天，田里的活特别多，草也长得快。"
+    ],
+    [
+     "乌龟爷爷",
+     "中午太阳大，特别热，大家就早上、傍晚多干一点。"
+    ],
+    [
+     "乌龟爷爷",
+     "芒种，就是忙着种稻子的时候。",
+     {
+      "py": "máng zhòng jiù shì máng zhe zhòng dào zi de shí hòu",
+      "tts": "芒种，就是忙着众稻子的时候。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "我们江西的农民伯伯，这时候忙着插秧。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "夏天，我们也来种一粒瓜子吧！",
+   {
+    "py": "xià tiān wǒ men yě lái zhòng yī lì guā zi ba",
+    "tts": "夏天，我们也来众一粒瓜子吧！"
+   }
+  ],
+  "text": "芒种前后，带孩子种一粒西瓜子或黄瓜子在小花盆里，每天浇一点水，看它发芽。读“也傍桑阴学种瓜”。",
+  "safety": "小瓜子不要放进嘴里，两岁孩子要大人看着；浇水后擦干地面，防滑；玩土后洗手。"
+ },
+ "stamp": "昼出耘田"
+}

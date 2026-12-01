@@ -1,0 +1,697 @@
+{
+ "id": "idiom-yimuliaoran",
+ "module": "idiom",
+ "title": "一目了然",
+ "group": "数字",
+ "cover": {
+  "art": "orange",
+  "bg": "#fdeccf"
+ },
+ "links": [
+  "idiom-wuhuabamen",
+  "idiom-wanliwuyun"
+ ],
+ "titleLine": [
+  "旁白",
+  "一目了然",
+  {
+   "py": "yī mù liǎo rán"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "shop",
+      "id": "shop",
+      "x": 280,
+      "y": 610,
+      "s": 1.1
+     },
+     {
+      "art": "table",
+      "id": "tb",
+      "x": 900,
+      "y": 640,
+      "s": 1.5
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 530,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1360,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "orange",
+      "id": "o",
+      "x": 700,
+      "y": 505,
+      "s": 1.4,
+      "hidden": true
+     },
+     {
+      "art": "pear",
+      "id": "pr",
+      "x": 900,
+      "y": 505,
+      "s": 1.2,
+      "hidden": true
+     },
+     {
+      "art": "watermelon",
+      "id": "wm",
+      "x": 1100,
+      "y": 505,
+      "s": 1.1,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "小店里，圆圆帮忙摆水果。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "橘子、梨、西瓜，一样一样摆整齐。",
+     {
+      "do": [
+       {
+        "id": "o",
+        "act": "show"
+       },
+       {
+        "id": "pr",
+        "act": "show"
+       },
+       {
+        "id": "wm",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "有什么水果，看一眼就清楚啦。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "o",
+        "act": "bounce"
+       },
+       {
+        "id": "pr",
+        "act": "bounce"
+       },
+       {
+        "id": "wm",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "一目了然！梨在中间！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "pr",
+        "act": "glow"
+       }
+      ],
+      "py": "yī mù liǎo rán lí zài zhōng jiān"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "o",
+     "line": [
+      "旁白",
+      "橘子，黄黄的。"
+     ]
+    },
+    {
+     "id": "pr",
+     "line": [
+      "旁白",
+      "梨，水灵灵。"
+     ]
+    },
+    {
+     "id": "wm",
+     "line": [
+      "团团",
+      "大西瓜！"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 450,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1200,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "table",
+      "id": "tb",
+      "x": 820,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "art": "paper",
+      "id": "pp",
+      "x": 820,
+      "y": 520,
+      "s": 1.5,
+      "hidden": true
+     },
+     {
+      "art": "book",
+      "id": "bk",
+      "x": 690,
+      "y": 520,
+      "s": 1.0,
+      "hidden": true
+     },
+     {
+      "art": "brush",
+      "id": "br",
+      "x": 990,
+      "y": 520,
+      "s": 1.0,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "书桌收干净了，东西摆得好好的。",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "show"
+       },
+       {
+        "id": "bk",
+        "act": "show"
+       },
+       {
+        "id": "br",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "一目了然，就是一眼看得清清楚楚。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ],
+      "py": "yī mù liǎo rán jiù shì yī yǎn kàn de qīng qīng chǔ chǔ"
+     }
+    ],
+    [
+     "圆圆",
+     "我的画笔在哪儿？一眼就看到了。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "br",
+        "act": "glow"
+       },
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "brush"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "要是乱成一堆，就找不到啦。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“一目了然”。",
+     {
+      "py": "zhè jiù shì chéng yǔ yī mù liǎo rán"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "意思是一眼看过去，就全明白了。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "人们常用它来说一看就懂，比如这张图画，一目了然。",
+     "苗树",
+     {
+      "py": "rén men cháng yòng tā lái shuō yī kàn jiù dǒng bǐ rú zhè zhāng tú huà yī mù liǎo rán"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "书放好了。"
+     ]
+    },
+    {
+     "id": "br",
+     "line": [
+      "圆圆",
+      "画笔在这里。"
+     ]
+    },
+    {
+     "id": "pp",
+     "line": [
+      "团团",
+      "白白的纸。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "水果摆整齐啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "orange",
+      "id": "a",
+      "x": 350,
+      "y": 600,
+      "s": 2.0
+     },
+     {
+      "art": "pear",
+      "id": "b",
+      "x": 680,
+      "y": 600,
+      "s": 1.6
+     },
+     {
+      "art": "watermelon",
+      "id": "c",
+      "x": 1000,
+      "y": 600,
+      "s": 1.6
+     },
+     {
+      "art": "persimmon",
+      "id": "d",
+      "x": 1320,
+      "y": 610,
+      "s": 1.0
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "橘子。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "梨。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "团团",
+      "西瓜！"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "柿子树。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "一眼就能看清楚，叫什么？"
+      ],
+      "opts": [
+       {
+        "text": "一目了然",
+        "ok": true
+       },
+       {
+        "text": "看不清楚"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，一目了然，一眼就明白。",
+       {
+        "py": "duì yī mù liǎo rán yī yǎn jiù míng bái"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "帮忙摆水果，让大家一眼看清楚。"
+    ],
+    "targets": [
+     {
+      "id": "a",
+      "art": "basket",
+      "x": 450,
+      "y": 500,
+      "s": 1.8
+     },
+     {
+      "id": "b",
+      "art": "plate",
+      "x": 1150,
+      "y": 500,
+      "s": 2.0
+     }
+    ],
+    "pieces": [
+     {
+      "art": "orange",
+      "to": "a",
+      "line": [
+       "旁白",
+       "橘子进箩筐。"
+      ]
+     },
+     {
+      "art": "pear",
+      "to": "b",
+      "line": [
+       "旁白",
+       "梨放进盘子。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "摆得整整齐齐，一目了然！",
+     {
+      "py": "bǎi dé zhěng zhěng qí qí yī mù liǎo rán"
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "一目了然",
+      {
+       "py": "yī mù liǎo rán"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "一目了然里的“目”，是什么？",
+       {
+        "py": "yī mù liǎo rán lǐ de mù shì shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "眼睛",
+        "ok": true
+       },
+       {
+        "text": "木头"
+       },
+       {
+        "text": "耳朵"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "目，就是眼睛。看一眼，就清楚了。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪句话，用对了一目了然？",
+       {
+        "py": "nǎ jù huà yòng duì le yī mù liǎo rán"
+       }
+      ],
+      "opts": [
+       {
+        "text": "书摆好一目了然",
+        "ok": true
+       },
+       {
+        "text": "闭眼一目了然"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，摆得清楚，看一眼就明白。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "一目了然",
+      {
+       "py": "yī mù liǎo rán"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么摆整齐了，就好找？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "basket",
+      "id": "b1",
+      "x": 650,
+      "y": 620,
+      "s": 1.4
+     },
+     {
+      "art": "basket",
+      "id": "b2",
+      "x": 900,
+      "y": 620,
+      "s": 1.4
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 420,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "一样的东西放在一起。"
+    ],
+    [
+     "乌龟爷爷",
+     "每样东西，有自己固定的家。"
+    ],
+    [
+     "乌龟爷爷",
+     "眼睛一看，就知道它在哪儿。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "一目了然的第三个字，怎么读？",
+    {
+     "py": "yī mù liǎo rán de dì sān gè zì zěn me dú"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 450,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "slips",
+      "id": "s",
+      "x": 780,
+      "y": 620,
+      "s": 1.4
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这里读辽，一目了然。",
+     {
+      "py": "zhè lǐ dú liáo yī mù liǎo rán"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "了然，是清楚、明白的意思。",
+     {
+      "py": "liǎo rán shì qīng chǔ míng bái de yì si"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "目是眼睛。合起来，就是一眼看明白。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "和家人一起，把玩具分类摆好吧！"
+  ],
+  "text": "和孩子一起把积木、画笔、书分成三堆摆好，摆完让孩子指一指每样东西在哪里，说一句“一目了然”。",
+  "safety": "小零件收进带盖的盒子，别让两岁的孩子放进嘴里。"
+ },
+ "stamp": "了然"
+}

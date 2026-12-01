@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>动画实验台</title>
+<!-- 动画自查：/anim-lab.html?item=festival-laba&page=4&line=2&art=ink  画出那一页，再直接执行第 line 句的动作（不放声音），方便连拍看动作 -->
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#000}#w{position:absolute;inset:0}</style><div id="w"></div>
+<script type="module">
+import { scene } from './src/art/scenery.js'
+import { runActions, turnPage } from './src/art/actions.js'
+await new FontFace('XileKai', 'url(/fonts/wenkai.woff2)').load().then(f => document.fonts.add(f)).catch(() => {})
+const q = new URLSearchParams(location.search)
+const data = await (await fetch('/content/items/' + q.get('item') + '.json')).json()
+const pg = data.story[+(q.get('page') || 0)], li = +(q.get('line') || 0)
+const w = document.getElementById('w')
+const { svg, pieces } = scene(pg.scene, { align: 'xMidYMax' })
+w.append(svg)
+// 这句之前的句子：动作直接摆成做完的样子
+pg.lines.slice(0, li).forEach(l => runActions(l.do, pieces, { instant: true }))
+window.go = () => runActions(pg.lines[li]?.do, pieces)
+// 翻页衔接：?next=1 时，go2() 翻到下一页
+window.go2 = () => { const n = scene(data.story[+(q.get('page') || 0) + 1].scene, { align: 'xMidYMax' }); w.append(n.svg); turnPage(svg, n.svg) }
+window.ready = true
+</script>

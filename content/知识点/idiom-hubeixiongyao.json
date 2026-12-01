@@ -1,0 +1,728 @@
+{
+ "id": "idiom-hubeixiongyao",
+ "module": "idiom",
+ "title": "虎背熊腰",
+ "group": "动物",
+ "cover": {
+  "art": "bear",
+  "bg": "#efe0cb",
+  "arg": false
+ },
+ "links": [
+  "idiom-hutouhunao",
+  "idiom-shenglonghuohu",
+  "idiom-longtenghuyue"
+ ],
+ "titleLine": [
+  "旁白",
+  "虎背熊腰"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "tiger",
+      "x": 380,
+      "y": 650,
+      "s": 1.8,
+      "id": "tg"
+     },
+     {
+      "art": "bear",
+      "x": 1180,
+      "y": 650,
+      "s": 1.4,
+      "arg": false,
+      "id": "br",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 760,
+      "y": 650,
+      "s": 1.45,
+      "arg": "#a8552f",
+      "id": "mn",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 140,
+      "y": 665,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 665,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "看，大老虎的背，又宽又厚！",
+     {
+      "do": [
+       {
+        "id": "tg",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "大熊的腰，又粗又壮！",
+     {
+      "do": [
+       {
+        "id": "br",
+        "act": "enter",
+        "from": "right"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "一个叔叔长得高大结实。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "mn",
+        "act": "show"
+       },
+       {
+        "id": "mn",
+        "act": "bounce"
+       }
+      ],
+      "py": "yí gè shū shū zhǎng de gāo dà jiē shí"
+     }
+    ],
+    [
+     "旁白",
+     "背像虎、腰像熊，就是虎背熊腰。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tg",
+        "act": "glow"
+       },
+       {
+        "id": "br",
+        "act": "glow"
+       },
+       {
+        "id": "mn",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tg",
+     "line": [
+      "旁白",
+      "老虎的背宽宽的。"
+     ],
+     "do": [
+      {
+       "id": "tg",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "br",
+     "line": [
+      "旁白",
+      "大熊胖胖壮壮。"
+     ],
+     "do": [
+      {
+       "id": "br",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "mn",
+     "line": [
+      "旁白",
+      "叔叔真结实。"
+     ],
+     "do": [
+      {
+       "id": "mn",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "shop",
+      "x": 300,
+      "y": 610,
+      "s": 1.2
+     },
+     {
+      "art": "man",
+      "x": 750,
+      "y": 650,
+      "s": 1.45,
+      "arg": "#a8552f",
+      "id": "mn"
+     },
+     {
+      "art": "carrypole",
+      "x": 750,
+      "y": 650,
+      "s": 1.2,
+      "id": "cp",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1340,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "叔叔帮小卖部挑货，一点也不费力。",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "show"
+       },
+       {
+        "id": "mn",
+        "act": "walk",
+        "dx": 80
+       },
+       {
+        "id": "cp",
+        "act": "walk",
+        "dx": 96
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "叔叔虎背熊腰，力气真大！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我多吃饭、多运动，也长结实！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "这个词常夸大人身材高大健壮。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "mn",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“虎背熊腰”。"
+    ],
+    [
+     "乌龟爷爷",
+     "背像老虎宽，腰像熊粗，身体强壮。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "形容人高大强壮，比如运动员虎背熊腰。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cp",
+     "line": [
+      "旁白",
+      "扁担挑着两个筐。"
+     ],
+     "do": [
+      {
+       "id": "cp",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "mn",
+     "line": [
+      "旁白",
+      "叔叔笑呵呵。"
+     ],
+     "do": [
+      {
+       "id": "mn",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "看我的小胳膊！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "老虎和大熊，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "tiger",
+      "x": 420,
+      "y": 650,
+      "s": 1.8,
+      "id": "a"
+     },
+     {
+      "art": "bear",
+      "x": 850,
+      "y": 650,
+      "s": 1.4,
+      "arg": false,
+      "id": "b"
+     },
+     {
+      "art": "man",
+      "x": 1130,
+      "y": 650,
+      "s": 1.4,
+      "arg": "#a8552f",
+      "id": "c"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1370,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "大老虎。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "大棕熊。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "结实的叔叔。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也壮壮的！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "虎背熊腰，腰像哪个动物？"
+      ],
+      "opts": [
+       {
+        "art": "bear",
+        "label": "熊",
+        "arg": false,
+        "ok": true
+       },
+       {
+        "art": "rabbit",
+        "label": "兔子"
+       },
+       {
+        "art": "monkey",
+        "label": "猴子"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，腰像熊。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "背像哪个动物？"
+      ],
+      "opts": [
+       {
+        "art": "tiger",
+        "label": "老虎",
+        "ok": true
+       },
+       {
+        "art": "mouse",
+        "label": "老鼠"
+       },
+       {
+        "art": "crane",
+        "label": "白鹤"
+       }
+      ],
+      "after": [
+       "旁白",
+       "背像老虎。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "虎背熊腰。"
+     ],
+     [
+      "旁白读诗",
+      "叔叔长得虎背熊腰。",
+      {
+       "py": "shū shū zhǎng de hǔ bèi xióng yāo"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "“虎背熊腰”形容人怎么样？"
+      ],
+      "opts": [
+       {
+        "text": "高大健壮",
+        "ok": true
+       },
+       {
+        "text": "瘦瘦小小"
+       },
+       {
+        "text": "很怕冷"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "形容人身体魁梧健壮。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "虎背熊腰里，有哪两种动物？"
+      ],
+      "opts": [
+       {
+        "text": "虎和熊",
+        "ok": true
+       },
+       {
+        "text": "龙和马"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是老虎和熊。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪一句话用得对？",
+       {
+        "py": "nǎ yī jù huà yòng de duì"
+       }
+      ],
+      "opts": [
+       {
+        "text": "高大的叔叔",
+        "ok": true
+       },
+       {
+        "text": "刚出生的娃娃"
+       }
+      ],
+      "after": [
+       "旁白",
+       "这个词常常夸高大结实的大人。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "虎背熊腰。"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "熊冬天怎么过？"
+   ],
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "items": [
+     {
+      "art": "bear",
+      "x": 600,
+      "y": 650,
+      "s": 1.6,
+      "arg": true
+     },
+     {
+      "art": "pine",
+      "x": 300,
+      "y": 610,
+      "s": 0.9,
+      "arg": true
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "天冷了，食物变少。"
+    ],
+    [
+     "乌龟爷爷",
+     "很多熊会先吃得饱饱的，长一身肉。",
+     {
+      "py": "hěn duō xióng huì xiān chī de bǎo bǎo de zhǎng yī shēn ròu"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "然后躲进洞里，长长地睡一觉。",
+     {
+      "py": "rán hòu duǒ jìn dòng lǐ cháng cháng de shuì yī jiào"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这叫冬眠。春天再出来。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "怎样让身体长得结实？",
+    {
+     "py": "zěn yàng ràng shēn tǐ zhǎng de jiē shí"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "x": 500,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 800,
+      "y": 665,
+      "s": 0.9,
+      "id": "tt"
+     },
+     {
+      "art": "bowl",
+      "x": 950,
+      "y": 640,
+      "s": 1
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "饭、菜、肉、蛋、奶，样样吃一些。"
+    ],
+    [
+     "乌龟爷爷",
+     "天天跑跑跳跳，晒晒太阳。"
+    ],
+    [
+     "乌龟爷爷",
+     "晚上早点睡，睡得足。",
+     {
+      "py": "wǎn shàng zǎo diǎn shuì shuì de zú"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "每个人高矮胖瘦不一样，健康最重要。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "学一学大熊走路吧！"
+  ],
+  "text": "和孩子学大熊慢慢走、学老虎弓起背伸懒腰，再一起抬一抬轻东西，感受自己的力气。",
+  "safety": "只抬轻的东西，两岁孩子别搬重物。"
+ },
+ "stamp": "健壮"
+}

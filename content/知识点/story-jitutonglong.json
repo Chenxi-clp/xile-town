@@ -1,0 +1,1067 @@
+{
+ "id": "story-jitutonglong",
+ "title": "鸡兔同笼",
+ "season": "春",
+ "cover": {
+  "art": "rabbit",
+  "bg": "#f2eccb"
+ },
+ "links": [
+  "story-zuchongzhisuanyuanzhoulv",
+  "idiom-shouzhudaitu"
+ ],
+ "titleLine": [
+  "旁白",
+  "鸡兔同笼",
+  {
+   "py": "jī tù tóng lóng"
+  }
+ ],
+ "stamp": "数脚",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "fence",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "cg"
+     },
+     {
+      "art": "hen",
+      "x": 700,
+      "y": 630,
+      "s": 0.9,
+      "id": "h1",
+      "hidden": true
+     },
+     {
+      "art": "rabbit",
+      "x": 900,
+      "y": 630,
+      "s": 0.9,
+      "id": "r1",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，有一本数学书，叫《孙子算经》。",
+     {
+      "do": [
+       {
+        "id": "cg",
+        "act": "glow"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu yī běn shù xué shū jiào sūn zǐ suàn jīng"
+     }
+    ],
+    [
+     "旁白",
+     "书里，有个有趣的题。",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "show"
+       },
+       {
+        "id": "r1",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "笼子里，有鸡，也有兔子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "bounce"
+       },
+       {
+        "id": "r1",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cg",
+     "line": [
+      "旁白",
+      "一个大笼子。"
+     ],
+     "do": [
+      {
+       "id": "cg",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "h1",
+     "line": [
+      "旁白",
+      "咯咯咯，是小鸡。"
+     ],
+     "do": [
+      {
+       "id": "h1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "r1",
+     "line": [
+      "旁白",
+      "蹦蹦蹦，是小兔。"
+     ],
+     "do": [
+      {
+       "id": "r1",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "fence",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "cg"
+     },
+     {
+      "art": "hen",
+      "x": 600,
+      "y": 630,
+      "s": 0.9,
+      "id": "h1"
+     },
+     {
+      "art": "rabbit",
+      "x": 800,
+      "y": 630,
+      "s": 0.9,
+      "id": "r1"
+     },
+     {
+      "art": "rabbit",
+      "x": 1000,
+      "y": 630,
+      "s": 0.9,
+      "id": "r2"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "数一数，笼子里，有三个脑袋。",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "bounce"
+       },
+       {
+        "id": "r1",
+        "act": "bounce"
+       },
+       {
+        "id": "r2",
+        "act": "bounce"
+       }
+      ],
+      "py": "shǔ yī shǔ lóng zi lǐ yǒu sān gè nǎo dài"
+     }
+    ],
+    [
+     "旁白",
+     "小鸡有两只脚，小兔有四只脚。",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "shake"
+       },
+       {
+        "id": "r1",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "一共有十只脚。请问：几只鸡，几只兔？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "h1",
+     "line": [
+      "旁白",
+      "小鸡，两只脚。"
+     ],
+     "do": [
+      {
+       "id": "h1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "r1",
+     "line": [
+      "旁白",
+      "小兔，四只脚。"
+     ],
+     "do": [
+      {
+       "id": "r1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "line": [
+      "旁白",
+      "三个脑袋，十只脚。"
+     ],
+     "do": [
+      {
+       "id": "r2",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "fence",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "cg"
+     },
+     {
+      "art": "hen",
+      "x": 600,
+      "y": 630,
+      "s": 0.9,
+      "id": "h1"
+     },
+     {
+      "art": "rabbit",
+      "x": 800,
+      "y": 630,
+      "s": 0.9,
+      "id": "r1"
+     },
+     {
+      "art": "rabbit",
+      "x": 1000,
+      "y": 630,
+      "s": 0.9,
+      "id": "r2"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "圆圆想了个办法：先当它们都是小鸡。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ],
+      "py": "yuán yuán xiǎng le gè bàn fǎ xiān dāng tā men dōu shì xiǎo jī"
+     }
+    ],
+    [
+     "旁白",
+     "三只小鸡，只有六只脚，还少四只。",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "shake"
+       },
+       {
+        "id": "r1",
+        "act": "shake"
+       },
+       {
+        "id": "r2",
+        "act": "shake"
+       }
+      ],
+      "py": "sān zhī xiǎo jī zhǐ yǒu liù zhī jiǎo hái shǎo sì zhī"
+     }
+    ],
+    [
+     "旁白",
+     "一只兔子，比小鸡多两只脚，少四只，就要两只兔子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "r1",
+        "act": "bounce"
+       },
+       {
+        "id": "r2",
+        "act": "bounce"
+       }
+      ],
+      "py": "yī zhī tù zi bǐ xiǎo jī duō liǎng zhī jiǎo shǎo sì zhī jiù yào liǎng zhī tù zi"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "先当它们都是小鸡！",
+      {
+       "py": "xiān dāng tā men dōu shì xiǎo jī"
+      }
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "h1",
+     "line": [
+      "旁白",
+      "一只小鸡。"
+     ],
+     "do": [
+      {
+       "id": "h1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "line": [
+      "旁白",
+      "兔子，多两只脚。"
+     ],
+     "do": [
+      {
+       "id": "r2",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "fence",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "cg"
+     },
+     {
+      "art": "hen",
+      "x": 600,
+      "y": 630,
+      "s": 0.9,
+      "id": "h1"
+     },
+     {
+      "art": "rabbit",
+      "x": 800,
+      "y": 630,
+      "s": 0.9,
+      "id": "r1"
+     },
+     {
+      "art": "rabbit",
+      "x": 1000,
+      "y": 630,
+      "s": 0.9,
+      "id": "r2"
+     },
+     {
+      "char": "turtle",
+      "x": 1330,
+      "y": 660,
+      "s": 0.8,
+      "id": "turtle"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1500,
+      "y": 660,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "答案：一只鸡，两只兔。",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "bounce"
+       },
+       {
+        "id": "r1",
+        "act": "bounce"
+       },
+       {
+        "id": "r2",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "书里原来的题，是三十五个头，九十四只脚。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "答案是：二十三只鸡，十二只兔。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "h1",
+     "line": [
+      "旁白",
+      "一只鸡，两只脚。"
+     ],
+     "do": [
+      {
+       "id": "h1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "你也来数一数脚吧。",
+      {
+       "py": "nǐ yě lái shǔ yī shǔ jiǎo ba"
+      }
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我会数脚啦！",
+      {
+       "py": "wǒ huì shǔ jiǎo la"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "小鸡和小兔，点一点、数一数！",
+    {
+     "py": "xiǎo jī hé xiǎo tù diǎn yì diǎn shǔ yī shǔ"
+    }
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "fence",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "cg"
+     },
+     {
+      "art": "hen",
+      "x": 600,
+      "y": 630,
+      "s": 1,
+      "id": "a"
+     },
+     {
+      "art": "rabbit",
+      "x": 800,
+      "y": 630,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "chick",
+      "x": 1000,
+      "y": 640,
+      "s": 1,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "一只小鸡！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "一只小兔！"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "一只小小鸡。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "cg",
+     "line": [
+      "旁白",
+      "大笼子。"
+     ],
+     "do": [
+      {
+       "id": "cg",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "笼子里有三个头、十只脚。把小鸡、小兔放进笼子，摆一摆！"
+    ],
+    "done": [
+     "乌龟爷爷",
+     "一只小鸡，两只兔子，脚正好十只！",
+     {
+      "py": "yī zhī xiǎo jī liǎng zhī tù zi jiǎo zhèng hǎo shí zhī"
+     }
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": "green",
+     "ground": "grass",
+     "items": []
+    },
+    "targets": [
+     {
+      "id": "cg",
+      "art": "fence",
+      "x": 800,
+      "y": 620,
+      "s": 1.6
+     }
+    ],
+    "pieces": [
+     {
+      "art": "hen",
+      "to": "cg",
+      "line": [
+       "团团",
+       "一只小鸡，两只脚。"
+      ]
+     },
+     {
+      "art": "rabbit",
+      "to": "cg",
+      "line": [
+       "圆圆",
+       "一只小兔，四只脚。"
+      ]
+     },
+     {
+      "art": "rabbit",
+      "to": "cg",
+      "line": [
+       "圆圆",
+       "又一只小兔，一共十只脚！"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "一只小鸡，有几只脚？"
+      ],
+      "opts": [
+       {
+        "text": "两只",
+        "ok": true
+       },
+       {
+        "text": "四只"
+       },
+       {
+        "text": "六只"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "小鸡两只脚，小兔四只脚。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "一只小兔，有几只脚？"
+      ],
+      "opts": [
+       {
+        "text": "四只",
+        "ok": true
+       },
+       {
+        "text": "两只"
+       },
+       {
+        "text": "一只"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "小兔四只脚。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "笼子里有两个头、六只脚，是几只鸡、几只兔？"
+     ],
+     "opts": [
+      {
+       "text": "一只鸡，一只兔",
+       "ok": true
+      },
+      {
+       "text": "两只鸡"
+      },
+      {
+       "text": "两只兔"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "一只鸡两只脚，一只兔四只脚，正好六只。",
+      {
+       "py": "yī zhī jī liǎng zhī jiǎo yī zhī tù sì zhī jiǎo zhèng hǎo liù zhī"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "有四个头、十二只脚，是几只兔？"
+     ],
+     "opts": [
+      {
+       "text": "两只兔，两只鸡",
+       "ok": true
+      },
+      {
+       "text": "四只兔"
+      },
+      {
+       "text": "一只兔，三只鸡"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "四只都当鸡，有八只脚，少四只，要两只兔子。",
+      {
+       "py": "sì zhī dōu dāng jī yǒu bā zhī jiǎo shǎo sì zhī yào liǎng zhī tù zi"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "《孙子算经》里，三十五个头、九十四只脚，有几只兔？",
+      {
+       "py": "sūn zǐ suàn jīng lǐ sān shí wǔ gè tóu jiǔ shí sì zhī jiǎo yǒu jǐ zhī tù"
+      }
+     ],
+     "opts": [
+      {
+       "text": "十二只",
+       "ok": true
+      },
+      {
+       "text": "二十三只"
+      },
+      {
+       "text": "三十五只"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "二十三只鸡，十二只兔。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "鸡兔同笼的题，记在哪本书里？",
+      {
+       "py": "jī tù tóng lóng de tí jì zài nǎ běn shū lǐ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "孙子算经",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "西游记"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《孙子算经》，是一本很老的数学书。",
+      {
+       "py": "sūn zǐ suàn jīng shì yī běn hěn lǎo de shù xué shū"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "怎么才能数得又快又对？",
+    {
+     "py": "zěn me cái néng shǔ de yòu kuài yòu duì"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "fence",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "art": "hen",
+      "x": 700,
+      "y": 630,
+      "s": 0.9,
+      "id": "h"
+     },
+     {
+      "art": "rabbit",
+      "x": 900,
+      "y": 630,
+      "s": 0.9,
+      "id": "r"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "先数脑袋，一个脑袋，就是一只动物。",
+     {
+      "py": "xiān shǔ nǎo dài yí gè nǎo dài jiù shì yī zhī dòng wù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "再数脚，鸡两只，兔四只。",
+     {
+      "py": "zài shǔ jiǎo jī liǎng zhī tù sì zhī"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "摆一摆，试一试，数对了，就找到了。",
+     {
+      "py": "bǎi yī bǎi shì yī shì shǔ duì le jiù zhǎo dào le"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "有什么办法，不用一只一只猜？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "fence",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "art": "hen",
+      "x": 700,
+      "y": 630,
+      "s": 0.9,
+      "id": "h"
+     },
+     {
+      "art": "rabbit",
+      "x": 900,
+      "y": 630,
+      "s": 0.9,
+      "id": "r"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "先当它们都是鸡：头数乘二，就是脚数。",
+     {
+      "py": "xiān dāng tā men dōu shì jī tóu shù chéng èr jiù shì jiǎo shù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "比真正的脚数少了几只，就是兔子多出来的脚。",
+     {
+      "py": "bǐ zhēn zhèng de jiǎo shù shǎo le jǐ zhī jiù shì tù zi duō chū lái de jiǎo"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "每只兔子，比鸡多两只脚，所以少的脚数，除以二，就是兔子的数目。",
+     {
+      "py": "měi zhī tù zi bǐ jī duō liǎng zhī jiǎo suǒ yǐ shǎo de jiǎo shù chú yǐ èr jiù shì tù zi de shù mù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这样，三十五个头、九十四只脚，也能算出来了。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们用玩具，摆一摆！"
+  ],
+  "text": "找几个小玩具（小鸡、小兔，或者用积木代表，两条腿的当鸡，四条腿的当兔），放进一个盒子。让孩子先说有几个头，再数脚，比一比。小芽宝宝只数“有几只小鸡、几只小兔”；大一点的孩子，试试“三个头、十只脚”，边摆边数。",
+  "safety": "玩具选大一点的，不要把小零件放进嘴里；真的小鸡小兔要在大人带领下摸，摸完洗手。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

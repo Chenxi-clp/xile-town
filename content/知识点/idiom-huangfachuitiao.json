@@ -1,0 +1,871 @@
+{
+ "id": "idiom-huangfachuitiao",
+ "module": "idiom",
+ "title": "黄发垂髫",
+ "group": "家和朋友",
+ "season": "春",
+ "cover": {
+  "art": "peachblossom",
+  "bg": "#fbe3e8"
+ },
+ "links": [
+  "story-taohuayuan",
+  "idiom-chenghuanxixia",
+  "idiom-huorankailang"
+ ],
+ "titleLine": [
+  "旁白",
+  "黄发垂髫"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "petals",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 220,
+      "y": 600,
+      "s": 1.1,
+      "id": "tao"
+     },
+     {
+      "art": "oldman",
+      "x": 520,
+      "y": 655,
+      "s": 1.2,
+      "arg": "#4f6e8e",
+      "id": "ye"
+     },
+     {
+      "art": "oldwoman",
+      "x": 720,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#b0563a",
+      "id": "nn"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 990,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1220,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "art": "peachblossom",
+      "x": 1430,
+      "y": 600,
+      "s": 0.9,
+      "id": "tao2"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "春天，爷爷奶奶带着孩子看桃花。",
+     {
+      "do": [
+       {
+        "id": "ye",
+        "act": "walk",
+        "dx": 40
+       },
+       {
+        "id": "nn",
+        "act": "walk",
+        "dx": 40
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "黄发，说的是老人。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ye",
+        "act": "bounce"
+       },
+       {
+        "id": "nn",
+        "act": "bounce"
+       }
+      ],
+      "py": "huáng fà shuō de shì lǎo rén"
+     }
+    ],
+    [
+     "旁白",
+     "垂髫，说的是头发垂下来的小孩子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "老老小小，都笑啦！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ye",
+     "line": [
+      "旁白",
+      "爷爷头发白白的。"
+     ],
+     "do": [
+      {
+       "id": "ye",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我是小孩子！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "tao",
+     "line": [
+      "旁白",
+      "粉红的桃花。"
+     ],
+     "do": [
+      {
+       "id": "tao",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 180,
+      "y": 600,
+      "s": 1,
+      "id": "tao"
+     },
+     {
+      "art": "thatchhut",
+      "x": 520,
+      "y": 590,
+      "s": 0.9,
+      "id": "wu"
+     },
+     {
+      "art": "oldman",
+      "x": 830,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#8a6a46",
+      "id": "lao",
+      "hidden": true
+     },
+     {
+      "art": "oldwoman",
+      "x": 980,
+      "y": 655,
+      "s": 1.1,
+      "arg": "#7a5a8a",
+      "id": "po",
+      "hidden": true
+     },
+     {
+      "art": "kid",
+      "x": 1150,
+      "y": 660,
+      "s": 1.1,
+      "id": "wa1",
+      "hidden": true
+     },
+     {
+      "art": "girl",
+      "x": 1270,
+      "y": 660,
+      "s": 1.1,
+      "id": "wa2",
+      "hidden": true
+     },
+     {
+      "art": "mulberry",
+      "x": 1450,
+      "y": 600,
+      "s": 1,
+      "id": "sang"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 680,
+      "y": 665,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "art": "rooster",
+      "x": 1360,
+      "y": 665,
+      "s": 0.7,
+      "id": "ji"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "《桃花源记》里，有一个美丽的小村子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wu",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "村里的老人和小孩，都快快乐乐。",
+     {
+      "do": [
+       {
+        "id": "lao",
+        "act": "show"
+       },
+       {
+        "id": "po",
+        "act": "show"
+       },
+       {
+        "id": "wa1",
+        "act": "show"
+       },
+       {
+        "id": "wa2",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "书上写：黄发垂髫，并怡然自乐。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "lao",
+        "act": "nod"
+       },
+       {
+        "id": "po",
+        "act": "nod"
+       }
+      ],
+      "py": "shū shàng xiě huáng fà chuí tiáo bìng yí rán zì lè"
+     }
+    ],
+    [
+     "圆圆",
+     "老人和小孩一起玩，真好！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "wa1",
+        "act": "bounce"
+       },
+       {
+        "id": "wa2",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“黄发垂髫”。"
+    ],
+    [
+     "乌龟爷爷",
+     "黄发是老人，垂髫是小孩，说的就是老人和小孩。",
+     "苗树",
+     {
+      "py": "huáng fà shì lǎo rén chuí tiáo shì xiǎo hái shuō de jiù shì lǎo rén hé xiǎo hái"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "常用它来说老老少少，比如公园里老人小孩都很快乐。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lao",
+     "line": [
+      "旁白",
+      "老爷爷笑眯眯。"
+     ],
+     "do": [
+      {
+       "id": "lao",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "wa1",
+     "line": [
+      "旁白",
+      "小娃娃蹦蹦跳。"
+     ],
+     "do": [
+      {
+       "id": "wa1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "sang",
+     "line": [
+      "旁白",
+      "一棵桑树。"
+     ],
+     "do": [
+      {
+       "id": "sang",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "村子里有老人和小孩，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "oldman",
+      "x": 320,
+      "y": 655,
+      "s": 1.2,
+      "arg": "#4f6e8e",
+      "id": "a"
+     },
+     {
+      "art": "oldwoman",
+      "x": 600,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#b0563a",
+      "id": "b"
+     },
+     {
+      "art": "kid",
+      "x": 880,
+      "y": 660,
+      "s": 1.2,
+      "id": "c"
+     },
+     {
+      "art": "girl",
+      "x": 1100,
+      "y": 660,
+      "s": 1.2,
+      "id": "d"
+     },
+     {
+      "art": "peachblossom",
+      "x": 1360,
+      "y": 600,
+      "s": 1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "老爷爷。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "老奶奶。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "小男孩。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "小女孩。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "桃花开啦。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "“黄发”说的是谁？",
+       {
+        "py": "huáng fà shuō de shì shuí"
+       }
+      ],
+      "opts": [
+       {
+        "art": "oldman",
+        "label": "老爷爷",
+        "ok": true
+       },
+       {
+        "art": "kid",
+        "label": "小娃娃"
+       }
+      ],
+      "after": [
+       "旁白",
+       "黄发，指老人。",
+       {
+        "py": "huáng fà zhǐ lǎo rén"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“垂髫”说的是谁？"
+      ],
+      "opts": [
+       {
+        "art": "kid",
+        "label": "小孩子",
+        "ok": true
+       },
+       {
+        "art": "oldwoman",
+        "label": "老奶奶"
+       }
+      ],
+      "after": [
+       "旁白",
+       "垂髫，指小孩子。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "老人站到大树边，小孩站到小花边。"
+    ],
+    "targets": [
+     {
+      "id": "old",
+      "art": "tree",
+      "x": 480,
+      "y": 600,
+      "s": 1.3,
+      "arg": "summer"
+     },
+     {
+      "id": "young",
+      "art": "flowers",
+      "x": 1120,
+      "y": 610,
+      "s": 2
+     }
+    ],
+    "pieces": [
+     {
+      "art": "oldman",
+      "to": "old",
+      "line": [
+       "旁白",
+       "老爷爷，黄发。",
+       {
+        "py": "lǎo yé yé huáng fà"
+       }
+      ],
+      "arg": "#4f6e8e"
+     },
+     {
+      "art": "kid",
+      "to": "young",
+      "line": [
+       "旁白",
+       "小娃娃，垂髫。"
+      ]
+     },
+     {
+      "art": "oldwoman",
+      "to": "old",
+      "line": [
+       "旁白",
+       "老奶奶，黄发。",
+       {
+        "py": "lǎo nǎi nǎi huáng fà"
+       }
+      ],
+      "arg": "#b0563a"
+     },
+     {
+      "art": "girl",
+      "to": "young",
+      "line": [
+       "旁白",
+       "小姑娘，垂髫。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "老老小小，黄发垂髫！"
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "黄发垂髫。"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "“黄发垂髫”出现在哪一篇文章里？"
+      ],
+      "opts": [
+       {
+        "text": "桃花源记",
+        "ok": true
+       },
+       {
+        "text": "静夜思"
+       },
+       {
+        "text": "三字经"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "在陶渊明的《桃花源记》里。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "写《桃花源记》的是谁？"
+      ],
+      "opts": [
+       {
+        "text": "陶渊明",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "孔子"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是陶渊明，他是我们江西九江一带的人。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "黄发垂髫，指的是谁？"
+      ],
+      "opts": [
+       {
+        "text": "老人和小孩",
+        "ok": true
+       },
+       {
+        "text": "农夫和渔人"
+       }
+      ],
+      "after": [
+       "旁白",
+       "黄发是老人，垂髫是小孩。",
+       {
+        "py": "huáng fà shì lǎo rén chuí tiáo shì xiǎo hái"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "黄发垂髫。"
+     ],
+     [
+      "旁白读诗",
+      "黄发垂髫，并怡然自乐。",
+      {
+       "py": "huáng fà chuí tiáo bìng yí rán zì lè"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "老人的头发，为什么会变白？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "oldman",
+      "x": 560,
+      "y": 655,
+      "s": 1.2,
+      "arg": "#4f6e8e",
+      "id": "ye"
+     },
+     {
+      "char": "tuantuan",
+      "x": 860,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1220,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "头发的颜色，是一种小色素给的。"
+    ],
+    [
+     "乌龟爷爷",
+     "年纪大了，做色素的小帮手慢慢少了，头发就变白了。"
+    ],
+    [
+     "乌龟爷爷",
+     "很老很老的时候，白头发还会有点发黄。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以古时候用黄发来说老人。",
+     {
+      "py": "suǒ yǐ gǔ shí hòu yòng huáng fà lái shuō lǎo rén"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "“垂髫”的“髫”是什么？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "kid",
+      "x": 480,
+      "y": 660,
+      "s": 1.4
+     },
+     {
+      "art": "peachblossom",
+      "x": 230,
+      "y": 600,
+      "s": 1
+     },
+     {
+      "char": "yuanyuan",
+      "x": 820,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1220,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "髫，是小孩子垂下来的短头发。"
+    ],
+    [
+     "乌龟爷爷",
+     "古时候的小孩，常常让头发垂着。"
+    ],
+    [
+     "乌龟爷爷",
+     "人们就用垂髫来说小孩子。"
+    ],
+    [
+     "乌龟爷爷",
+     "这是用头发的样子来代表人，很有意思吧。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "看看家里每个人的头发吧！"
+  ],
+  "text": "和孩子一起看看爷爷奶奶和自己的头发颜色、长短有什么不一样，翻翻长辈小时候的照片。说一说“爷爷奶奶是黄发，我们是垂髫”。",
+  "safety": "看头发轻轻摸，不拔头发。"
+ },
+ "stamp": "老少"
+}

@@ -1,0 +1,880 @@
+{
+ "id": "poem-sishitianyuanzaxing",
+ "module": "poem",
+ "title": "四时田园杂兴（梅子金黄杏子肥）",
+ "group": "四季",
+ "date": {
+  "type": "jieqi",
+  "name": "小满"
+ },
+ "season": "夏",
+ "cover": {
+  "art": "meizi",
+  "bg": "#f7f0cf"
+ },
+ "links": [
+  "jieqi-xiaoman",
+  "poem-sishitianyuanzaxingx",
+  "poem-xiaochi"
+ ],
+ "titleLine": [
+  "旁白",
+  "四时田园杂兴，梅子金黄杏子肥",
+  {
+   "py": "sì shí tián yuán zá xìng méi zi jīn huáng xìng zi féi",
+   "tts": "四时田园杂幸，梅子金黄杏子肥"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "tree",
+      "x": 300,
+      "y": 600,
+      "s": 1.3,
+      "arg": "summer",
+      "id": "tr"
+     },
+     {
+      "art": "meizi",
+      "x": 250,
+      "y": 500,
+      "id": "mz1",
+      "hidden": true
+     },
+     {
+      "art": "meizi",
+      "x": 380,
+      "y": 520,
+      "id": "mz2",
+      "hidden": true
+     },
+     {
+      "art": "apricotfruit",
+      "x": 900,
+      "y": 620,
+      "id": "ap1",
+      "hidden": true
+     },
+     {
+      "art": "apricotfruit",
+      "x": 1000,
+      "y": 630,
+      "id": "ap2",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1300,
+      "y": 650,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "这是宋朝的范成大，写的夏天乡村。"
+    ],
+    [
+     "旁白",
+     "树上的梅子，变得金黄金黄。",
+     {
+      "do": [
+       {
+        "id": "mz1",
+        "act": "show"
+       },
+       {
+        "id": "mz2",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "杏子也长得又大又肥。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ap1",
+        "act": "show"
+       },
+       {
+        "id": "ap2",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "果子好香呀！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tr",
+     "line": [
+      "旁白",
+      "夏天，大树绿绿的。"
+     ],
+     "do": [
+      {
+       "id": "tr",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我想尝一口！"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "wheat",
+      "x": 400,
+      "y": 620,
+      "s": 1.2,
+      "arg": false,
+      "id": "wh",
+      "hidden": true
+     },
+     {
+      "art": "wheat",
+      "x": 560,
+      "y": 620,
+      "s": 1.2,
+      "arg": false,
+      "id": "wh2",
+      "hidden": true
+     },
+     {
+      "art": "rapeseed",
+      "x": 1000,
+      "y": 620,
+      "s": 0.8,
+      "id": "rs"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1250,
+      "y": 650,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "田里的麦花，白白的像雪。",
+     {
+      "do": [
+       {
+        "id": "wh",
+        "act": "grow"
+       },
+       {
+        "id": "wh2",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "油菜花快谢了，没剩几朵。",
+     "苗树"
+    ],
+    [
+     "团团",
+     "麦子长得好高！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "wh",
+     "line": [
+      "旁白",
+      "麦花白白的。"
+     ],
+     "do": [
+      {
+       "id": "wh",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "rs",
+     "line": [
+      "旁白",
+      "油菜花快谢了。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "bamboofence",
+      "x": 700,
+      "y": 620,
+      "s": 1.3,
+      "id": "fe"
+     },
+     {
+      "art": "dragonfly",
+      "x": 400,
+      "y": 420,
+      "arg": "#d9382c",
+      "id": "dr",
+      "hidden": true
+     },
+     {
+      "art": "butterfly",
+      "x": 1000,
+      "y": 450,
+      "arg": "#f0c050",
+      "id": "bf",
+      "hidden": true
+     },
+     {
+      "art": "thatchhut",
+      "x": 1300,
+      "y": 600,
+      "id": "ht"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 300,
+      "y": 650,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "夏天白天很长，篱笆边没有人经过。",
+     {
+      "py": "xià tiān bái tiān hěn cháng lí bā biān méi yǒu rén jīng guò",
+      "tts": "夏天白天很常，篱笆边没有人经过。"
+     }
+    ],
+    [
+     "旁白",
+     "只有蜻蜓和蝴蝶，飞来飞去。",
+     {
+      "do": [
+       {
+        "id": "dr",
+        "act": "show"
+       },
+       {
+        "id": "bf",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "我们来陪它们玩！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dr",
+     "line": [
+      "旁白",
+      "蜻蜓轻轻飞。"
+     ],
+     "do": [
+      {
+       "id": "dr",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "bf",
+     "line": [
+      "旁白",
+      "蝴蝶翩翩舞。"
+     ],
+     "do": [
+      {
+       "id": "bf",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "tree",
+      "x": 250,
+      "y": 600,
+      "s": 1.1,
+      "arg": "summer",
+      "id": "tr"
+     },
+     {
+      "art": "meizi",
+      "x": 200,
+      "y": 500,
+      "id": "mz"
+     },
+     {
+      "art": "wheat",
+      "x": 650,
+      "y": 620,
+      "s": 1.1,
+      "arg": false,
+      "id": "wh"
+     },
+     {
+      "art": "bamboofence",
+      "x": 1000,
+      "y": 620,
+      "id": "fe"
+     },
+     {
+      "art": "dragonfly",
+      "x": 1200,
+      "y": 420,
+      "arg": "#d9382c",
+      "id": "dr"
+     },
+     {
+      "art": "butterfly",
+      "x": 1350,
+      "y": 450,
+      "arg": "#f0c050",
+      "id": "bf"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "梅子金黄杏子肥，",
+     {
+      "do": [
+       {
+        "id": "mz",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "麦花雪白菜花稀。",
+     {
+      "do": [
+       {
+        "id": "wh",
+        "act": "sway"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "日长篱落无人过，",
+     {
+      "do": [
+       {
+        "id": "fe",
+        "act": "shake"
+       }
+      ],
+      "py": "rì cháng lí luò wú rén guò",
+      "tts": "日常篱落无人过，"
+     }
+    ],
+    [
+     "旁白读诗",
+     "惟有蜻蜓蛱蝶飞。",
+     {
+      "do": [
+       {
+        "id": "dr",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dr",
+     "line": [
+      "旁白",
+      "蜻蜓在飞。"
+     ]
+    },
+    {
+     "id": "bf",
+     "line": [
+      "旁白",
+      "蝴蝶在飞。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "夏天的乡下，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "meizi",
+      "x": 300,
+      "y": 560,
+      "id": "a"
+     },
+     {
+      "art": "apricotfruit",
+      "x": 550,
+      "y": 630,
+      "id": "b"
+     },
+     {
+      "art": "wheat",
+      "x": 850,
+      "y": 620,
+      "s": 1.1,
+      "arg": false,
+      "id": "c"
+     },
+     {
+      "art": "dragonfly",
+      "x": 1100,
+      "y": 420,
+      "arg": "#d9382c",
+      "id": "d",
+      "anim": "float"
+     },
+     {
+      "art": "butterfly",
+      "x": 1350,
+      "y": 450,
+      "arg": "#f0c050",
+      "id": "e",
+      "anim": "float"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "梅子金黄金黄。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "杏子又肥又大。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "麦花白白的。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "蜻蜓飞来啦！"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "圆圆",
+      "蝴蝶也来啦！"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "readalong",
+    "record": true,
+    "lines": [
+     [
+      "旁白读诗",
+      "梅子金黄杏子肥，"
+     ],
+     [
+      "旁白读诗",
+      "麦花雪白菜花稀。"
+     ],
+     [
+      "旁白读诗",
+      "日长篱落无人过，",
+      {
+       "py": "rì cháng lí luò wú rén guò",
+       "tts": "日常篱落无人过，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "惟有蜻蜓蛱蝶飞。"
+     ]
+    ],
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "篱笆边，飞来飞去的是谁？"
+      ],
+      "opts": [
+       {
+        "art": "dragonfly",
+        "label": "蜻蜓",
+        "ok": true
+       },
+       {
+        "art": "crow",
+        "label": "乌鸦"
+       },
+       {
+        "art": "swallow",
+        "label": "燕子"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是蜻蜓和蝴蝶。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "梅子熟了，是什么颜色？"
+      ],
+      "opts": [
+       {
+        "text": "金黄色",
+        "ok": true
+       },
+       {
+        "text": "蓝色"
+       },
+       {
+        "text": "黑色"
+       }
+      ],
+      "after": [
+       "旁白",
+       "梅子金黄，杏子肥。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "readalong",
+    "record": true,
+    "lines": [
+     [
+      "旁白读诗",
+      "梅子金黄杏子肥，"
+     ],
+     [
+      "旁白读诗",
+      "麦花雪白菜花稀。"
+     ],
+     [
+      "旁白读诗",
+      "日长篱落无人过，",
+      {
+       "py": "rì cháng lí luò wú rén guò",
+       "tts": "日常篱落无人过，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "惟有蜻蜓蛱蝶飞。"
+     ]
+    ],
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "《四时田园杂兴（梅子金黄杏子肥）》是谁写的？",
+       {
+        "py": "sì shí tián yuán zá xìng méi zi jīn huáng xìng zi féi shì shuí xiě de",
+        "tts": "《四时田园杂幸（梅子金黄杏子肥）》是谁写的？"
+       }
+      ],
+      "opts": [
+       {
+        "text": "范成大",
+        "ok": true
+       },
+       {
+        "text": "陆游"
+       },
+       {
+        "text": "苏轼"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是宋朝的范成大。《四时田园杂兴》一共有六十首，写春夏秋冬的乡村生活。",
+       {
+        "py": "shì sòng cháo de fàn chéng dà sì shí tián yuán zá xìng yī gòng yǒu liù shí shǒu xiě chūn xià qiū dōng de xiāng cūn shēng huó",
+        "tts": "是宋朝的范成大。《四时田园杂幸》一共有六十首，写春夏秋冬的乡村生活。"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "“蛱蝶”是什么？"
+      ],
+      "opts": [
+       {
+        "text": "蝴蝶",
+        "ok": true
+       },
+       {
+        "text": "蜜蜂"
+       },
+       {
+        "text": "蜻蜓"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "蛱蝶，就是蝴蝶。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“日长”是说什么？",
+       {
+        "py": "rì cháng shì shuō shén me",
+        "tts": "“日常”是说什么？"
+       }
+      ],
+      "opts": [
+       {
+        "text": "夏天白天很长",
+        "ok": true
+       },
+       {
+        "text": "天天下雨"
+       },
+       {
+        "text": "日子很难过"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "夏天太阳出来得早，下山得晚，白天很长。",
+       {
+        "py": "xià tiān tài yáng chū lái de zǎo xià shān de wǎn bái tiān hěn cháng",
+        "tts": "夏天太阳出来得早，下山得晚，白天很常。"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "梅子为什么会变黄？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "meizi",
+      "x": 800,
+      "y": 600,
+      "id": 1.5
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "梅子小时候，是青绿色的，酸酸的。"
+    ],
+    [
+     "乌龟爷爷",
+     "夏天，太阳晒，慢慢熟了，变成金黄色。"
+    ],
+    [
+     "乌龟爷爷",
+     "梅子很酸，大人常把它做成酸酸甜甜的蜜饯。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "夏天为什么白天特别长？",
+    {
+     "py": "xià tiān wèi shén me bái tiān tè bié cháng",
+     "tts": "夏天为什么白天特别常？"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sun",
+      "x": 800,
+      "y": 200,
+      "id": 1.3
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "地球一边绕着太阳转，一边有点歪着身子。",
+     {
+      "py": "dì qiú yī biān rào zhe tài yáng zhuàn yī biān yǒu diǎn wāi zhe shēn zi",
+      "tts": "地球一边绕着太阳赚，一边有点歪着身子。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "夏天，我们这边朝着太阳，被照的时间多，白天就长。",
+     {
+      "py": "xià tiān wǒ men zhè biān cháo zhe tài yáng bèi zhào de shí jiān duō bái tiān jiù cháng",
+      "tts": "夏天，我们这边朝着太阳，被照的时间多，白天就常。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "冬天，太阳照的时间少，白天就短。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以夏天，天黑得特别晚。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "夏天，去田边找蜻蜓和蝴蝶吧！"
+  ],
+  "text": "小满前后带孩子到田边或公园，看看麦子和油菜，找一找飞来飞去的蜻蜓、蝴蝶，轻轻看，不抓。读“日长篱落无人过，惟有蜻蜓蛱蝶飞”。",
+  "safety": "田边水边要大人牵着手；不吃野外的果子；夏天防晒，多喝水。"
+ },
+ "stamp": "梅子金黄"
+}

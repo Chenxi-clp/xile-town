@@ -1,0 +1,26 @@
+# 依赖和构建产物
+web/node_modules/
+web/dist/
+android/app/build/
+android/.gradle/
+android/out/
+android/app/src/main/assets/
+tools/.venv/
+tools/.audio_cache/
+__pycache__/
+.DS_Store
+
+# 配音（体积大，用 tools/build_content.py 生成）
+web/public/audio/
+content/配音稿/知识点.json
+content/配音稿/识字.json
+# 笔顺数据（tools/build_literacy.py 下载）
+web/public/hanzi/
+
+# 签名文件和本机配置，绝不能上传
+android/keystore/
+android/keystore.properties
+android/local.properties
+*.jks
+*.keystore
+*.apk

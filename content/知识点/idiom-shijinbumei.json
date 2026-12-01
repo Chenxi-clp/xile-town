@@ -1,0 +1,790 @@
+{
+ "id": "idiom-shijinbumei",
+ "module": "idiom",
+ "title": "拾金不昧",
+ "group": "品格",
+ "cover": {
+  "art": "redenvelope",
+  "bg": "#fbe6da"
+ },
+ "links": [
+  "idiom-zhurenweile",
+  "idiom-yiyanjiuding",
+  "idiom-youshiyouzhong"
+ ],
+ "titleLine": [
+  "旁白",
+  "拾金不昧"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "shop",
+      "x": 260,
+      "y": 600,
+      "s": 1.15,
+      "id": "dian"
+     },
+     {
+      "art": "woman",
+      "x": 930,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#4f7fb0",
+      "id": "ay"
+     },
+     {
+      "art": "redenvelope",
+      "x": 900,
+      "y": 650,
+      "s": 0.9,
+      "id": "bao",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 620,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 440,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "阿姨买完东西走了，掉下一个红包。",
+     {
+      "do": [
+       {
+        "id": "ay",
+        "act": "walk",
+        "dx": 480
+       },
+       {
+        "id": "bao",
+        "act": "show"
+       },
+       {
+        "id": "bao",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "咦，地上有个红包！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "walk",
+        "dx": 140
+       },
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "里面有钱呢。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "这不是我们的，要还给阿姨。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bao",
+        "act": "hide"
+       },
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "redenvelope"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ay",
+     "line": [
+      "旁白",
+      "阿姨没发现。"
+     ],
+     "do": [
+      {
+       "id": "ay",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我捡起来啦。"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "hold",
+       "what": "redenvelope"
+      }
+     ]
+    },
+    {
+     "id": "dian",
+     "line": [
+      "旁白",
+      "爷爷奶奶的小卖部。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "shop",
+      "x": 260,
+      "y": 600,
+      "s": 1.15,
+      "id": "dian"
+     },
+     {
+      "art": "oldwoman",
+      "x": 520,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#b0563a",
+      "id": "nn"
+     },
+     {
+      "art": "woman",
+      "x": 850,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#4f7fb0",
+      "id": "ay",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1320,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "圆圆",
+     "阿姨，您的红包掉啦！",
+     {
+      "do": [
+       {
+        "id": "ay",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "redenvelope"
+       },
+       {
+        "id": "yy",
+        "act": "walk",
+        "dx": -50
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "阿姨接过红包，连声说谢谢。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "drop"
+       },
+       {
+        "id": "ay",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "捡到东西不藏起来，叫拾金不昧。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "nn",
+        "act": "nod"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "姐姐真棒！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“拾金不昧”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是捡到钱和东西，不藏起来，还给别人。",
+     "苗树",
+     {
+      "py": "yì si shì jiǎn dào qián hé dōng xī bù cáng qǐ lái huán gěi bié rén"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "常用它来夸诚实，比如捡到玩具，交给老师。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ay",
+     "line": [
+      "旁白",
+      "太谢谢你啦！"
+     ],
+     "do": [
+      {
+       "id": "ay",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "nn",
+     "line": [
+      "旁白",
+      "奶奶竖起大拇指。"
+     ],
+     "do": [
+      {
+       "id": "nn",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也要这样做！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "捡到的东西，交给谁？点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "redenvelope",
+      "x": 320,
+      "y": 650,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "woman",
+      "x": 600,
+      "y": 655,
+      "s": 1.2,
+      "arg": "#4f7fb0",
+      "id": "b"
+     },
+     {
+      "art": "oldwoman",
+      "x": 880,
+      "y": 655,
+      "s": 1.15,
+      "arg": "#b0563a",
+      "id": "c"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1150,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "art": "coin",
+      "x": 1380,
+      "y": 650,
+      "s": 0.8,
+      "id": "d"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "一个红包。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "丢东西的阿姨。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "可以交给大人。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "不是我的，我不拿。"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "一枚铜钱。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "spin"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "圆圆捡到了什么？"
+      ],
+      "opts": [
+       {
+        "art": "redenvelope",
+        "label": "红包",
+        "ok": true
+       },
+       {
+        "art": "orange",
+        "label": "橘子"
+       },
+       {
+        "art": "shoe",
+        "label": "鞋子"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，是一个红包。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "捡到别人的东西，应该怎么办？"
+      ],
+      "opts": [
+       {
+        "art": "woman",
+        "label": "还给人家或交大人",
+        "arg": "#4f7fb0",
+        "ok": true
+       },
+       {
+        "art": "box",
+        "label": "藏进自己的盒子"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，还给失主，或者交给大人。",
+       {
+        "py": "duì huán gěi shī zhǔ huò zhě jiāo gěi dà rén"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "发生了什么？按顺序点一点。"
+    ],
+    "cards": [
+     {
+      "art": "redenvelope",
+      "line": [
+       "旁白",
+       "阿姨掉了红包。"
+      ]
+     },
+     {
+      "art": "girl",
+      "line": [
+       "旁白",
+       "圆圆捡起来。"
+      ]
+     },
+     {
+      "art": "woman",
+      "line": [
+       "旁白",
+       "还给阿姨，阿姨笑啦。",
+       {
+        "py": "huán gěi ā yí ā yí xiào la"
+       }
+      ],
+      "arg": "#4f7fb0"
+     }
+    ],
+    "done": [
+     "旁白",
+     "拾金不昧，好孩子！"
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "拾金不昧。"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "拾金不昧的“昧”，是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "藏起来不说",
+        "ok": true
+       },
+       {
+        "text": "味道香"
+       },
+       {
+        "text": "妹妹"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "昧，是把东西藏起来，占为己有。",
+       {
+        "py": "mèi shì bǎ dōng xī cáng qǐ lái zhàn wéi jǐ yǒu"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "“拾”在这里是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "捡起来",
+        "ok": true
+       },
+       {
+        "text": "数字十"
+       }
+      ],
+      "after": [
+       "旁白",
+       "拾，就是捡。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪句话用对了？"
+      ],
+      "opts": [
+       {
+        "text": "他拾金不昧，把钱还了",
+        "ok": true
+       },
+       {
+        "text": "他拾金不昧，睡着了"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是捡到东西主动归还。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "拾金不昧。"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么捡到的东西要还回去？",
+    {
+     "py": "wèi shén me jiǎn dào de dōng xī yào huán huí qù"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "redenvelope",
+      "x": 520,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "char": "tuantuan",
+      "x": 820,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1220,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "东西是别人的，丢了他会很着急。"
+    ],
+    [
+     "乌龟爷爷",
+     "还给他，他就放心啦。",
+     {
+      "py": "huán gěi tā tā jiù fàng xīn la"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "下次我们丢了东西，也盼着别人还回来。",
+     {
+      "py": "xià cì wǒ men diū le dōng xī yě pàn zhe bié rén huán huí lái"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "“金”只是指金子吗？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "gold",
+      "x": 480,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "art": "coin",
+      "x": 680,
+      "y": 640,
+      "s": 0.9
+     },
+     {
+      "char": "yuanyuan",
+      "x": 900,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1240,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这个成语里的金，原来指钱财。"
+    ],
+    [
+     "乌龟爷爷",
+     "现在，各种贵重东西都算。"
+    ],
+    [
+     "乌龟爷爷",
+     "小到一支笔、一个玩具，捡到了也要还。",
+     {
+      "py": "xiǎo dào yī zhī bǐ yí gè wán jù jiǎn dào le yě yào huán"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "找不到主人，就交给老师、大人或者警察。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "玩一个“还东西”的游戏吧！",
+   {
+    "py": "wán yí gè huán dōng xī de yóu xì ba"
+   }
+  ],
+  "text": "大人假装不小心掉了东西，让孩子捡起来送回，大声说“您的东西掉啦”。再聊聊在幼儿园捡到东西交给谁。",
+  "safety": "硬币等小东西容易噎住，两岁的孩子不玩；地上捡的东西不放嘴里，捡完洗手。"
+ },
+ "stamp": "诚实"
+}

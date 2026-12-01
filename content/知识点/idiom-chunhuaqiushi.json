@@ -1,0 +1,903 @@
+{
+ "id": "idiom-chunhuaqiushi",
+ "module": "idiom",
+ "title": "春华秋实",
+ "group": "季节",
+ "season": "秋",
+ "cover": {
+  "art": "peach",
+  "bg": "#fbe7da"
+ },
+ "links": [
+  "jieqi-qiufen",
+  "idiom-taolimantianxia",
+  "idiom-wugufengdeng"
+ ],
+ "titleLine": [
+  "旁白",
+  "春华秋实",
+  {
+   "py": "chūn huá qiū shí"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "id": "pb",
+      "x": 560,
+      "y": 610,
+      "s": 1.2,
+      "hidden": true
+     },
+     {
+      "art": "peach",
+      "id": "p1",
+      "x": 500,
+      "y": 420,
+      "s": 0.8,
+      "hidden": true
+     },
+     {
+      "art": "peach",
+      "id": "p2",
+      "x": 640,
+      "y": 390,
+      "s": 0.8,
+      "hidden": true
+     },
+     {
+      "art": "tree",
+      "id": "tr",
+      "x": 560,
+      "y": 610,
+      "s": 1.2,
+      "arg": "summer",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 1000,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1220,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "basket",
+      "id": "bk",
+      "x": 840,
+      "y": 650,
+      "s": 1.0,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "春天，桃树开满了花。",
+     {
+      "do": [
+       {
+        "id": "pb",
+        "act": "grow"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "秋天，树上结出了果子。",
+     {
+      "do": [
+       {
+        "id": "pb",
+        "act": "hide"
+       },
+       {
+        "id": "tr",
+        "act": "show"
+       },
+       {
+        "id": "p1",
+        "act": "show"
+       },
+       {
+        "id": "p2",
+        "act": "show"
+       }
+      ],
+      "py": "qiū tiān shù shàng jiē chū le guǒ zi"
+     }
+    ],
+    [
+     "团团",
+     "是桃子！我看见啦。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "p1",
+        "act": "bounce"
+       },
+       {
+        "id": "p2",
+        "act": "bounce"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "bk",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "先开花，后结果，叫春华秋实。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ],
+      "py": "xiān kāi huā hòu jiē guǒ jiào chūn huá qiū shí"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "装果子的箩筐。"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "花变成果子啦。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我要吃桃子！"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "id": "tb",
+      "x": 620,
+      "y": 650,
+      "s": 1.2
+     },
+     {
+      "art": "paper",
+      "id": "pp",
+      "x": 620,
+      "y": 540,
+      "s": 1.2
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 900,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "woman",
+      "id": "mom",
+      "x": 1220,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#c9584a"
+     },
+     {
+      "art": "star",
+      "id": "st",
+      "x": 620,
+      "y": 300,
+      "s": 2.4,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "圆圆天天练画画，一天画一点。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "brush"
+       },
+       {
+        "id": "pp",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "过了很久，她画得越来越好。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "认真学，慢慢就有收获，也像春华秋实。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "glow"
+       }
+      ],
+      "py": "rèn zhēn xué màn màn jiù yǒu shōu huò yě xiàng chūn huá qiū shí"
+     }
+    ],
+    [
+     "圆圆",
+     "妈妈，看我画的花！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       },
+       {
+        "id": "mom",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pp",
+     "line": [
+      "圆圆",
+      "我的画。"
+     ]
+    },
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "一颗小星星。"
+     ]
+    },
+    {
+     "id": "mom",
+     "line": [
+      "旁白",
+      "妈妈夸圆圆。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pavilion",
+      "id": "pv",
+      "x": 300,
+      "y": 600,
+      "s": 0.9
+     },
+     {
+      "art": "scholar",
+      "id": "cz",
+      "x": 620,
+      "y": 650,
+      "s": 1.2
+     },
+     {
+      "art": "man",
+      "id": "lz",
+      "x": 960,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#c9584a"
+     },
+     {
+      "art": "scholar",
+      "id": "xy",
+      "x": 1280,
+      "y": 650,
+      "s": 1.1
+     },
+     {
+      "art": "peachblossom",
+      "id": "pb",
+      "x": 1430,
+      "y": 590,
+      "s": 0.6,
+      "hidden": true
+     },
+     {
+      "art": "slips",
+      "id": "sl",
+      "x": 800,
+      "y": 640,
+      "s": 0.8,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "古时候，有位公子叫曹植。",
+     {
+      "do": [
+       {
+        "id": "cz",
+        "act": "bounce"
+       }
+      ],
+      "py": "gǔ shí hòu yǒu wèi gōng zi jiào cáo zhí"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "刘桢文章写得漂亮，邢颙做人很正直。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "lz",
+        "act": "bounce"
+       },
+       {
+        "id": "xy",
+        "act": "nod"
+       }
+      ],
+      "py": "liú zhēn wén zhāng xiě de piào liàng xíng yóng zuò rén hěn zhèng zhí"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "曹植亲近刘桢，对邢颙比较冷淡。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "cz",
+        "act": "walk",
+        "dx": 90
+       }
+      ],
+      "py": "cáo zhí qīn jìn liú zhēn duì xíng yóng bǐ jiào lěng dàn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "刘桢写信劝他：别只要春天的花，忘了秋天的果。",
+     {
+      "do": [
+       {
+        "id": "sl",
+        "act": "show"
+       },
+       {
+        "id": "pb",
+        "act": "show"
+       }
+      ],
+      "py": "liú zhēn xiě xìn quàn tā bié zhǐ yào chūn tiān de huā wàng le qiū tiān de guǒ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“春华秋实”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是春天开花，秋天结果。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "人们常用它来说努力有成果，比如认真学习，春华秋实。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cz",
+     "line": [
+      "旁白",
+      "公子曹植。",
+      {
+       "py": "gōng zi cáo zhí"
+      }
+     ]
+    },
+    {
+     "id": "lz",
+     "line": [
+      "旁白",
+      "会写文章的刘桢。",
+      {
+       "py": "huì xiě wén zhāng de liú zhēn"
+      }
+     ]
+    },
+    {
+     "id": "xy",
+     "line": [
+      "旁白",
+      "正直的邢颙。",
+      {
+       "py": "zhèng zhí de xíng yóng"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "花和果子，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "id": "a",
+      "x": 350,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "art": "peach",
+      "id": "b",
+      "x": 680,
+      "y": 600,
+      "s": 1.8
+     },
+     {
+      "art": "persimmon",
+      "id": "c",
+      "x": 980,
+      "y": 620,
+      "s": 1.2
+     },
+     {
+      "art": "flowers",
+      "id": "d",
+      "x": 1300,
+      "y": 630,
+      "s": 2.0
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "桃花开啦。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "大桃子！"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "柿子树结果啦。",
+      {
+       "py": "shì zi shù jiē guǒ la"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "小花。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "先有什么，后有什么？按先后点。"
+    ],
+    "cards": [
+     {
+      "art": "peachblossom",
+      "line": [
+       "旁白",
+       "春天开桃花。"
+      ]
+     },
+     {
+      "art": "peach",
+      "line": [
+       "旁白",
+       "后来结桃子。",
+       {
+        "py": "hòu lái jié táo zi"
+       }
+      ]
+     },
+     {
+      "art": "basket",
+      "line": [
+       "旁白",
+       "摘下来装进筐。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "春华秋实！",
+     {
+      "py": "chūn huá qiū shí"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "“春华”的华，是指什么？",
+       {
+        "py": "chūn huá de huá shì zhǐ shén me"
+       }
+      ],
+      "opts": [
+       {
+        "art": "flowers",
+        "label": "花",
+        "ok": true
+       },
+       {
+        "art": "stone",
+        "label": "石头"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，这里的华，就是花。",
+       {
+        "py": "duì zhè lǐ de huá jiù shì huā"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "春华秋实",
+      {
+       "py": "chūn huá qiū shí"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "春华秋实，现在常比喻什么？",
+       {
+        "py": "chūn huá qiū shí xiàn zài cháng bǐ yù shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "学习有收获",
+        "ok": true
+       },
+       {
+        "text": "天气变冷"
+       },
+       {
+        "text": "花钱买东西"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "像开花结果一样，下了功夫，就有收获。",
+       {
+        "py": "xiàng kāi huā jiē guǒ yī yàng xià le gōng fu jiù yǒu shōu huò"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪句话，用对了春华秋实？",
+       {
+        "py": "nǎ jù huà yòng duì le chūn huá qiū shí"
+       }
+      ],
+      "opts": [
+       {
+        "text": "苦练后春华秋实",
+        "ok": true
+       },
+       {
+        "text": "睡懒觉春华秋实"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，认真学习，慢慢有成果。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "春华秋实",
+      {
+       "py": "chūn huá qiū shí"
+      }
+     ],
+     [
+      "旁白读诗",
+      "春天开花，秋天结果。",
+      {
+       "py": "chūn tiān kāi huā qiū tiān jiē guǒ"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "果子是怎么长出来的？",
+    {
+     "py": "guǒ zi shì zěn me zhǎng chū lái de"
+    }
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "id": "pb",
+      "x": 620,
+      "y": 610,
+      "s": 1.0
+     },
+     {
+      "art": "bee",
+      "id": "b",
+      "x": 860,
+      "y": 330,
+      "s": 1.3
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 320,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "春天花开了，蜜蜂来帮忙传花粉。",
+     {
+      "py": "chūn tiān huā kāi le mì fēng lái bāng máng chuán huā fěn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "传好了粉，花谢了。",
+     {
+      "py": "chuán hǎo le fěn huā xiè le"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "花里的小地方慢慢长大，变成果子。",
+     {
+      "py": "huā lǐ de xiǎo dì fāng màn màn zhǎng dà biàn chéng guǒ zi"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "邢颙和刘桢的故事，在哪本书里？",
+    {
+     "py": "xíng yóng hé liú zhēn de gù shì zài nǎ běn shū lǐ"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "slips",
+      "id": "s",
+      "x": 760,
+      "y": 620,
+      "s": 1.5
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 420,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这件事记在《三国志》里。"
+    ],
+    [
+     "乌龟爷爷",
+     "刘桢说：只采春华，忘了秋实，不妥当。",
+     {
+      "py": "liú zhēn shuō zhǐ cǎi chūn huá wàng le qiū shí bù tuǒ dāng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "春华好比漂亮的文章。",
+     {
+      "py": "chūn huá hǎo bǐ piào liàng de wén zhāng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "秋实好比好的品行。"
+    ],
+    [
+     "乌龟爷爷",
+     "两样都要看重。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "故事里，秋实好比什么？"
+     ],
+     "opts": [
+      {
+       "text": "好的品行",
+       "ok": true
+      },
+      {
+       "text": "好看的衣服"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "秋实好比好的品行。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们种一颗种子，看它开花结果吧！",
+   {
+    "py": "wǒ men zhòng yī kē zhǒng zi kàn tā kāi huā jiē guǒ ba"
+   }
+  ],
+  "text": "和孩子种一盆好养的小番茄或豆苗，记录开花和结果；或者选一件小本领每天练一点，一周后看看进步。",
+  "safety": "种子、豆子和果核别让两岁的孩子放进嘴里；桃子切小块、去核，大人看着吃。"
+ },
+ "stamp": "秋实"
+}

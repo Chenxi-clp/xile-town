@@ -1,0 +1,799 @@
+{
+ "id": "idiom-qixinxieli",
+ "module": "idiom",
+ "title": "齐心协力",
+ "group": "家和朋友",
+ "cover": {
+  "art": "dragonboat",
+  "bg": "#dcecf4"
+ },
+ "links": [
+  "festival-duanwu",
+  "idiom-zhongzhichengcheng",
+  "story-yugongyishan"
+ ],
+ "titleLine": [
+  "旁白",
+  "齐心协力"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "shop",
+      "x": 230,
+      "y": 600,
+      "s": 1.1,
+      "id": "dian"
+     },
+     {
+      "art": "cart",
+      "x": 900,
+      "y": 650,
+      "s": 1.5,
+      "id": "che"
+     },
+     {
+      "art": "basket",
+      "x": 860,
+      "y": 560,
+      "s": 0.8,
+      "id": "k1",
+      "hidden": true
+     },
+     {
+      "art": "orange",
+      "x": 930,
+      "y": 555,
+      "s": 0.9,
+      "id": "j1",
+      "hidden": true
+     },
+     {
+      "art": "oldman",
+      "x": 1260,
+      "y": 660,
+      "s": 1.1,
+      "arg": "#4f6e8e",
+      "id": "ye"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 590,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 420,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "橘子装了满满一车，好重呀。",
+     {
+      "do": [
+       {
+        "id": "k1",
+        "act": "show"
+       },
+       {
+        "id": "j1",
+        "act": "show"
+       },
+       {
+        "id": "che",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "爷爷在前面拉，我们在后面推！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "walk",
+        "dx": 60
+       },
+       {
+        "id": "tt",
+        "act": "walk",
+        "dx": 60
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "一、二、三，嘿哟！",
+     {
+      "do": [
+       {
+        "id": "che",
+        "act": "move",
+        "dx": 100
+       },
+       {
+        "id": "k1",
+        "act": "move",
+        "dx": 187
+       },
+       {
+        "id": "j1",
+        "act": "move",
+        "dx": 167
+       },
+       {
+        "id": "ye",
+        "act": "walk",
+        "dx": 136
+       },
+       {
+        "id": "yy",
+        "act": "walk",
+        "dx": 150
+       },
+       {
+        "id": "tt",
+        "act": "walk",
+        "dx": 150
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "心往一处想，劲往一处使，叫齐心协力。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "che",
+        "act": "bounce"
+       },
+       {
+        "id": "ye",
+        "act": "nod"
+       }
+      ],
+      "py": "xīn wǎng yí chù xiǎng jìn wǎng yí chù shǐ jiào qí xīn xié lì"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "che",
+     "line": [
+      "旁白",
+      "一辆装橘子的车。"
+     ],
+     "do": [
+      {
+       "id": "che",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ye",
+     "line": [
+      "旁白",
+      "爷爷用力拉。"
+     ],
+     "do": [
+      {
+       "id": "ye",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我用力推！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": false,
+    "water": 540,
+    "items": [
+     {
+      "art": "dragonboat",
+      "x": 600,
+      "y": 670,
+      "s": 1.6,
+      "id": "zhou"
+     },
+     {
+      "art": "dragonboat",
+      "x": 1150,
+      "y": 580,
+      "s": 0.9,
+      "id": "zhou2",
+      "hidden": true
+     },
+     {
+      "art": "drum",
+      "x": 390,
+      "y": 520,
+      "s": 0.8,
+      "id": "gu"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 210,
+      "y": 510,
+      "s": 0.75,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1430,
+      "y": 500,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "端午节，大家一起划龙舟。",
+     {
+      "do": [
+       {
+        "id": "zhou",
+        "act": "move",
+        "dx": 30
+       },
+       {
+        "id": "zhou2",
+        "act": "enter",
+        "from": "right"
+       }
+      ],
+      "py": "duān wǔ jié dà jiā yì qǐ huá lóng zhōu"
+     }
+    ],
+    [
+     "圆圆",
+     "咚咚咚，听着鼓声一起划！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gu",
+        "act": "shake"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "dōng dōng dōng tīng zhe gǔ shēng yì qǐ huá"
+     }
+    ],
+    [
+     "旁白",
+     "大家齐心协力，龙舟划得飞快。",
+     {
+      "do": [
+       {
+        "id": "zhou",
+        "act": "move",
+        "dx": 110
+       },
+       {
+        "id": "zhou2",
+        "act": "move",
+        "dx": 100
+       }
+      ],
+      "py": "dà jiā qí xīn xié lì lóng zhōu huá de fēi kuài"
+     }
+    ],
+    [
+     "团团",
+     "加油！加油！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“齐心协力”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是大家一条心，一起努力。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "人们常用它来说大家一起用力，比如小朋友一起搬大积木。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zhou",
+     "line": [
+      "旁白",
+      "长长的龙舟。"
+     ],
+     "do": [
+      {
+       "id": "zhou",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "gu",
+     "line": [
+      "旁白",
+      "咚咚响的大鼓。"
+     ],
+     "do": [
+      {
+       "id": "gu",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我给他们加油！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "一起用力，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": false,
+    "water": 540,
+    "items": [
+     {
+      "art": "dragonboat",
+      "x": 520,
+      "y": 640,
+      "s": 1.6,
+      "id": "a"
+     },
+     {
+      "art": "drum",
+      "x": 1050,
+      "y": 520,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1320,
+      "y": 500,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "龙舟划呀划。",
+      {
+       "py": "lóng zhōu huá ya huá"
+      }
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "咚咚咚。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "嘿哟，嘿哟！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪个是齐心协力？"
+      ],
+      "opts": [
+       {
+        "art": "happykids",
+        "label": "大家一起干",
+        "ok": true
+       },
+       {
+        "art": "sadkid",
+        "label": "一个人干着急"
+       }
+      ],
+      "after": [
+       "旁白",
+       "大家一起用力，就是齐心协力。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "端午节，大家一起划什么？",
+       {
+        "py": "duān wǔ jié dà jiā yì qǐ huá shén me"
+       }
+      ],
+      "opts": [
+       {
+        "art": "dragonboat",
+        "label": "龙舟",
+        "ok": true
+       },
+       {
+        "art": "sailboat",
+        "label": "帆船"
+       },
+       {
+        "art": "cart",
+        "label": "车"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，是龙舟。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "大家一起装车，把东西放到车上。"
+    ],
+    "targets": [
+     {
+      "id": "c",
+      "art": "cart",
+      "x": 800,
+      "y": 600,
+      "s": 2
+     }
+    ],
+    "pieces": [
+     {
+      "art": "basket",
+      "to": "c",
+      "line": [
+       "圆圆",
+       "我搬箩筐。"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "c",
+      "line": [
+       "团团",
+       "我搬橘子。"
+      ]
+     },
+     {
+      "art": "box",
+      "to": "c",
+      "line": [
+       "旁白",
+       "爷爷搬箱子。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "齐心协力，车装好啦！"
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "齐心协力。"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "齐心协力的“协”，是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "合在一起",
+        "ok": true
+       },
+       {
+        "text": "分开"
+       },
+       {
+        "text": "休息"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "协，就是合在一起，互相帮忙。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪件事需要齐心协力？"
+      ],
+      "opts": [
+       {
+        "text": "划龙舟",
+        "ok": true
+       },
+       {
+        "text": "睡午觉"
+       },
+       {
+        "text": "打哈欠"
+       }
+      ],
+      "after": [
+       "旁白",
+       "划龙舟要大家一起使劲。",
+       {
+        "py": "huá lóng zhōu yào dà jiā yì qǐ shǐ jìn"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "划龙舟时，什么声音让大家划得一样快？",
+       {
+        "py": "huá lóng zhōu shí shén me shēng yīn ràng dà jiā huá de yī yàng kuài"
+       }
+      ],
+      "opts": [
+       {
+        "text": "鼓声",
+        "ok": true
+       },
+       {
+        "text": "雨声"
+       }
+      ],
+      "after": [
+       "旁白",
+       "跟着鼓声划，动作就整齐啦。",
+       {
+        "py": "gēn zhe gǔ shēng huá dòng zuò jiù zhěng qí la"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "齐心协力。"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "划龙舟为什么要敲鼓？",
+    {
+     "py": "huá lóng zhōu wèi shén me yào qiāo gǔ"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": false,
+    "water": 540,
+    "items": [
+     {
+      "art": "dragonboat",
+      "x": 600,
+      "y": 640,
+      "s": 1.5
+     },
+     {
+      "art": "drum",
+      "x": 1000,
+      "y": 520,
+      "s": 1
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 500,
+      "s": 0.9,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "船上人很多，你快我慢，船就走不稳。"
+    ],
+    [
+     "乌龟爷爷",
+     "鼓手咚咚敲，大家跟着鼓点划。",
+     {
+      "py": "gǔ shǒu dōng dōng qiāo dà jiā gēn zhe gǔ diǎn huá"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "动作一齐，力气合起来，船就快啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "两个人一起推车，为什么更省劲？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "cart",
+      "x": 520,
+      "y": 640,
+      "s": 1.6
+     },
+     {
+      "char": "yuanyuan",
+      "x": 880,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1220,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "车有多重，是不变的。"
+    ],
+    [
+     "乌龟爷爷",
+     "一个人推，要出全部的力气。"
+    ],
+    [
+     "乌龟爷爷",
+     "两个人朝同一个方向推，力气就加在一起。"
+    ],
+    [
+     "乌龟爷爷",
+     "要是一个往东推，一个往西推，车就不动啦。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "全家一起做一件事吧！"
+  ],
+  "text": "全家一起收玩具或包饺子，分工合作，喊口令“一二三”。做完说一说“我们齐心协力，很快就做好啦”。",
+  "safety": "搬东西只让孩子拿轻的；用刀和开火由大人来。"
+ },
+ "stamp": "协力"
+}

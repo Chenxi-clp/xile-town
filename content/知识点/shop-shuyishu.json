@@ -1,0 +1,1064 @@
+{
+ "id": "shop-shuyishu",
+ "module": "shop",
+ "title": "帮爷爷数一数",
+ "order": 6,
+ "bands": [
+  "sprout",
+  "seedling",
+  "tree"
+ ],
+ "lifeEducation": false,
+ "cover": {
+  "art": "orange",
+  "bg": "#f8e5c0"
+ },
+ "titleLine": [
+  "旁白",
+  "帮爷爷数一数"
+ ],
+ "links": [],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "orange",
+      "x": 1000,
+      "y": 560,
+      "id": "o1",
+      "hidden": true
+     },
+     {
+      "art": "orange",
+      "x": 1100,
+      "y": 560,
+      "id": "o2",
+      "hidden": true
+     },
+     {
+      "art": "orange",
+      "x": 1200,
+      "y": 560,
+      "id": "o3",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "爷爷说：来，帮我数一数橘子。",
+     {
+      "do": [
+       {
+        "id": "o1",
+        "act": "show"
+       }
+      ],
+      "py": "yé yé shuō lái bāng wǒ shǔ yī shù jú zi"
+     }
+    ],
+    [
+     "圆圆",
+     "一个、两个、三个！",
+     {
+      "do": [
+       {
+        "id": "o2",
+        "act": "show"
+       },
+       {
+        "id": "o3",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "三个橘子！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "o1",
+     "line": [
+      "圆圆",
+      "一个橘子。"
+     ],
+     "do": [
+      {
+       "id": "o1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "o2",
+     "line": [
+      "团团",
+      "又一个，两个。"
+     ],
+     "do": [
+      {
+       "id": "o2",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "o3",
+     "line": [
+      "圆圆",
+      "三个啦！"
+     ],
+     "do": [
+      {
+       "id": "o3",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "basket",
+      "x": 1100,
+      "y": 640,
+      "id": "bk"
+     },
+     {
+      "art": "orange",
+      "x": 1100,
+      "y": 560,
+      "id": "o1",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "橘子一个一个放进篮子里。",
+     {
+      "do": [
+       {
+        "id": "o1",
+        "act": "show"
+       },
+       {
+        "id": "bk",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我也会数：一个、两个、三个。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "wǒ yě huì shǔ yī gè liǎng gè sān gè"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bk",
+     "line": [
+      "圆圆",
+      "篮子里装橘子。"
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "o1",
+     "line": [
+      "团团",
+      "橘子圆圆的。"
+     ],
+     "do": [
+      {
+       "id": "o1",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "coin1",
+      "x": 1000,
+      "y": 560,
+      "id": "c1",
+      "hidden": true
+     },
+     {
+      "art": "coin1",
+      "x": 1100,
+      "y": 560,
+      "id": "c2",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "客人给了两块钱，一块、两块。",
+     {
+      "do": [
+       {
+        "id": "c1",
+        "act": "show"
+       },
+       {
+        "id": "c2",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "叮、叮，放进钱罐里！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "jar",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "jar",
+     "line": [
+      "圆圆",
+      "钱罐叮叮响。"
+     ],
+     "do": [
+      {
+       "id": "jar",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c1",
+     "line": [
+      "团团",
+      "一块钱。"
+     ],
+     "do": [
+      {
+       "id": "c1",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": [
+   {
+    "t": "explore",
+    "intro": [
+     "圆圆",
+     "一起来数一数！点一点。"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "counter",
+       "x": 500,
+       "y": 650,
+       "id": "x0"
+      },
+      {
+       "art": "orange",
+       "x": 900,
+       "y": 600,
+       "s": 1.4,
+       "id": "a"
+      },
+      {
+       "art": "apple",
+       "x": 1150,
+       "y": 600,
+       "s": 1.4,
+       "id": "b"
+      },
+      {
+       "art": "apple",
+       "x": 1280,
+       "y": 600,
+       "s": 1.4,
+       "id": "c"
+      }
+     ]
+    },
+    "hot": [
+     {
+      "id": "a",
+      "line": [
+       "圆圆",
+       "一个橘子。"
+      ]
+     },
+     {
+      "id": "b",
+      "line": [
+       "团团",
+       "一个苹果。"
+      ]
+     },
+     {
+      "id": "c",
+      "line": [
+       "圆圆",
+       "又一个，两个苹果！"
+      ]
+     }
+    ],
+    "need": 2,
+    "done": [
+     "团团",
+     "一个、两个，我会数！"
+    ]
+   }
+  ],
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "旁白",
+     "爷爷说：我要三个橘子。放进篮子里，一个一个数。"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "counter",
+       "x": 430,
+       "y": 650,
+       "id": "ctr"
+      },
+      {
+       "art": "coinjar",
+       "x": 430,
+       "y": 575,
+       "id": "jar"
+      }
+     ]
+    },
+    "targets": [
+     {
+      "id": "bk",
+      "art": "basket",
+      "x": 1000,
+      "y": 640,
+      "s": 1.3
+     }
+    ],
+    "pieces": [
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "一个，"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "两个，"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "三个！"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "一共三个橘子！"
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "旁白",
+     "客人给了三块钱，放进钱罐，一块、两块、三块。"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "counter",
+       "x": 430,
+       "y": 650,
+       "id": "ctr"
+      },
+      {
+       "art": "coinjar",
+       "x": 430,
+       "y": 575,
+       "id": "jar"
+      }
+     ]
+    },
+    "targets": [
+     {
+      "id": "jar",
+      "art": "coinjar",
+      "x": 1000,
+      "y": 640,
+      "s": 1.5
+     }
+    ],
+    "pieces": [
+     {
+      "art": "coin1",
+      "to": "jar",
+      "line": [
+       "旁白",
+       "一块，"
+      ]
+     },
+     {
+      "art": "coin1",
+      "to": "jar",
+      "line": [
+       "旁白",
+       "两块，"
+      ]
+     },
+     {
+      "art": "coin1",
+      "to": "jar",
+      "line": [
+       "旁白",
+       "三块！"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "三块钱，都放好啦！"
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "drag",
+    "intro": [
+     "旁白",
+     "爷爷说：再来五个橘子。一个一个放进篮子。"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "counter",
+       "x": 430,
+       "y": 650,
+       "id": "ctr"
+      },
+      {
+       "art": "coinjar",
+       "x": 430,
+       "y": 575,
+       "id": "jar"
+      }
+     ]
+    },
+    "targets": [
+     {
+      "id": "bk",
+      "art": "basket",
+      "x": 1000,
+      "y": 640,
+      "s": 1.3
+     }
+    ],
+    "pieces": [
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "一个，"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "两个，"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "三个，"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "四个，"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "五个！"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "一共五个橘子！"
+    ]
+   },
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "客人要买几个？数一数。"
+    ],
+    "shelf": [
+     {
+      "id": "a",
+      "art": "apple",
+      "say": [
+       "旁白",
+       "苹果"
+      ]
+     },
+     {
+      "id": "o",
+      "art": "orange",
+      "say": [
+       "旁白",
+       "橘子"
+      ]
+     },
+     {
+      "id": "e",
+      "art": "eggtray",
+      "say": [
+       "旁白",
+       "鸡蛋"
+      ]
+     },
+     {
+      "id": "p",
+      "art": "pear",
+      "say": [
+       "旁白",
+       "梨"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "rabbit"
+      },
+      "want": "a",
+      "line": [
+       "旁白",
+       "小兔说：我要两个苹果！"
+      ],
+      "thanks": [
+       "圆圆",
+       "一个、两个！两个苹果给你。"
+      ]
+     },
+     {
+      "who": {
+       "art": "oldman",
+       "arg": "#7a8fa6"
+      },
+      "want": "o",
+      "line": [
+       "旁白",
+       "王伯伯说：我要三个橘子。"
+      ],
+      "thanks": [
+       "团团",
+       "一个、两个、三个！给你。"
+      ]
+     },
+     {
+      "who": {
+       "art": "kid",
+       "arg": "#e0a640"
+      },
+      "want": "p",
+      "line": [
+       "旁白",
+       "小朋友说：我要一个梨。"
+      ],
+      "thanks": [
+       "圆圆",
+       "一个梨，给你！"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "三位客人都买到啦，钱罐叮叮响。"
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "数东西，要怎么数才不会错？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "orange",
+      "x": 900,
+      "y": 620
+     },
+     {
+      "art": "orange",
+      "x": 1000,
+      "y": 620
+     },
+     {
+      "art": "orange",
+      "x": 1100,
+      "y": 620
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "用小手指，一个一个指着数。"
+    ],
+    [
+     "乌龟爷爷",
+     "指到哪一个，嘴里就说几。"
+    ],
+    [
+     "乌龟爷爷",
+     "最后说到几，就是一共有几个。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么小店里常常要数东西？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "shopshelf",
+      "x": 1000,
+      "y": 640
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "客人说要几个，小掌柜就要拿几个，多了少了都不行。"
+    ],
+    [
+     "乌龟爷爷",
+     "还要数一数，钱罐里有几块钱。"
+    ],
+    [
+     "乌龟爷爷",
+     "一个一个数，就不会数错。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "客人要两个苹果，该拿几个？"
+     ],
+     "opts": [
+      {
+       "art": "apple",
+       "label": "一个"
+      },
+      {
+       "text": "两个",
+       "ok": true
+      },
+      {
+       "text": "三个"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "对，一个、两个，一共两个。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "帮爷爷数一数，货架上有几样东西？"
+  ],
+  "text": "在小店或家里，让孩子用手指一个一个地数：几个橘子、几个苹果。再玩“开小店”：孩子当小掌柜，大人说“我要三个”，看他拿对几个。只数到五就好。",
+  "safety": "硬币别放嘴里；橘子、苹果小块要切开，大人看着吃。"
+ },
+ "stamp": "数数"
+}

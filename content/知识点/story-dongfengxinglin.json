@@ -1,0 +1,1102 @@
+{
+ "id": "story-dongfengxinglin",
+ "module": "story",
+ "title": "董奉杏林",
+ "group": "我们江西",
+ "season": "春",
+ "cover": {
+  "art": "apricot",
+  "bg": "#fbe6ea"
+ },
+ "links": [
+  "story-sunsimiao",
+  "story-kuanglu"
+ ],
+ "titleLine": [
+  "旁白",
+  "董奉杏林"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "peaks",
+      "x": 1150,
+      "y": 540,
+      "s": 1.3,
+      "id": "peaks"
+     },
+     {
+      "art": "thatchhut",
+      "x": 450,
+      "y": 610,
+      "s": 1.1,
+      "id": "hut"
+     },
+     {
+      "art": "oldman",
+      "x": 800,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#6f8f6a",
+      "id": "dong"
+     },
+     {
+      "art": "herbs",
+      "x": 980,
+      "y": 640,
+      "s": 1,
+      "id": "herb"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，我们江西庐山下，住着一位医生，叫董奉。",
+     {
+      "do": [
+       {
+        "id": "dong",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他看病的本领很好，可是不收钱。",
+     {
+      "do": [
+       {
+        "id": "dong",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "不收钱？那病人怎么谢他呢？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dong",
+     "line": [
+      "旁白",
+      "董奉医生，笑眯眯的。"
+     ]
+    },
+    {
+     "id": "herb",
+     "line": [
+      "旁白",
+      "一篮子草药。"
+     ],
+     "do": [
+      {
+       "id": "herb",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "hut",
+     "line": [
+      "旁白",
+      "他住在山边的小屋。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "oldman",
+      "x": 350,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#6f8f6a",
+      "id": "dong"
+     },
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#7a6a8f",
+      "id": "sick"
+     },
+     {
+      "art": "seedling",
+      "x": 1050,
+      "y": 650,
+      "s": 1,
+      "arg": 3,
+      "id": "t1",
+      "hidden": true
+     },
+     {
+      "art": "seedling",
+      "x": 1200,
+      "y": 650,
+      "s": 1,
+      "arg": 3,
+      "id": "t2",
+      "hidden": true
+     },
+     {
+      "art": "seedling",
+      "x": 1350,
+      "y": 650,
+      "s": 1,
+      "arg": 3,
+      "id": "t3",
+      "hidden": true
+     },
+     {
+      "art": "hoe",
+      "x": 980,
+      "y": 640,
+      "s": 0.8,
+      "id": "hoe"
+     },
+     {
+      "char": "tuantuan",
+      "x": 150,
+      "y": 660,
+      "s": 0.75,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他说：病好了，请你在山上种杏树吧。",
+     {
+      "do": [
+       {
+        "id": "dong",
+        "act": "nod"
+       },
+       {
+        "id": "t1",
+        "act": "grow"
+       },
+       {
+        "id": "t2",
+        "act": "grow"
+       },
+       {
+        "id": "t3",
+        "act": "grow"
+       }
+      ],
+      "py": "tā shuō bìng hǎo le qǐng nǐ zài shān shàng zhǒng xìng shù ba"
+     }
+    ],
+    [
+     "旁白",
+     "重病治好的，种五棵；小病治好的，种一棵。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "t2",
+        "act": "bounce"
+       },
+       {
+        "id": "t3",
+        "act": "bounce"
+       }
+      ],
+      "py": "zhòng bìng zhì hǎo de zhòng wǔ kē xiǎo bìng zhì hǎo de zhòng yī kē"
+     }
+    ],
+    [
+     "旁白",
+     "病好的人，开开心心地种下小树苗。",
+     {
+      "do": [
+       {
+        "id": "sick",
+        "act": "walk",
+        "dx": 100
+       },
+       {
+        "id": "t1",
+        "act": "bounce"
+       }
+      ],
+      "py": "bìng hǎo de rén kāi kāi xīn xīn dì zhòng xià xiǎo shù miáo"
+     }
+    ],
+    [
+     "团团",
+     "种树来说谢谢，真特别！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "zhòng shù lái shuō xiè xiè zhēn tè bié"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sick",
+     "line": [
+      "旁白",
+      "他的病好啦。"
+     ],
+     "do": [
+      {
+       "id": "sick",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "hoe",
+     "line": [
+      "旁白",
+      "锄头挖个小坑。"
+     ],
+     "do": [
+      {
+       "id": "hoe",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "dong",
+     "line": [
+      "旁白",
+      "董奉看着很开心。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "weather": "petals",
+    "items": [
+     {
+      "art": "apricot",
+      "x": 250,
+      "y": 600,
+      "s": 1.8,
+      "id": "a1",
+      "hidden": true
+     },
+     {
+      "art": "apricot",
+      "x": 600,
+      "y": 560,
+      "s": 2,
+      "id": "a2",
+      "hidden": true
+     },
+     {
+      "art": "apricot",
+      "x": 950,
+      "y": 600,
+      "s": 1.8,
+      "id": "a3",
+      "hidden": true
+     },
+     {
+      "art": "apricot",
+      "x": 1300,
+      "y": 560,
+      "s": 2,
+      "id": "a4",
+      "hidden": true
+     },
+     {
+      "art": "oldman",
+      "x": 800,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#6f8f6a",
+      "id": "dong"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.75,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "过了好些年，杏树种了十万多棵，成了一大片杏林！",
+     {
+      "do": [
+       {
+        "id": "a1",
+        "act": "grow"
+       },
+       {
+        "id": "a2",
+        "act": "grow"
+       },
+       {
+        "id": "a3",
+        "act": "grow"
+       },
+       {
+        "id": "a4",
+        "act": "grow"
+       }
+      ],
+      "py": "guò le hǎo xiē nián xìng shù zhòng le shí wàn duō kē chéng le yī dà piàn xìng lín"
+     }
+    ],
+    [
+     "旁白",
+     "春天，杏花开了，一大片，好看极了。",
+     {
+      "do": [
+       {
+        "id": "a2",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "哇，满山都是花！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "wa mǎn shān dōu shì huā"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "a1",
+     "line": [
+      "旁白",
+      "一树杏花。"
+     ],
+     "do": [
+      {
+       "id": "a1",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "line": [
+      "旁白",
+      "花瓣飘下来。"
+     ],
+     "do": [
+      {
+       "id": "a4",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "dong",
+     "line": [
+      "旁白",
+      "董奉在林子里走走。"
+     ],
+     "do": [
+      {
+       "id": "dong",
+       "act": "walk",
+       "dx": -150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "basket",
+      "x": 1000,
+      "y": 640,
+      "s": 1.2,
+      "id": "basket"
+     },
+     {
+      "art": "man",
+      "x": 650,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#7a6a8f",
+      "id": "buyer"
+     },
+     {
+      "art": "woman",
+      "x": 1250,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#8a7a5a",
+      "id": "poor",
+      "hidden": true
+     },
+     {
+      "art": "oldman",
+      "x": 250,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#6f8f6a",
+      "id": "dong"
+     },
+     {
+      "art": "apricot",
+      "x": 1420,
+      "y": 600,
+      "s": 1.4,
+      "id": "a1"
+     },
+     {
+      "art": "apricotfruit",
+      "x": 1130,
+      "y": 600,
+      "s": 1,
+      "id": "fruit"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "杏子熟了，想要杏子，拿稻谷来换就行。",
+     {
+      "do": [
+       {
+        "id": "buyer",
+        "act": "bounce"
+       },
+       {
+        "id": "basket",
+        "act": "glow"
+       }
+      ],
+      "py": "xìng zi shú le xiǎng yào xìng zi ná dào gǔ lái huàn jiù xíng"
+     }
+    ],
+    [
+     "旁白",
+     "换来的稻谷，董奉拿去帮助缺粮食的穷人。",
+     {
+      "do": [
+       {
+        "id": "poor",
+        "act": "show"
+       },
+       {
+        "id": "dong",
+        "act": "walk",
+        "dx": 300
+       },
+       {
+        "id": "poor",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "从此，人们用“杏林”来夸好医生。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "a1",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "basket",
+     "line": [
+      "旁白",
+      "一个装稻谷的筐。"
+     ],
+     "do": [
+      {
+       "id": "basket",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "a1",
+     "line": [
+      "旁白",
+      "杏树。"
+     ]
+    },
+    {
+     "id": "buyer",
+     "line": [
+      "旁白",
+      "他拿稻谷来换杏子。"
+     ]
+    },
+    {
+     "id": "fruit",
+     "line": [
+      "旁白",
+      "黄黄的杏子，甜甜的。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "turtle"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 450,
+      "y": 660,
+      "s": 0.9,
+      "id": "yy"
+     },
+     {
+      "art": "apricot",
+      "x": 1450,
+      "y": 620,
+      "s": 1.2,
+      "id": "ap"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这个故事，写在古书《神仙传》里。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "zhè ge gù shì xiě zài gǔ shū shén xiān chuán lǐ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "帮了别人，又让山变得更美。",
+     {
+      "do": [
+       {
+        "id": "ap",
+        "act": "swing"
+       }
+      ],
+      "py": "bāng le bié rén yòu ràng shān biàn dé gèng měi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "孩子们，你想怎么跟帮过你的人说谢谢？",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "说一声谢谢，大家都开心。",
+      {
+       "py": "shuō yī shēng xiè xiè dà jiā dōu kāi xīn"
+      }
+     ]
+    },
+    {
+     "id": "ap",
+     "line": [
+      "旁白",
+      "杏花开啦。"
+     ],
+     "do": [
+      {
+       "id": "ap",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "杏花开啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "apricot",
+      "x": 350,
+      "y": 600,
+      "s": 1.8,
+      "id": "a"
+     },
+     {
+      "art": "herbs",
+      "x": 700,
+      "y": 640,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "basket",
+      "x": 950,
+      "y": 640,
+      "s": 1.1,
+      "id": "c"
+     },
+     {
+      "art": "butterfly",
+      "x": 1100,
+      "y": 300,
+      "s": 0.9,
+      "arg": "#f2a6b8",
+      "id": "d",
+      "anim": "float"
+     },
+     {
+      "art": "thatchhut",
+      "x": 1350,
+      "y": 610,
+      "s": 0.9,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "杏花！"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "一篮草药。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "一个大筐。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "蝴蝶飞呀飞。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "医生的小屋。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "董奉看好了病，请病人做什么？"
+      ],
+      "opts": [
+       {
+        "art": "apricot",
+        "label": "种杏树",
+        "ok": true
+       },
+       {
+        "art": "coin",
+        "label": "给铜钱"
+       },
+       {
+        "art": "gold",
+        "label": "给金子"
+       }
+      ],
+      "after": [
+       "旁白",
+       "请他们种杏树。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "换来的稻谷，董奉拿来做什么？"
+      ],
+      "opts": [
+       {
+        "text": "帮助穷人",
+        "ok": true
+       },
+       {
+        "text": "全藏起来"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他拿去帮助缺粮食的穷人。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "把故事排一排！"
+    ],
+    "done": [
+     "乌龟爷爷",
+     "对啦，一棵一棵，就成了杏林。"
+    ],
+    "cards": [
+     {
+      "art": "herbs",
+      "line": [
+       "旁白",
+       "董奉给病人看病。"
+      ]
+     },
+     {
+      "art": "seedling",
+      "arg": 3,
+      "line": [
+       "旁白",
+       "病好了，种下杏树苗。"
+      ]
+     },
+     {
+      "art": "apricot",
+      "line": [
+       "旁白",
+       "长成一大片杏林。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "重病治好了，要种几棵杏树？"
+      ],
+      "opts": [
+       {
+        "text": "五棵",
+        "ok": true
+       },
+       {
+        "text": "一棵"
+       },
+       {
+        "text": "一百棵"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "重病种五棵，小病种一棵。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "人们用什么词来夸好医生？"
+      ],
+      "opts": [
+       {
+        "text": "杏林",
+        "ok": true
+       },
+       {
+        "text": "桃园"
+       },
+       {
+        "text": "竹林"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是“杏林”。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "董奉的故事，发生在哪座山下？"
+      ],
+      "opts": [
+       {
+        "text": "庐山",
+        "ok": true
+       },
+       {
+        "text": "井冈山"
+       },
+       {
+        "text": "泰山"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是我们九江的庐山。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "这个故事写在哪本古书里？"
+      ],
+      "opts": [
+       {
+        "text": "神仙传",
+        "ok": true
+       },
+       {
+        "text": "千字文"
+       }
+      ],
+      "after": [
+       "旁白",
+       "在《神仙传》里。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "一棵小树苗，怎么长成大树？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "seedling",
+      "x": 500,
+      "y": 640,
+      "s": 1.5,
+      "arg": 3
+     },
+     {
+      "art": "apricot",
+      "x": 900,
+      "y": 610,
+      "s": 1.8
+     },
+     {
+      "art": "sun",
+      "x": 1100,
+      "y": 180,
+      "s": 1
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.8
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "小树苗把根扎进土里，喝水。"
+    ],
+    [
+     "乌龟爷爷",
+     "叶子晒着太阳，做出长大的养料。"
+    ],
+    [
+     "乌龟爷爷",
+     "一年一年，它就长高、开花、结出果子。"
+    , {"py": "yī nián yī nián tā jiù zhǎng gāo kāi huā jiē chū guǒ zi"}]
+   ]
+  },
+  "tree": {
+   "q": [
+    "团团",
+    "种很多树，有什么好处？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "apricot",
+      "x": 450,
+      "y": 610,
+      "s": 1.6
+     },
+     {
+      "art": "apricot",
+      "x": 800,
+      "y": 590,
+      "s": 1.8
+     },
+     {
+      "art": "bird",
+      "x": 1000,
+      "y": 300,
+      "s": 0.9
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.8
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "树根抓住泥土，下大雨时，土不容易被冲走。"
+    ],
+    [
+     "乌龟爷爷",
+     "树叶能做出氧气，还给大家遮阴。"
+    ],
+    [
+     "乌龟爷爷",
+     "小鸟和小虫子，也能在树上安家。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以董奉的杏林，对山也是好事。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "今天，我们种一颗小种子，学学董奉！"
+  ],
+  "text": "和孩子在花盆里种一颗种子或一棵小苗，一起浇水、看它长。也可以请孩子想一想：谁帮过我？画一张小卡片送给他说谢谢。",
+  "safety": "种子很小，两岁孩子别放进嘴里；苦杏仁有毒，杏核、果仁都不能给孩子吃；路边的草药和果子不认识的不能吃，生病要看医生。种完洗手。"
+ },
+ "stamp": "杏林"
+}

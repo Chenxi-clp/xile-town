@@ -1,0 +1,60 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家长审稿</title>
+<style>
+body { margin: 0; background: #f6efe0; color: #3b3127; font: 16px/1.6 -apple-system, "PingFang SC", sans-serif; padding: 0 16px 110px; }
+main { max-width: 860px; margin: 0 auto; }
+h1 { font: 28px "STKaiti", "KaiTi", serif; color: #c4402f; margin: 24px 0 8px; }
+h2 { font: 26px "STKaiti", "KaiTi", serif; margin: 32px 0 4px; color: #2f5c9e; border-bottom: 2px solid #2f5c9e; }
+h3 { font-size: 15px; margin: 18px 0 6px; color: #6d5f4e; }
+.how { background: #fffaf0; border-radius: 10px; padding: 12px 16px; }
+.meta { color: #6d5f4e; font-size: 14px; }
+ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+li { display: grid; grid-template-columns: 5.5em 1fr auto auto; gap: 4px 10px; align-items: baseline; background: #fffdf7; border: 1px solid #ecdcbc; border-radius: 8px; padding: 8px 12px; }
+li.changed { background: #f9e0da; border-color: #c4402f; }
+.who { font-size: 13px; color: #8a7a64; }
+.txt { font: 19px/1.6 "STKaiti", "KaiTi", serif; }
+.bands i { font-style: normal; font-size: 12px; padding: 0 6px; border-radius: 4px; margin-left: 2px; white-space: nowrap; }
+.b芽 { background: #dcedd2; } .b苗 { background: #f6e3b4; } .b树 { background: #dfe8f5; }
+.nb { border: 1px solid #c9b48a; background: none; border-radius: 6px; padding: 2px 10px; cursor: pointer; color: #6d5f4e; }
+textarea { grid-column: 1 / -1; font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid #c9b48a; min-height: 3em; }
+.parent-note { background: #fffaf0; border-radius: 8px; padding: 10px 14px; font-size: 14px; }
+.ok { display: block; margin-top: 12px; font-weight: bold; color: #5f9a4f; }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; background: #fffaf0; border-top: 1px solid #ecdcbc; padding: 10px 16px; display: flex; gap: 12px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.bar button { font-size: 16px; padding: 10px 18px; border-radius: 8px; border: 0; background: #c4402f; color: #fff; cursor: pointer; }
+#fb { width: 100%; height: 6em; display: none; }
+@media (max-width: 600px) { li { grid-template-columns: 1fr auto; } .who { grid-column: 1 / -1; } }
+</style>
+<main>
+<h1>家长审稿：清明、端午、中元</h1>
+<div class="how">按设计文档，这几篇讲到想念亲人、离别，<b>要你看过才配音</b>。<br>
+每句话左边是谁来说，右边是哪个年龄档能听到（小芽 = 小宝现在，小苗 = 大宝现在，小树 = 5 岁以后）。<br>
+哪句想改，点"改"写上想怎么说；整篇没问题就勾最下面的"可以配音"。看完点"复制意见"，粘贴发给我。</div>
+<p>现在没有要审的稿子。</p>
+<textarea id="fb" readonly></textarea>
+</main>
+<div class="bar"><span id="cnt"></span><button id="copy">复制意见</button><span id="msg"></span></div>
+<script>
+let st = { note: {}, ok: {} }; try { st = Object.assign(st, JSON.parse(localStorage.getItem('xile-script-review') || '{}')) } catch (e) {}
+const save = () => { try { localStorage.setItem('xile-script-review', JSON.stringify(st)) } catch (e) {} }
+document.querySelectorAll('li').forEach(li => {
+  const id = li.dataset.id, t = li.querySelector('textarea')
+  if (st.note[id]) { t.value = st.note[id]; t.hidden = false; li.classList.add('changed') }
+  li.querySelector('.nb').onclick = () => { t.hidden = false; t.focus() }
+  t.oninput = () => { st.note[id] = t.value; if (!t.value.trim()) delete st.note[id]; li.classList.toggle('changed', !!st.note[id]); save(); count() }
+})
+document.querySelectorAll('[data-ok]').forEach(cb => { cb.checked = !!st.ok[cb.dataset.ok]; cb.onchange = () => { st.ok[cb.dataset.ok] = cb.checked; save(); count() } })
+function count() { document.getElementById('cnt').textContent = `要改 ${Object.keys(st.note).length} 句，可以配音 ${Object.values(st.ok).filter(Boolean).length} 篇` }
+count()
+document.getElementById('copy').onclick = () => {
+  const out = ['【家长审稿意见】']
+  document.querySelectorAll('section').forEach(sec => {
+    const ok = sec.querySelector('[data-ok]').checked
+    const ch = [...sec.querySelectorAll('li')].filter(li => st.note[li.dataset.id]).map(li => `  原句：${li.dataset.t}\n  改成：${st.note[li.dataset.id]}`)
+    out.push(`${sec.dataset.item}：${ok ? '可以配音' : '还没勾"可以配音"'}${ch.length ? '\n' + ch.join('\n') : ''}`)
+  })
+  const text = out.join('\n')
+  const ok = () => document.getElementById('msg').textContent = '已复制，粘贴发给我就行'
+  const fail = () => { const t = document.getElementById('fb'); t.style.display = 'block'; t.value = text; t.select(); document.getElementById('msg').textContent = '请手动复制上面框里的文字' }
+  try { navigator.clipboard.writeText(text).then(ok, fail) } catch (e) { fail() }
+}
+</script>

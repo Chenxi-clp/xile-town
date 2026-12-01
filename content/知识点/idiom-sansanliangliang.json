@@ -1,0 +1,1157 @@
+{
+ "id": "idiom-sansanliangliang",
+ "module": "idiom",
+ "title": "三三两两",
+ "group": "数字",
+ "cover": {
+  "art": "swallow",
+  "bg": "#e6eef8"
+ },
+ "links": [
+  "idiom-sanwuchengqun",
+  "poem-jiangnan"
+ ],
+ "titleLine": [
+  "旁白",
+  "三三两两"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "swallow",
+      "x": 300,
+      "y": 250,
+      "s": 1,
+      "id": "a1",
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "x": 420,
+      "y": 200,
+      "s": 1,
+      "id": "a2",
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "x": 760,
+      "y": 300,
+      "s": 1,
+      "id": "b1",
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "x": 860,
+      "y": 240,
+      "s": 1,
+      "id": "b2",
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "x": 970,
+      "y": 310,
+      "s": 1,
+      "id": "b3",
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "x": 1260,
+      "y": 220,
+      "s": 1,
+      "id": "c1",
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "x": 1380,
+      "y": 290,
+      "s": 1,
+      "id": "c2",
+      "hidden": true
+     },
+     {
+      "art": "willow",
+      "x": 150,
+      "y": 640,
+      "s": 1.2,
+      "id": "liu"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 640,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "圆圆",
+     "天上飞来几只小燕子。",
+     {
+      "do": [
+       {
+        "id": "a1",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "a2",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "两只一起，三只一起！",
+     {
+      "do": [
+       {
+        "id": "b1",
+        "act": "enter",
+        "from": "top"
+       },
+       {
+        "id": "b2",
+        "act": "enter",
+        "from": "top"
+       },
+       {
+        "id": "b3",
+        "act": "enter",
+        "from": "top"
+       },
+       {
+        "id": "c1",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "c2",
+        "act": "enter",
+        "from": "right"
+       }
+      ],
+      "py": "liǎng zhī yì qǐ sān zhī yì qǐ"
+     }
+    ],
+    [
+     "旁白",
+     "三个两个地在一起，叫三三两两。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "a1",
+        "act": "bounce"
+       },
+       {
+        "id": "a2",
+        "act": "bounce"
+       },
+       {
+        "id": "b1",
+        "act": "bounce"
+       },
+       {
+        "id": "b2",
+        "act": "bounce"
+       },
+       {
+        "id": "b3",
+        "act": "bounce"
+       },
+       {
+        "id": "c1",
+        "act": "bounce"
+       },
+       {
+        "id": "c2",
+        "act": "bounce"
+       }
+      ],
+      "py": "sān gè liǎng gè de zài yì qǐ jiào sān sān liǎng liǎng"
+     }
+    ],
+    [
+     "旁白",
+     "人不多，这儿几个，那儿几个。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "a1",
+     "line": [
+      "旁白",
+      "这里两只。",
+      {
+       "py": "zhè lǐ liǎng zhī"
+      }
+     ],
+     "do": [
+      {
+       "id": "a1",
+       "act": "shake"
+      },
+      {
+       "id": "a2",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "line": [
+      "旁白",
+      "中间三只。",
+      {
+       "py": "zhōng jiān sān zhī"
+      }
+     ],
+     "do": [
+      {
+       "id": "b1",
+       "act": "shake"
+      },
+      {
+       "id": "b2",
+       "act": "shake"
+      },
+      {
+       "id": "b3",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "liu",
+     "line": [
+      "圆圆",
+      "柳条摇一摇。"
+     ],
+     "do": [
+      {
+       "id": "liu",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "academy",
+      "x": 300,
+      "y": 600,
+      "s": 1.2,
+      "id": "xue"
+     },
+     {
+      "art": "boy",
+      "x": 660,
+      "y": 650,
+      "s": 1.2,
+      "id": "k1",
+      "hidden": true
+     },
+     {
+      "art": "girl",
+      "x": 760,
+      "y": 660,
+      "s": 1.2,
+      "id": "k2",
+      "hidden": true
+     },
+     {
+      "art": "woman",
+      "x": 1020,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#4f7fb0",
+      "id": "m",
+      "hidden": true
+     },
+     {
+      "art": "girl",
+      "x": 1120,
+      "y": 660,
+      "s": 1,
+      "id": "k3",
+      "hidden": true
+     },
+     {
+      "art": "boy",
+      "x": 1220,
+      "y": 655,
+      "s": 1,
+      "id": "k4",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 510,
+      "y": 700,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "放学啦，小朋友们走出来。",
+     {
+      "do": [
+       {
+        "id": "k1",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "k2",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "m",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "k3",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "k4",
+        "act": "enter",
+        "from": "left"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "他们三三两两地回家去。",
+     {
+      "do": [
+       {
+        "id": "k1",
+        "act": "move",
+        "dx": 120
+       },
+       {
+        "id": "k2",
+        "act": "move",
+        "dx": 120
+       },
+       {
+        "id": "m",
+        "act": "move",
+        "dx": 60
+       },
+       {
+        "id": "k3",
+        "act": "move",
+        "dx": 60
+       },
+       {
+        "id": "k4",
+        "act": "move",
+        "dx": 60
+       }
+      ],
+      "py": "tā men sān sān liǎng liǎng de huí jiā qù"
+     }
+    ],
+    [
+     "旁白",
+     "傍晚街上人少了，也能这样说。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我和姐姐，两个一起走！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "k1",
+     "line": [
+      "旁白",
+      "两个好朋友。"
+     ],
+     "do": [
+      {
+       "id": "k1",
+       "act": "bounce"
+      },
+      {
+       "id": "k2",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "line": [
+      "旁白",
+      "三个人一起走。"
+     ],
+     "do": [
+      {
+       "id": "m",
+       "act": "bounce"
+      },
+      {
+       "id": "k3",
+       "act": "bounce"
+      },
+      {
+       "id": "k4",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "xue",
+     "line": [
+      "圆圆",
+      "学堂的房子。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "items": [
+     {
+      "art": "plankbridge",
+      "x": 800,
+      "y": 560,
+      "s": 2.2,
+      "id": "qiao"
+     },
+     {
+      "art": "fish",
+      "x": 520,
+      "y": 650,
+      "s": 0.9,
+      "id": "f1",
+      "hidden": true
+     },
+     {
+      "art": "fish",
+      "x": 660,
+      "y": 690,
+      "s": 0.9,
+      "id": "f2",
+      "hidden": true
+     },
+     {
+      "art": "fish",
+      "x": 1000,
+      "y": 630,
+      "s": 0.9,
+      "id": "f3",
+      "hidden": true
+     },
+     {
+      "art": "fish",
+      "x": 1130,
+      "y": 680,
+      "s": 0.9,
+      "id": "f4",
+      "hidden": true
+     },
+     {
+      "art": "fish",
+      "x": 1250,
+      "y": 635,
+      "s": 0.9,
+      "id": "f5",
+      "hidden": true
+     },
+     {
+      "char": "turtle",
+      "x": 230,
+      "y": 500,
+      "s": 0.85,
+      "id": "gy"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 800,
+      "y": 500,
+      "s": 0.75,
+      "id": "yy"
+     }
+    ],
+    "water": 540
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "古时候的人，唱过一首水边的歌。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "桥下游来一群小鱼。",
+     {
+      "do": [
+       {
+        "id": "f1",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "f2",
+        "act": "enter",
+        "from": "left"
+       },
+       {
+        "id": "f3",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "f4",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "f5",
+        "act": "enter",
+        "from": "right"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "行不独自去，三三两两俱。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "f1",
+        "act": "bounce"
+       },
+       {
+        "id": "f2",
+        "act": "bounce"
+       },
+       {
+        "id": "f3",
+        "act": "bounce"
+       },
+       {
+        "id": "f4",
+        "act": "bounce"
+       },
+       {
+        "id": "f5",
+        "act": "bounce"
+       }
+      ],
+      "py": "xíng bù dú zì qù sān sān liǎng liǎng jù"
+     }
+    ],
+    [
+     "圆圆",
+     "小鱼不孤单，三三两两一起游！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "f1",
+        "act": "swing"
+       },
+       {
+        "id": "f2",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“三三两两”。"
+    ],
+    [
+     "乌龟爷爷",
+     "三个两个地凑在一起，人不多。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "说人零零散散，比如放学了，小朋友三三两两地回家。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "f1",
+     "line": [
+      "旁白",
+      "两条小鱼。"
+     ],
+     "do": [
+      {
+       "id": "f1",
+       "act": "shake"
+      },
+      {
+       "id": "f2",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "f4",
+     "line": [
+      "旁白",
+      "三条小鱼。"
+     ],
+     "do": [
+      {
+       "id": "f3",
+       "act": "shake"
+      },
+      {
+       "id": "f4",
+       "act": "shake"
+      },
+      {
+       "id": "f5",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "qiao",
+     "line": [
+      "乌龟爷爷",
+      "一座小板桥。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "小燕子在哪儿？点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "swallow",
+      "x": 300,
+      "y": 250,
+      "s": 1,
+      "id": "a1"
+     },
+     {
+      "art": "swallow",
+      "x": 420,
+      "y": 200,
+      "s": 1,
+      "id": "a2"
+     },
+     {
+      "art": "swallow",
+      "x": 760,
+      "y": 300,
+      "s": 1,
+      "id": "b1"
+     },
+     {
+      "art": "swallow",
+      "x": 860,
+      "y": 240,
+      "s": 1,
+      "id": "b2"
+     },
+     {
+      "art": "swallow",
+      "x": 970,
+      "y": 310,
+      "s": 1,
+      "id": "b3"
+     },
+     {
+      "art": "swallow",
+      "x": 1260,
+      "y": 220,
+      "s": 1,
+      "id": "c1"
+     },
+     {
+      "art": "swallow",
+      "x": 1380,
+      "y": 290,
+      "s": 1,
+      "id": "c2"
+     },
+     {
+      "art": "willow",
+      "x": 150,
+      "y": 640,
+      "s": 1.2,
+      "id": "liu"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a1",
+     "line": [
+      "旁白",
+      "小燕子。"
+     ],
+     "do": [
+      {
+       "id": "a1",
+       "act": "bounce"
+      },
+      {
+       "id": "a2",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "line": [
+      "团团",
+      "又是小燕子！"
+     ],
+     "do": [
+      {
+       "id": "b1",
+       "act": "bounce"
+      },
+      {
+       "id": "b2",
+       "act": "bounce"
+      },
+      {
+       "id": "b3",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c1",
+     "line": [
+      "圆圆",
+      "飞呀飞。"
+     ],
+     "do": [
+      {
+       "id": "c1",
+       "act": "bounce"
+      },
+      {
+       "id": "c2",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "liu",
+     "line": [
+      "旁白",
+      "柳树。"
+     ],
+     "do": [
+      {
+       "id": "liu",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "团团",
+     "让小鱼两条、三条游到水里！"
+    ],
+    "targets": [
+     {
+      "id": "a",
+      "art": "pond",
+      "x": 450,
+      "y": 620,
+      "s": 1.9
+     },
+     {
+      "id": "b",
+      "art": "pond",
+      "x": 1150,
+      "y": 620,
+      "s": 1.9
+     }
+    ],
+    "pieces": [
+     {
+      "art": "fish",
+      "to": "a",
+      "line": [
+       "旁白",
+       "左边一条。"
+      ]
+     },
+     {
+      "art": "fish",
+      "to": "a",
+      "line": [
+       "旁白",
+       "左边又一条。"
+      ]
+     },
+     {
+      "art": "fish",
+      "to": "b",
+      "line": [
+       "旁白",
+       "右边一条。"
+      ]
+     },
+     {
+      "art": "fish",
+      "to": "b",
+      "line": [
+       "旁白",
+       "右边又一条。"
+      ]
+     },
+     {
+      "art": "fish",
+      "to": "b",
+      "line": [
+       "旁白",
+       "右边再一条。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "一边两条，一边三条！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "三三两两，人多不多？"
+      ],
+      "opts": [
+       {
+        "text": "不太多",
+        "ok": true
+       },
+       {
+        "text": "挤满了"
+       }
+      ],
+      "after": [
+       "旁白",
+       "这儿几个，那儿几个，不太多。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "三三两两。"
+     ],
+     [
+      "旁白读诗",
+      "小鱼三三两两地游。",
+      {
+       "py": "xiǎo yú sān sān liǎng liǎng de yóu"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "“行不独自去，三三两两俱”里说的是什么？"
+     ],
+     "opts": [
+      {
+       "art": "fish",
+       "label": "小鱼",
+       "ok": true
+      },
+      {
+       "art": "cow",
+       "label": "牛"
+      },
+      {
+       "art": "tiger",
+       "label": "老虎"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "说的是水里的鱼。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "两条鱼加三条鱼，是几条？"
+     ],
+     "opts": [
+      {
+       "text": "五条",
+       "ok": true
+      },
+      {
+       "text": "四条"
+      },
+      {
+       "text": "六条"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "二加三，等于五。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "哪一句用对了“三三两两”？"
+     ],
+     "opts": [
+      {
+       "text": "行人三三两两走过",
+       "ok": true
+      },
+      {
+       "text": "一轮三三两两的月亮"
+      },
+      {
+       "text": "独自三三两两"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "说几个几个分散着时用。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "小鱼为什么喜欢结伴游？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "items": [
+     {
+      "art": "fish",
+      "x": 400,
+      "y": 650,
+      "s": 1.1
+     },
+     {
+      "art": "fish",
+      "x": 560,
+      "y": 690,
+      "s": 1.1
+     },
+     {
+      "art": "fish",
+      "x": 700,
+      "y": 630,
+      "s": 1.1
+     },
+     {
+      "char": "turtle",
+      "x": 1200,
+      "y": 500,
+      "s": 0.85,
+      "id": "gy"
+     }
+    ],
+    "water": 520
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "很多小鱼喜欢待在一起。",
+     {
+      "py": "hěn duō xiǎo yú xǐ huān dāi zài yì qǐ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "伙伴多，能早点发现危险。"
+    ],
+    [
+     "乌龟爷爷",
+     "找吃的，也能互相跟着。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "这首古歌收在哪本书里？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "slips",
+      "x": 450,
+      "y": 620,
+      "s": 1.5
+     },
+     {
+      "art": "book",
+      "x": 760,
+      "y": 620,
+      "s": 1.5
+     },
+     {
+      "char": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "它收在《乐府诗集》里。"
+    ],
+    [
+     "乌龟爷爷",
+     "乐府诗，很多是可以唱的歌。"
+    ],
+    [
+     "乌龟爷爷",
+     "宋朝的郭茂倩，把它们编成了一大部书。"
+    ],
+    [
+     "乌龟爷爷",
+     "歌里说：鱼儿不独自游，三三两两在一起。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "放学路上看一看！"
+  ],
+  "text": "带孩子看看路上的人、树上的鸟，哪里是两个一起，哪里是三个一起，说一说“三三两两”。在家可以把小玩具两个、三个地分堆。",
+  "safety": "过马路时牵好手，看人的时候别站在路中间；两岁的孩子用大玩具。"
+ },
+ "stamp": "两两"
+}

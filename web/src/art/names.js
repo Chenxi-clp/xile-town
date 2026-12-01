@@ -1,0 +1,91 @@
+// 零件的中文叫法：台词里说到这个词时，零件的动作才开始（动作对准字）。由写稿规范的零件清单整理。
+import { PART_WORDS_18 } from './names18.js'
+export const PART_WORDS = {
+  sun: '太阳 日头 阳光', sunset: '夕阳 太阳 落日', moon: '月亮 月光', crescent: '月牙 月亮 弯月', cloud: '云 白云 云朵', darkcloud: '乌云',
+  star: '星星 星', rainbow: '彩虹', snowflake: '雪花 雪', wildgoose: '大雁 雁', tree: '树', pine: '松树 松',
+  willow: '柳树 柳', bamboo: '竹子 竹', plum: '梅花 梅', chrysanthemum: '菊花 菊', lotus: '荷花 莲花 荷', lotusleaf: '荷叶',
+  grass: '草 小草', flowers: '花 小花', rice: '稻子 稻谷 水稻 稻', persimmon: '柿子', maple: '枫叶 枫树', zhuyu: '茱萸',
+  seedling: '小苗 苗 芽 种子', leaf: '叶子 树叶', house: '房子 屋', shop: '小卖部 小店 店', pavilion: '亭子 亭', tower: '楼 高楼',
+  bridge: '桥', boat: '船 小船', fisherman: '渔夫 渔翁', lantern: '灯笼', fu: '福字 福', couplet: '春联 对联',
+  firecracker: '鞭炮 爆竹', kite: '风筝', drum: '鼓', bowl: '青花碗', tangyuan: '汤圆', tangyuanball: '汤圆',
+  dumpling: '饺子', zongzi: '粽子', mooncake: '月饼', cake: '层数', watermelon: '西瓜', pear: '梨',
+  jar: '缸 罐子', stump: '树桩', book: '书', brush: '毛笔 笔', window: '窗户 窗', bed: '床',
+  table: '桌子 桌', riverlamp: '河灯', snowman: '雪人', coat: '棉袄 衣服', tshirt: '衣服 短袖', scarf: '围巾',
+  umbrella: '伞 雨伞', larou: '腊肉', cabbage: '白菜', radish: '萝卜', fire: '火', pole: '立杆',
+  shadow: '影子', egg: '鸡蛋 蛋', cup: '冰水杯', drops: '杯外的水珠', bear: '熊', hedgehog: '刺猬',
+  ladybug: '瓢虫', swallow: '燕子', firefly: '萤火虫', wheat: '麦子 小麦 麦', steelyard: '称人的秤', chunjuan: '春卷',
+  qingtuan: '清明果 青团', niangao: '年糕', dragonboat: '龙舟', sachet: '香囊', mugwort: '艾草', labazhou: '腊八粥',
+  garlic: '腊八蒜', windowflower: '窗花', redenvelope: '红包', stove: '灶台', broom: '扫帚', osmanthus: '桂花树',
+  yutu: '捣药的玉兔', chestnut: '栗子', sweetpotato: '红薯', lamei: '腊梅', orange: '橘子', cricket: '蟋蟀',
+  icebasin: '冰盆', clock: '钟 时钟', time: '时间', thermometer: '温度计', temp: '温度', cicada: '蝉',
+  rapeseed: '油菜花', teabush: '茶树', noodles: '面条', beansoup: '绿豆汤', nianshou: '年兽毛毛怪', milkyway: '银河',
+  mooncakepiece: '月饼小块', dust: '灰尘', jujube: '红枣', peanut: '花生', redbean: '红豆', lotusseed: '莲子',
+  scissors: '剪刀', hill: '小山', goose: '鹅', duck: '鸭子 鸭', chick: '小鸡', hen: '母鸡 鸡',
+  rabbit: '兔子 兔', frog: '青蛙 蛙', fish: '鱼', butterfly: '蝴蝶', dragonfly: '蜻蜓', bird: '小鸟 鸟',
+  magpie: '喜鹊', cow: '牛', dog: '小狗 狗', sheep: '羊', horse: '默认棕 白马写', monkey: '猴子 猴',
+  tiger: '老虎 虎', ox: '牛', mouse: '老鼠 鼠', snake: '长出小脚 画蛇添足', pig: '猪', dragon: '中国龙 带龙珠',
+  boy: '男孩 小男孩', girl: '女孩 小女孩', kid: '孩子 小朋友', man: '叔叔 男人', woman: '阿姨 妈妈 女人', oldman: '老爷爷 爷爷 老人',
+  oldwoman: '老奶奶 奶奶', farmer: '农夫 农民', scholar: '书生 读书人 先生', sadkid: '难过的小孩', happykids: '欢呼的姐弟', kidsplay: '孩子们 小朋友',
+  jarkid: '孩子', stone: '石头 石', stoneboy: '孩子', jarbroken: '缸', mountain: '山 大山', frost: '地上的霜',
+  cowherd: '牛郎', deer: '鹿 有角有斑点 颜色参数 白鹿写 且无斑点', well: '井', bow: '弓', arrow: '箭', sword: '剑',
+  spear: '矛', shield: '盾', knife: '菜刀', bell: '钟 铃', mirror: '铜镜带架', loom: '织布机',
+  bi: '和氏璧 玉璧', slips: '竹简', notes: '飘着的音符 表示声音 音乐', qin: '古琴', eagle: '雕 鹰', crane: '鹤',
+  fox: '狐狸', wolf: '狼', elephant: '大象', crow: '乌鸦', clam: '蚌 里面有珍珠', cart: '车 牛',
+  box: '木盒 椟', pearl: '珍珠', oillamp: '油灯', candle: '蜡烛', needle: '针', pestle: '铁杵',
+  axe: '斧头', hoe: '锄头', palace: '宫殿', citywall: '城墙带城门', waterwheel: '水车', compass: '指南针',
+  ant: '蚂蚁', bee: '蜜蜂', mantis: '螳螂', cat: '猫', phoenix: '凤凰', ladder: '梯子',
+  gate: '大门', teapot: '茶壶', snail: '蜗牛', parrot: '鹦鹉', peach: '桃子 寿桃', lizi: '李子 是梅花',
+  leopard: '豹 有斑点', nest: '鸟窝 里面有蛋', owl: '猫头鹰', net: '渔网', fishtrap: '筌 竹编捕鱼笼', pillow: '枕头',
+  paper: '纸 几张', firewood: '柴堆', bing: '饼 圆面饼', swan: '天鹅', ding: '鼎 铜三足', gold: '金元宝',
+  armour: '盔甲 立在架子上', fence: '篱笆 羊圈', winepot: '酒壶', sheng: '竽 笙', shoe: '布鞋', ruler: '尺子',
+  donkey: '驴', basket: '箩筐', carrypole: '', abacus: '算盘', seismograph: '地动仪', printblocks: '',
+  vase: '青花瓷瓶 景德镇', kiln: '瓷窑 冒烟', scroll: '画卷 地图', lion: '狮子', peony: '牡丹', flute: '笛子',
+  lychee: '荔枝', crab: '螃蟹', fan: '团扇', peachblossom: '桃花树 粉色 梅花', cave: '山洞口 里面有光 桃花源', reed: '芦苇 荻',
+  baby: '襁褓婴儿', sea: '大海 横宽 的浪带 贴地用', couch: '榻', waterfall: '瀑布 庐山', egret: '白鹭', oriole: '黄鹂',
+  sailboat: '帆船', temple: '寺庙 旁边有钟楼', pagoda: '五层宝塔 是红色楼阁', mulberry: '桑树 有桑葚', silkworm: '蚕 旁边有茧', apricot: '杏花枝',
+  banana: '芭蕉', swing: '秋千', suoli: '', camel: '骆驼', desert: '沙丘', smoke: '炊烟 单独一缕',
+  winebanner: '酒旗', cuckoo: '杜鹃鸟', willowtwig: '垂柳枝', pond: '小池塘', fishingrod: '钓竿', thatchhut: '茅屋 不冒炊烟',
+  haystack: '草垛', plow: '犁', sickle: '镰刀', rooster: '公鸡 可写颜色 单脚站立 金鸡独立', seaturtle: '海龟 东海之鳖', hammer: '锤子',
+  weiqi: '围棋盘棋子', slingshot: '弹弓', mosquito: '蚊子', crossroads: '岔路口 形路', anthill: '蚂蚁窝', bug: '小甲虫',
+  puppet: '木偶', saw: '锯子', plate: '铜盘', orangehalf: '切开的橘子 干瘪', stick: '木棍', whip: '马鞭',
+  winecup: '酒杯', levee: '河堤 有小洞渗水', stable: '马棚', medjar: '药罐 冒热气', wallhole: '凿壁偷光 墙洞透光', herbs: '草药篮',
+  colorstones: '五彩石', academy: '书院', peaks: '群峰 三清山 匡庐', ricenoodles: '米粉碗', millstone: '石磨', tofu: '豆腐块',
+  tangram: '七巧板', bagua: '八卦图', clepsydra: '漏刻', bamboocopter: '竹蜻蜓', skylantern: '孔明灯', cotton: '棉花 黄道婆',
+  inkstone: '砚台墨', coin: '铜钱 卖油翁', drillfire: '钻木取火', yangmei: '杨梅 深红凹凸', peacock: '孔雀开屏', rabbithole: '兔子洞',
+  zhi: '枳', brickwall: '砖墙', smalldoor: '城墙小门 狗洞', taihustone: '太湖石', student: '古代学童', jingwei: '精卫鸟衔石',
+  moonpalace: '广寒宫 月亮里', magpiebridge: '鹊桥 七夕', zhinanche: '指南车', stonebridge: '石拱桥 赵州桥', dam: '都江堰 分水堤', tengwangge: '滕王阁',
+  bamboogrove: '竹林', lake: '湖面 鄱阳湖', huihouse: '婺源', chaimen: '柴门', bamboofence: '竹篱', fishlamp: '渔火小船',
+  feather: '白鹅毛 千里送鹅毛', papermaking: '造纸', anvil: '铁砧 烧红的铁条', sinan: '司南', spinningwheel: '纺车 黄道婆', muyuan: '木鸢 展翅木鸟',
+  armillary: '浑仪 铜环', suanchou: '算筹 小木棍', menshen: '门神 友善', taofu: '桃符', bigpot: '大铁锅 灶火冒热气 娇耳汤', mutton: '羊肉块',
+  toad: '蟾蜍', bronzeball: '小铜球', personlying: '郝隆', rope: '一捆绳子', driftwood: '', monk: '和尚',
+  basin: '聚宝盆', sedan: '花轿', gong: '锣', gourd: '葫芦', flowerbasket: '花篮', erhu: '胡琴 二胡',
+  bixi: '赑屃', apricotfruit: '杏子果实 董奉杏林 是杏花枝', stream: '小溪', claybody: '景德镇', whiteeyefish: '', whiteeyebird: '',
+  lubanlock: '鲁班锁', jinchan: '金蟾 嘴里衔钱', leigong: '雷公 背着鼓环 友善', dianmu: '电母', oilladle: '油勺', target: '箭靶',
+  brick: '砖 小叠', seal: '官印', dou: '量米的斗 装着米', birdcage: '金笼 里面有画眉', icedisc: '冰盘 彩丝', meizi: '梅子 黄绿色小果',
+  bambooshoot: '竹笋', pearblossom: '梨花枝 白色', rose: '月季 蔷薇', railing: '栏杆', censer: '香炉冒烟', elm: '榆树',
+  river: '大江 宽横带', catkins: '柳絮 飘动白絮', coop: '鸡笼', haitang: '海棠花枝', pomegranate: '石榴', lotuspod: '莲蓬',
+  sunflower: '葵花', gardenia: '栀子花', qing: '磬', curtain: '竹帘', screen: '屏风', plankbridge: '板桥 下有水',
+  yuanyang: '鸳鸯 水面', gull: '鸥 水面', orchid: '兰花', flail: '连枷', se: '瑟 弦乐', duckling: '小鸭 水面',
+  peachbranch: '桃花枝', wutong: '梧桐树', orangetree: '橘树 挂橘', paddy: '稻田 宽 可当地面', rain: '雨丝 叠在场景上', buffalo: '江西水牛 深灰大弯角',
+  tigerhat: '虎头帽', lightning: '乌云闪电', charcoal: '一筐木炭', shanlu: '羊肠小道', rider: '骑马的人', bud: '花苞',
+  cocoon: '蚕茧 盘里几颗', silk: '一束蚕丝', silkmoth: '蚕蛾', polygon: '边数 刘徽割圆',
+}
+
+/** 角色的名字 */
+export const CHAR_WORDS = { tuantuan: '团团', yuanyuan: '圆圆', turtle: '乌龟爷爷 爷爷' }
+
+/** 穿戴、拿在手里的东西 */
+export const WHAT_WORDS = { scarf: '围巾', coat: '棉袄 衣服', hat: '帽子', tigerhat: '虎头帽 帽子', flower: '花', zhuyu: '茱萸', umbrella: '伞', lantern: '灯笼', kite: '风筝', book: '书',
+  bowl: '碗', pear: '梨', broom: '扫帚', redenvelope: '红包', mooncake: '月饼', tangyuan: '汤圆', zongzi: '粽子', brush: '笔', fu: '福' }
+
+/** 动作本身的说法：人物的动作（挥手、点头……）优先对准这些词 */
+export const ACT_WORDS = {
+  wave: '挥手 招手 挥挥 摆摆手 再见 你好 打招呼', jump: '跳 蹦 好耶 太好了 高兴', bounce: '跳 蹦 高兴 开心 哈哈', nod: '点头 点点头 是的 嗯',
+  shiver: '冷 发抖 抖', walk: '走 跑 来 去 回 过来 过去', move: '走 跑 来 去 挪 搬 过来 过去', enter: '来了 来到 走来 飞来 跑来 游来 进来',
+  show: '出来 出现 冒出 看见', hide: '不见 藏 没了 走了 消失', hang: '挂', grow: '长 发芽 开花 长大 冒出', fall: '掉 落 倒 摔',
+  shake: '摇 抖 晃', swing: '摇 摆 荡 晃 飘', spin: '转', glow: '亮 光 闪', sway: '摇 摆 飘 晃', hop: '跳 蹦', float: '飘 漂 浮', swim: '游',
+  wear: '穿 戴 围 系', hold: '拿 举 提 捧 端 打', drop: '放下 放',
+}
+const split = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v.split(' ').filter(Boolean)]))
+Object.assign(PART_WORDS, PART_WORDS_18)
+for (const o of [PART_WORDS, CHAR_WORDS, WHAT_WORDS, ACT_WORDS]) Object.assign(o, split(o))

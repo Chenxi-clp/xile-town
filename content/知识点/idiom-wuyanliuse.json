@@ -1,0 +1,800 @@
+{
+ "id": "idiom-wuyanliuse",
+ "module": "idiom",
+ "title": "五颜六色",
+ "group": "数字",
+ "cover": {
+  "art": "butterfly",
+  "bg": "#fdf1e3",
+  "arg": "#f08a3e"
+ },
+ "links": [
+  "idiom-xuanliduocai",
+  "idiom-baihuaqifang",
+  "poem-chunri"
+ ],
+ "titleLine": [
+  "旁白",
+  "五颜六色"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "chrysanthemum",
+      "x": 260,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#e0475b",
+      "id": "j1",
+      "hidden": true
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 480,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#f2b631",
+      "id": "j2",
+      "hidden": true
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 700,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#ffffff",
+      "id": "j3",
+      "hidden": true
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 920,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#a678d6",
+      "id": "j4",
+      "hidden": true
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 1140,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#f08a3e",
+      "id": "j5",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1390,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 90,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "圆圆",
+     "红、黄、白、紫、橙，菊花开啦！",
+     {
+      "do": [
+       {
+        "id": "j1",
+        "act": "grow"
+       },
+       {
+        "id": "j2",
+        "act": "grow"
+       },
+       {
+        "id": "j3",
+        "act": "grow"
+       },
+       {
+        "id": "j4",
+        "act": "grow"
+       },
+       {
+        "id": "j5",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "一、二、三、四、五，五朵花！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "颜色好多好多，就叫五颜六色。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "j1",
+        "act": "swing"
+       },
+       {
+        "id": "j2",
+        "act": "swing"
+       },
+       {
+        "id": "j3",
+        "act": "swing"
+       },
+       {
+        "id": "j4",
+        "act": "swing"
+       },
+       {
+        "id": "j5",
+        "act": "swing"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "j1",
+     "line": [
+      "旁白",
+      "红色的菊花。"
+     ]
+    },
+    {
+     "id": "j2",
+     "line": [
+      "旁白",
+      "黄色的菊花。"
+     ]
+    },
+    {
+     "id": "j4",
+     "line": [
+      "旁白",
+      "紫色的菊花。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "butterfly",
+      "x": 240,
+      "y": 300,
+      "s": 1.1,
+      "arg": "#e0475b",
+      "id": "d1",
+      "hidden": true
+     },
+     {
+      "art": "butterfly",
+      "x": 440,
+      "y": 200,
+      "s": 1.1,
+      "arg": "#f08a3e",
+      "id": "d2",
+      "hidden": true
+     },
+     {
+      "art": "butterfly",
+      "x": 660,
+      "y": 320,
+      "s": 1.1,
+      "arg": "#f2d13e",
+      "id": "d3",
+      "hidden": true
+     },
+     {
+      "art": "butterfly",
+      "x": 900,
+      "y": 210,
+      "s": 1.1,
+      "arg": "#6fbf6a",
+      "id": "d4",
+      "hidden": true
+     },
+     {
+      "art": "butterfly",
+      "x": 1130,
+      "y": 310,
+      "s": 1.1,
+      "arg": "#5aa7e0",
+      "id": "d5",
+      "hidden": true
+     },
+     {
+      "art": "butterfly",
+      "x": 1340,
+      "y": 220,
+      "s": 1.1,
+      "arg": "#a678d6",
+      "id": "d6",
+      "hidden": true
+     },
+     {
+      "art": "shop",
+      "x": 800,
+      "y": 610,
+      "s": 1.1,
+      "id": "dian"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 480,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1120,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "团团",
+     "快看，一群彩色的蝴蝶！",
+     {
+      "do": [
+       {
+        "id": "d1",
+        "act": "show"
+       },
+       {
+        "id": "d2",
+        "act": "show"
+       },
+       {
+        "id": "d3",
+        "act": "show"
+       },
+       {
+        "id": "d4",
+        "act": "show"
+       },
+       {
+        "id": "d5",
+        "act": "show"
+       },
+       {
+        "id": "d6",
+        "act": "show"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "一、二、三、四、五、六，六只！",
+     {
+      "do": [
+       {
+        "id": "d1",
+        "act": "bounce"
+       },
+       {
+        "id": "d2",
+        "act": "bounce"
+       },
+       {
+        "id": "d3",
+        "act": "bounce"
+       },
+       {
+        "id": "d4",
+        "act": "bounce"
+       },
+       {
+        "id": "d5",
+        "act": "bounce"
+       },
+       {
+        "id": "d6",
+        "act": "bounce"
+       }
+      ],
+      "py": "yī èr sān sì wǔ liù liù zhī"
+     }
+    ],
+    [
+     "旁白",
+     "成语里的五和六，是说颜色很多。",
+     "苗树"
+    ],
+    [
+     "圆圆",
+     "小卖部的糖纸五颜六色，真好看。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "dian",
+        "act": "bounce"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“五颜六色”。"
+    ],
+    [
+     "乌龟爷爷",
+     "颜色很多，各种各样。",
+     "苗树",
+     {
+      "py": "yán sè hěn duō gè zhǒng gè yàng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "形容颜色多，比如彩虹五颜六色，真好看。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "d1",
+     "line": [
+      "旁白",
+      "红蝴蝶。"
+     ],
+     "do": [
+      {
+       "id": "d1",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "d5",
+     "line": [
+      "旁白",
+      "蓝蝴蝶。"
+     ],
+     "do": [
+      {
+       "id": "d5",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "dian",
+     "line": [
+      "圆圆",
+      "爷爷奶奶的小卖部。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "点一点，看看是什么颜色！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "chrysanthemum",
+      "x": 300,
+      "y": 650,
+      "s": 1.7,
+      "arg": "#e0475b",
+      "id": "hong"
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 700,
+      "y": 650,
+      "s": 1.7,
+      "arg": "#f2b631",
+      "id": "huang"
+     },
+     {
+      "art": "butterfly",
+      "x": 1000,
+      "y": 360,
+      "s": 1.7,
+      "arg": "#5aa7e0",
+      "id": "lan"
+     },
+     {
+      "art": "fish",
+      "x": 1300,
+      "y": 600,
+      "s": 1.5,
+      "arg": "#f08a3e",
+      "id": "cheng"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "hong",
+     "line": [
+      "旁白",
+      "红色！"
+     ]
+    },
+    {
+     "id": "huang",
+     "line": [
+      "旁白",
+      "黄色！"
+     ]
+    },
+    {
+     "id": "lan",
+     "line": [
+      "团团",
+      "蓝色！"
+     ]
+    },
+    {
+     "id": "cheng",
+     "line": [
+      "圆圆",
+      "橙色！"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪一朵是红色的花？"
+      ],
+      "opts": [
+       {
+        "art": "chrysanthemum",
+        "arg": "#e0475b",
+        "ok": true
+       },
+       {
+        "art": "chrysanthemum",
+        "arg": "#f2b631"
+       },
+       {
+        "art": "chrysanthemum",
+        "arg": "#a678d6"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，这朵是红色的。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪个东西有很多种颜色？"
+      ],
+      "opts": [
+       {
+        "art": "rainbow",
+        "ok": true
+       },
+       {
+        "art": "snowflake",
+        "arg": "#9db7d6"
+       },
+       {
+        "art": "stone"
+       }
+      ],
+      "after": [
+       "旁白",
+       "彩虹五颜六色。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "同样颜色的，送到一起！"
+    ],
+    "targets": [
+     {
+      "id": "r",
+      "art": "chrysanthemum",
+      "x": 450,
+      "y": 620,
+      "s": 1.7,
+      "arg": "#e0475b"
+     },
+     {
+      "id": "h",
+      "art": "chrysanthemum",
+      "x": 1150,
+      "y": 620,
+      "s": 1.7,
+      "arg": "#f2b631"
+     }
+    ],
+    "pieces": [
+     {
+      "art": "butterfly",
+      "to": "r",
+      "line": [
+       "旁白",
+       "红蝴蝶找红花。"
+      ],
+      "arg": "#e0475b"
+     },
+     {
+      "art": "butterfly",
+      "to": "h",
+      "line": [
+       "旁白",
+       "黄蝴蝶找黄花。"
+      ],
+      "arg": "#f2d13e"
+     }
+    ],
+    "done": [
+     "团团",
+     "颜色找对啦！"
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "五颜六色。"
+     ],
+     [
+      "旁白读诗",
+      "花园里的花，五颜六色。"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "黄色和蓝色的颜料混起来，变成什么？"
+     ],
+     "opts": [
+      {
+       "text": "绿色",
+       "ok": true
+      },
+      {
+       "text": "红色"
+      },
+      {
+       "text": "黑色"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "黄加蓝，变成绿。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "“五颜六色”是什么意思？"
+     ],
+     "opts": [
+      {
+       "text": "颜色很多",
+       "ok": true
+      },
+      {
+       "text": "只有五种"
+      },
+      {
+       "text": "没有颜色"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是说颜色很多很杂，不用真去数。",
+      {
+       "py": "shì shuō yán sè hěn duō hěn zá bù yòng zhēn qù shǔ"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "哪一句用对了“五颜六色”？"
+     ],
+     "opts": [
+      {
+       "text": "气球五颜六色",
+       "ok": true
+      },
+      {
+       "text": "白雪五颜六色"
+      },
+      {
+       "text": "歌声五颜六色"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "颜色多的东西，才能这样说。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么关了灯，就看不清颜色了？"
+   ],
+   "scene": {
+    "sky": "night",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "candle",
+      "x": 500,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "我们能看见东西，要靠光。"
+    ],
+    [
+     "乌龟爷爷",
+     "光照到东西上，再跑进我们的眼睛。"
+    ],
+    [
+     "乌龟爷爷",
+     "没有光，眼睛就看不清颜色啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "颜料可以变出新颜色吗？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "chrysanthemum",
+      "x": 260,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#e0475b",
+      "id": "j1"
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 480,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#f2b631",
+      "id": "j2"
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 700,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#ffffff",
+      "id": "j3"
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "可以的。红色和黄色混在一起，是橙色。"
+    ],
+    [
+     "乌龟爷爷",
+     "黄色和蓝色混在一起，是绿色。"
+    ],
+    [
+     "乌龟爷爷",
+     "红色和蓝色混在一起，是紫色。"
+    ],
+    [
+     "乌龟爷爷",
+     "你可以自己试一试。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来调颜色吧！",
+   {
+    "py": "wǒ men lái tiáo yán sè ba"
+   }
+  ],
+  "text": "准备红、黄、蓝三种可水洗颜料，让孩子两两混在一起，猜一猜、看一看变成什么颜色。最后画一张“五颜六色”的画。",
+  "safety": "用儿童可水洗颜料，两岁的孩子大人看着，不让进嘴里。"
+ },
+ "stamp": "彩色"
+}

@@ -1,0 +1,693 @@
+{
+ "id": "idiom-longtenghuyue",
+ "module": "idiom",
+ "title": "龙腾虎跃",
+ "group": "动物",
+ "cover": {
+  "art": "dragon",
+  "bg": "#e7efdc"
+ },
+ "links": [
+  "idiom-shenglonghuohu",
+  "story-liyutiaolongmen",
+  "idiom-longfeifengwu"
+ ],
+ "titleLine": [
+  "旁白",
+  "龙腾虎跃"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "cloud",
+      "x": 500,
+      "y": 200,
+      "s": 1.2
+     },
+     {
+      "art": "dragon",
+      "x": 450,
+      "y": 420,
+      "s": 1.3,
+      "id": "dr",
+      "hidden": true
+     },
+     {
+      "art": "tiger",
+      "x": 1150,
+      "y": 650,
+      "s": 1.7,
+      "id": "tg",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 750,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 850,
+      "y": 665,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "大龙腾空飞起来！",
+     {
+      "do": [
+       {
+        "id": "dr",
+        "act": "show"
+       },
+       {
+        "id": "dr",
+        "act": "walk",
+        "dx": 100,
+        "dy": -160
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "老虎用力跳起来！",
+     {
+      "do": [
+       {
+        "id": "tg",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "tg",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "哇，真有劲！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "龙在腾，虎在跳，就是龙腾虎跃。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "dr",
+        "act": "swing"
+       },
+       {
+        "id": "tg",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dr",
+     "line": [
+      "旁白",
+      "龙飞得高高的。",
+      {
+       "py": "lóng fēi de gāo gāo de"
+      }
+     ],
+     "do": [
+      {
+       "id": "dr",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "tg",
+     "line": [
+      "旁白",
+      "老虎一蹦老高。"
+     ],
+     "do": [
+      {
+       "id": "tg",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": false,
+    "water": 530,
+    "items": [
+     {
+      "art": "dragonboat",
+      "x": 800,
+      "y": 610,
+      "s": 1.4,
+      "id": "boat"
+     },
+     {
+      "art": "drum",
+      "x": 300,
+      "y": 500,
+      "s": 1,
+      "id": "drum"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1300,
+      "y": 520,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 520,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "端午节，龙舟比赛开始啦！",
+     {
+      "do": [
+       {
+        "id": "drum",
+        "act": "shake"
+       },
+       {
+        "id": "boat",
+        "act": "walk",
+        "dx": 60
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "大家喊着号子，用力向前划。",
+     {
+      "do": [
+       {
+        "id": "boat",
+        "act": "walk",
+        "dx": 50
+       },
+       {
+        "id": "boat",
+        "act": "bounce"
+       }
+      ],
+      "py": "dà jiā hǎn zhe hào zi yòng lì xiàng qián huá"
+     }
+    ],
+    [
+     "圆圆",
+     "个个龙腾虎跃，真带劲！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "夸人跑跳有力、干劲十足，就用它。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "boat",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“龙腾虎跃”。"
+    ],
+    [
+     "乌龟爷爷",
+     "像龙飞腾，虎跳跃，形容动作矫健有力。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "形容热闹有劲头，比如运动会上龙腾虎跃。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "boat",
+     "line": [
+      "旁白",
+      "龙舟，划呀划！",
+      {
+       "py": "lóng zhōu huá ya huá"
+      }
+     ],
+     "do": [
+      {
+       "id": "boat",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "drum",
+     "line": [
+      "旁白",
+      "咚咚咚！"
+     ],
+     "do": [
+      {
+       "id": "drum",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "加油，加油！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "谁在跳？点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "dragon",
+      "x": 450,
+      "y": 330,
+      "s": 1.2,
+      "id": "a",
+      "anim": "float"
+     },
+     {
+      "art": "tiger",
+      "x": 700,
+      "y": 650,
+      "s": 1.6,
+      "id": "b"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1080,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "art": "drum",
+      "x": 1350,
+      "y": 640,
+      "s": 1,
+      "id": "d"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "龙飞起来！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "虎跳起来！"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也跳起来！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "咚咚咚！"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪一个是龙腾虎跃？"
+      ],
+      "opts": [
+       {
+        "art": "happykids",
+        "label": "又跑又跳",
+        "ok": true
+       },
+       {
+        "art": "personlying",
+        "label": "躺着不动"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，又跑又跳，真有劲。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "龙腾虎跃里，跳的是谁？"
+      ],
+      "opts": [
+       {
+        "art": "tiger",
+        "label": "老虎",
+        "ok": true
+       },
+       {
+        "art": "rabbit",
+        "label": "兔子"
+       },
+       {
+        "art": "frog",
+        "label": "青蛙"
+       }
+      ],
+      "after": [
+       "旁白",
+       "虎跃，就是老虎跳。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "龙腾虎跃。"
+     ],
+     [
+      "旁白读诗",
+      "操场上龙腾虎跃。"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "“腾”和“跃”，都和什么有关？"
+      ],
+      "opts": [
+       {
+        "text": "飞和跳",
+        "ok": true
+       },
+       {
+        "text": "吃和喝"
+       },
+       {
+        "text": "睡觉"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "腾是飞起来，跃是跳起来。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "用“龙腾虎跃”说哪里最合适？"
+      ],
+      "opts": [
+       {
+        "text": "运动会",
+        "ok": true
+       },
+       {
+        "text": "图书角"
+       },
+       {
+        "text": "被窝里"
+       }
+      ],
+      "after": [
+       "旁白",
+       "可以说：运动会上龙腾虎跃。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "端午节，人们常常划什么船？",
+       {
+        "py": "duān wǔ jié rén men cháng cháng huá shén me chuán"
+       }
+      ],
+      "opts": [
+       {
+        "text": "龙舟",
+        "ok": true
+       },
+       {
+        "text": "纸船"
+       },
+       {
+        "text": "渔船"
+       }
+      ],
+      "after": [
+       "旁白",
+       "端午划龙舟。",
+       {
+        "py": "duān wǔ huá lóng zhōu"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "龙腾虎跃。"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "跑跑跳跳，对身体有什么好处？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "x": 500,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 800,
+      "y": 665,
+      "s": 0.9,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "跑一跑，心跳会变快，身体热乎乎。"
+    ],
+    [
+     "乌龟爷爷",
+     "常常运动，腿脚和骨头更结实。"
+    ],
+    [
+     "乌龟爷爷",
+     "跑累了就歇一歇，喝点水。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "老虎为什么能跳得那么远？",
+    {
+     "py": "lǎo hǔ wèi shén me néng tiào de nà me yuǎn"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "tiger",
+      "x": 650,
+      "y": 650,
+      "s": 2
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "老虎的后腿，又粗又有力。"
+    ],
+    [
+     "乌龟爷爷",
+     "起跳前，它先把身子压低。"
+    ],
+    [
+     "乌龟爷爷",
+     "后腿用力一蹬，就扑出去很远。"
+    ],
+    [
+     "乌龟爷爷",
+     "我们跳远的时候，也要先弯弯腿。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "来一场家里的小小运动会！"
+  ],
+  "text": "在地上贴两条线，和孩子比赛立定跳远，跳之前先弯弯膝盖。跳完一起说“龙腾虎跃”。",
+  "safety": "找平整防滑的地方，两岁的孩子牵着手跳。"
+ },
+ "stamp": "龙虎"
+}

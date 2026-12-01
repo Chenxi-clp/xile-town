@@ -1,0 +1,871 @@
+{
+ "id": "story-yanshuchengshiyingkao",
+ "title": "晏殊诚实应考",
+ "season": "春",
+ "cover": {
+  "art": "paper",
+  "bg": "#e8e2d0"
+ },
+ "links": [
+  "story-songlianjieshu",
+  "story-jiejinduiduizi"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "student",
+      "x": 500,
+      "y": 650,
+      "s": 0.95,
+      "id": "yan",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "house",
+      "x": 1200,
+      "y": 610,
+      "s": 1.1,
+      "id": "hs"
+     },
+     {
+      "art": "book",
+      "x": 800,
+      "y": 620,
+      "s": 0.9,
+      "id": "bk"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，我们江西临川，有个小朋友，叫晏殊。",
+     {
+      "do": [
+       {
+        "id": "yan",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián wǒ men jiāng xī lín chuān yǒu gè xiǎo péng yǒu jiào yàn shū"
+     }
+    ],
+    [
+     "旁白",
+     "他从小爱读书，七岁就会写文章，大家都叫他“神童”。",
+     {
+      "do": [
+       {
+        "id": "yan",
+        "act": "nod"
+       },
+       {
+        "id": "bk",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "朝廷听说了，请十四岁的他，去京城，参加一场考试。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yan",
+        "act": "walk",
+        "dx": 250
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "晏殊，是我们江西的神童呢！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "yàn shū shì wǒ men jiāng xī de shén tóng ne"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "yan",
+     "line": [
+      "旁白",
+      "晏殊，临川的小神童。",
+      {
+       "py": "yàn shū lín chuān de xiǎo shén tóng"
+      }
+     ],
+     "do": [
+      {
+       "id": "yan",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "他最爱读书。"
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "hs",
+     "line": [
+      "旁白",
+      "他家在江西临川。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "palace",
+      "x": 1350,
+      "y": 600,
+      "s": 0.7,
+      "id": "pa"
+     },
+     {
+      "art": "oldman",
+      "x": 1050,
+      "y": 650,
+      "s": 1,
+      "id": "wang",
+      "arg": "#a03a2a"
+     },
+     {
+      "art": "student",
+      "x": 500,
+      "y": 650,
+      "s": 0.95,
+      "id": "yan",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "paper",
+      "x": 700,
+      "y": 560,
+      "s": 0.9,
+      "id": "pp",
+      "hidden": true
+     },
+     {
+      "art": "table",
+      "x": 700,
+      "y": 650,
+      "s": 1.2,
+      "id": "tb"
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "考试那天，大殿里，好多人，都在认真答题。",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "晏殊拿到题目，一看，咦？这个题，我以前做过！",
+     {
+      "do": [
+       {
+        "id": "yan",
+        "act": "nod"
+       }
+      ],
+      "py": "yàn shū ná dào tí mù yī kàn yí zhè ge tí wǒ yǐ qián zuò guò"
+     }
+    ],
+    [
+     "团团",
+     "哎呀，那不就是，会做吗？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pp",
+     "line": [
+      "旁白",
+      "考试的试卷。"
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "wang",
+     "line": [
+      "旁白",
+      "这是考官，皇帝。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "他怎么办呢？"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "palace",
+      "x": 1350,
+      "y": 600,
+      "s": 0.7,
+      "id": "pa"
+     },
+     {
+      "art": "oldman",
+      "x": 1050,
+      "y": 650,
+      "s": 1,
+      "id": "wang",
+      "arg": "#a03a2a"
+     },
+     {
+      "art": "student",
+      "x": 600,
+      "y": 650,
+      "s": 0.95,
+      "id": "yan",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "paper",
+      "x": 650,
+      "y": 560,
+      "s": 0.9,
+      "id": "pp"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "晏殊没有偷偷写，他走上前，老实地对皇帝说：",
+     {
+      "do": [
+       {
+        "id": "yan",
+        "act": "walk",
+        "dx": 250
+       }
+      ],
+      "py": "yàn shū méi yǒu tōu tōu xiě tā zǒu shàng qián lǎo shí de duì huáng dì shuō"
+     }
+    ],
+    [
+     "旁白",
+     "“陛下，这道题，我以前练习过，请您，给我换一道题。”",
+     {
+      "do": [
+       {
+        "id": "yan",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "皇帝听了，很高兴，说：“你很诚实！”",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "说实话，真勇敢！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "yan",
+     "line": [
+      "旁白",
+      "晏殊说了实话。",
+      {
+       "py": "yàn shū shuō le shí huà"
+      }
+     ],
+     "do": [
+      {
+       "id": "yan",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "wang",
+     "line": [
+      "旁白",
+      "皇帝夸他诚实。"
+     ],
+     "do": [
+      {
+       "id": "wang",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "说实话的孩子，真棒！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "palace",
+      "x": 1350,
+      "y": 600,
+      "s": 0.7,
+      "id": "pa"
+     },
+     {
+      "art": "oldman",
+      "x": 1050,
+      "y": 650,
+      "s": 1,
+      "id": "wang",
+      "arg": "#a03a2a"
+     },
+     {
+      "art": "student",
+      "x": 600,
+      "y": 650,
+      "s": 0.95,
+      "id": "yan",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "paper",
+      "x": 650,
+      "y": 560,
+      "s": 0.9,
+      "id": "pp"
+     },
+     {
+      "art": "book",
+      "x": 900,
+      "y": 560,
+      "s": 0.8,
+      "id": "bk",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "换了新题，晏殊提起笔，写得又快又好。",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "shake"
+       },
+       {
+        "id": "bk",
+        "act": "show"
+       }
+      ],
+      "py": "huàn le xīn tí yàn shū tí qǐ bǐ xiě de yòu kuài yòu hǎo"
+     }
+    ],
+    [
+     "旁白",
+     "皇帝很喜欢他，后来他慢慢长大，一直在朝廷做事。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "nod"
+       }
+      ],
+      "py": "huáng dì hěn xǐ huān tā hòu lái tā màn màn zhǎng dà yì zhí zài cháo tíng zuò shì"
+     }
+    ],
+    [
+     "旁白",
+     "晏殊还是个词人，写过很多好听的词，一辈子都爱读书。",
+     "树",
+     {
+      "py": "yàn shū hái shì gè cí rén xiě guò hěn duō hǎo tīng de cí yī bèi zi dōu ài dú shū"
+     }
+    ],
+    [
+     "旁白",
+     "如果是你，遇到做过的题，会怎么做呢？",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "好好读书。"
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "wang",
+     "line": [
+      "旁白",
+      "皇帝很欣赏他。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也要做诚实的孩子！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "书和纸，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "book",
+      "x": 500,
+      "y": 620,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "paper",
+      "x": 800,
+      "y": 620,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "brush",
+      "x": 1100,
+      "y": 570,
+      "s": 1,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "一本书。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "白白的纸。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "毛笔。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "晏殊遇到做过的题，怎么办？",
+       {
+        "py": "yàn shū yù dào zuò guò de tí zěn me bàn"
+       }
+      ],
+      "opts": [
+       {
+        "text": "老实告诉皇帝",
+        "ok": true
+       },
+       {
+        "text": "偷偷写下来"
+       }
+      ],
+      "after": [
+       "旁白",
+       "他说了实话，请皇帝换一道题。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "皇帝听了，说晏殊怎么样？",
+       {
+        "py": "huáng dì tīng le shuō yàn shū zěn me yàng"
+       }
+      ],
+      "opts": [
+       {
+        "text": "很诚实",
+        "ok": true
+       },
+       {
+        "text": "很调皮"
+       }
+      ],
+      "after": [
+       "旁白",
+       "皇帝夸他很诚实。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "晏殊是我们江西哪里人？",
+       {
+        "py": "yàn shū shì wǒ men jiāng xī nǎ lǐ rén"
+       }
+      ],
+      "opts": [
+       {
+        "text": "临川",
+        "ok": true
+       },
+       {
+        "text": "吉水"
+       },
+       {
+        "text": "九江"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "江西临川，就是今天的抚州。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "晏殊参加考试，大约几岁？",
+       {
+        "py": "yàn shū cān jiā kǎo shì dà yuē jǐ suì"
+       }
+      ],
+      "opts": [
+       {
+        "text": "十四岁",
+        "ok": true
+       },
+       {
+        "text": "四岁"
+       },
+       {
+        "text": "四十岁"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "十四岁，被称为神童。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "晏殊后来，还是个什么？",
+       {
+        "py": "yàn shū hòu lái hái shì gè shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "写词的词人",
+        "ok": true
+       },
+       {
+        "text": "种田的农夫"
+       },
+       {
+        "text": "做船的木匠"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他写的词，温和优美，宋朝人很喜欢。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么要说实话？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "book",
+      "x": 600,
+      "y": 640,
+      "s": 1.2,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "说实话，别人才会相信你。"
+    ],
+    [
+     "乌龟爷爷",
+     "别人相信你，才愿意和你做朋友，也愿意帮助你。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "古时候的人，怎么靠考试，当官？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "book",
+      "x": 600,
+      "y": 640,
+      "s": 1.2,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "古时候，国家用考试，选有学问的人，这叫“科举”。"
+    ],
+    [
+     "乌龟爷爷",
+     "考上的人，不管出身，都有机会，做官。"
+    ],
+    [
+     "乌龟爷爷",
+     "晏殊考的，就是科举里，最高一级的殿试。",
+     {
+      "py": "yàn shū kǎo de jiù shì kē jǔ lǐ zuì gāo yī jí de diàn shì"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来说，诚实小话！"
+  ],
+  "text": "和孩子聊聊：不小心打碎杯子，是该说“我不小心弄碎了”，还是躲起来？角色扮演一遍，家长先示范说实话，并夸奖孩子说实话。孩子说实话，请不要责骂，先感谢他的诚实。",
+  "safety": "碎杯子、碎玻璃要大人收拾，孩子不要自己捡；角色扮演用塑料杯。"
+ },
+ "stamp": "诚实",
+ "module": "story",
+ "group": "古代小朋友和历史",
+ "titleLine": [
+  "旁白",
+  "晏殊诚实应考",
+  {
+   "py": "yàn shū chéng shí yìng kǎo"
+  }
+ ]
+}

@@ -1,0 +1,1140 @@
+{
+ "id": "shop-kaizhang",
+ "module": "shop",
+ "title": "小店开张啦",
+ "order": 1,
+ "bands": [
+  "sprout",
+  "seedling",
+  "tree"
+ ],
+ "lifeEducation": false,
+ "cover": {
+  "art": "shopshelf",
+  "bg": "#f3e3c3"
+ },
+ "titleLine": [
+  "旁白",
+  "小店开张啦"
+ ],
+ "links": [
+  "festival-chunjie"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "lantern",
+      "x": 200,
+      "y": 300,
+      "id": "lan"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "今天，爷爷奶奶的小店开张啦！",
+     {
+      "do": [
+       {
+        "id": "shelf",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "奶奶笑着说：圆圆、团团，来当小掌柜吧！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "好呀！货架上，有好多好多东西。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "shelf",
+     "line": [
+      "旁白",
+      "货架上，什么都有。"
+     ],
+     "do": [
+      {
+       "id": "shelf",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "jar",
+     "line": [
+      "团团",
+      "这是钱罐，叮叮叮！"
+     ],
+     "do": [
+      {
+       "id": "jar",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "rabbit",
+      "x": 1450,
+      "y": 660,
+      "id": "rb",
+      "hidden": true
+     },
+     {
+      "art": "carrot",
+      "x": 960,
+      "y": 560,
+      "id": "ca",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "小兔蹦蹦跳跳来了。",
+     {
+      "do": [
+       {
+        "id": "rb",
+        "act": "enter",
+        "from": "right"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "小兔想要胡萝卜。",
+     {
+      "do": [
+       {
+        "id": "ca",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "胡萝卜给你！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ca",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "叮！收到一块钱。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "jar",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "rb",
+     "line": [
+      "圆圆",
+      "小兔最爱吃胡萝卜。"
+     ],
+     "do": [
+      {
+       "id": "rb",
+       "act": "hop"
+      }
+     ]
+    },
+    {
+     "id": "ca",
+     "line": [
+      "团团",
+      "胡萝卜，脆脆的。"
+     ],
+     "do": [
+      {
+       "id": "ca",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "lantern",
+      "x": 200,
+      "y": 300,
+      "id": "lan"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "天黑了，小店亮起了灯笼。",
+     {
+      "do": [
+       {
+        "id": "lan",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "钱罐里的硬币，叮叮当当！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "jar",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "当小掌柜，真好玩！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lan",
+     "line": [
+      "旁白",
+      "红灯笼亮起来啦。"
+     ],
+     "do": [
+      {
+       "id": "lan",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "jar",
+     "line": [
+      "圆圆",
+      "今天卖了好多东西。"
+     ],
+     "do": [
+      {
+       "id": "jar",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": [
+   {
+    "t": "explore",
+    "intro": [
+     "圆圆",
+     "小店货架上有什么？点一点！"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "shopshelf",
+       "x": 800,
+       "y": 660,
+       "s": 1.6,
+       "id": "shelf"
+      },
+      {
+       "art": "soysauce",
+       "x": 380,
+       "y": 300,
+       "id": "a"
+      },
+      {
+       "art": "saltbag",
+       "x": 560,
+       "y": 300,
+       "id": "b"
+      },
+      {
+       "art": "candy",
+       "x": 740,
+       "y": 300,
+       "id": "c"
+      },
+      {
+       "art": "notebook",
+       "x": 920,
+       "y": 300,
+       "id": "d"
+      },
+      {
+       "art": "umbrella",
+       "x": 1100,
+       "y": 560,
+       "id": "e"
+      },
+      {
+       "art": "fan",
+       "x": 1280,
+       "y": 560,
+       "id": "f"
+      }
+     ]
+    },
+    "hot": [
+     {
+      "id": "a",
+      "line": [
+       "圆圆",
+       "酱油，炒菜用的。"
+      ]
+     },
+     {
+      "id": "b",
+      "line": [
+       "团团",
+       "盐，咸咸的。"
+      ]
+     },
+     {
+      "id": "c",
+      "line": [
+       "圆圆",
+       "糖果，甜甜的！"
+      ]
+     },
+     {
+      "id": "d",
+      "line": [
+       "团团",
+       "本子，可以画画写字。"
+      ]
+     },
+     {
+      "id": "e",
+      "line": [
+       "旁白",
+       "下雨天，要用雨伞。"
+      ]
+     },
+     {
+      "id": "f",
+      "line": [
+       "旁白",
+       "天热了，扇子扇一扇。"
+      ]
+     }
+    ],
+    "need": 4,
+    "done": [
+     "团团",
+     "小店里的东西，真多呀！"
+    ]
+   },
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "小兔和小猫来买东西，帮帮它们吧！"
+    ],
+    "shelf": [
+     {
+      "id": "c",
+      "art": "carrot",
+      "say": [
+       "旁白",
+       "胡萝卜"
+      ]
+     },
+     {
+      "id": "f",
+      "art": "fishdry",
+      "say": [
+       "旁白",
+       "小鱼干"
+      ]
+     },
+     {
+      "id": "b",
+      "art": "bone",
+      "say": [
+       "旁白",
+       "骨头"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "rabbit"
+      },
+      "want": "c",
+      "line": [
+       "旁白",
+       "小兔来啦，它想要胡萝卜。"
+      ],
+      "thanks": [
+       "圆圆",
+       "小兔，胡萝卜给你！"
+      ]
+     },
+     {
+      "who": {
+       "art": "kitten"
+      },
+      "want": "f",
+      "line": [
+       "旁白",
+       "小猫来啦，它想要小鱼干。"
+      ],
+      "thanks": [
+       "团团",
+       "小猫，小鱼干给你！"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "我们的小店开张啦！"
+    ]
+   }
+  ],
+  "seedling": [
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "小动物们来买东西啦。看看它们想要什么？"
+    ],
+    "shelf": [
+     {
+      "id": "c",
+      "art": "carrot",
+      "say": [
+       "旁白",
+       "胡萝卜"
+      ]
+     },
+     {
+      "id": "f",
+      "art": "fishdry",
+      "say": [
+       "旁白",
+       "小鱼干"
+      ]
+     },
+     {
+      "id": "b",
+      "art": "bone",
+      "say": [
+       "旁白",
+       "骨头"
+      ]
+     },
+     {
+      "id": "n",
+      "art": "bananafruit",
+      "say": [
+       "旁白",
+       "香蕉"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "rabbit"
+      },
+      "want": "c",
+      "line": [
+       "旁白",
+       "小兔说：我要胡萝卜！"
+      ],
+      "thanks": [
+       "圆圆",
+       "给你胡萝卜！叮！"
+      ]
+     },
+     {
+      "who": {
+       "art": "kitten"
+      },
+      "want": "f",
+      "line": [
+       "旁白",
+       "小猫说：喵，我要小鱼干！"
+      ],
+      "thanks": [
+       "团团",
+       "给你小鱼干！叮！"
+      ]
+     },
+     {
+      "who": {
+       "art": "puppy"
+      },
+      "want": "b",
+      "line": [
+       "旁白",
+       "小狗说：汪汪，我要骨头！"
+      ],
+      "thanks": [
+       "圆圆",
+       "给你骨头！叮！"
+      ]
+     },
+     {
+      "who": {
+       "art": "monkey"
+      },
+      "want": "n",
+      "line": [
+       "旁白",
+       "小猴说：我要香蕉！"
+      ],
+      "thanks": [
+       "团团",
+       "给你香蕉！叮！"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "四位小客人都买到啦，钱罐里叮叮响。"
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "今天来了小动物，还有邻居。一位一位来！"
+    ],
+    "shelf": [
+     {
+      "id": "s",
+      "art": "soysauce",
+      "say": [
+       "旁白",
+       "酱油"
+      ]
+     },
+     {
+      "id": "t",
+      "art": "saltbag",
+      "say": [
+       "旁白",
+       "盐"
+      ]
+     },
+     {
+      "id": "b",
+      "art": "notebook",
+      "say": [
+       "旁白",
+       "作业本"
+      ]
+     },
+     {
+      "id": "c",
+      "art": "candy",
+      "say": [
+       "旁白",
+       "糖果"
+      ]
+     },
+     {
+      "id": "g",
+      "art": "bone",
+      "say": [
+       "旁白",
+       "骨头"
+      ]
+     },
+     {
+      "id": "p",
+      "art": "pencil",
+      "say": [
+       "旁白",
+       "铅笔"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "oldman",
+       "arg": "#7a8fa6"
+      },
+      "want": "s",
+      "line": [
+       "旁白",
+       "王伯伯来了：我家炒菜没酱油啦！"
+      ],
+      "thanks": [
+       "旁白",
+       "王伯伯笑着说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "woman",
+       "arg": "#c4726a"
+      },
+      "want": "t",
+      "line": [
+       "旁白",
+       "李阿姨来了：我要买一袋盐。"
+      ],
+      "thanks": [
+       "旁白",
+       "李阿姨说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "kid",
+       "arg": "#e0a640"
+      },
+      "want": "b",
+      "line": [
+       "旁白",
+       "隔壁的小朋友来了：我要买作业本！"
+      ],
+      "thanks": [
+       "旁白",
+       "小朋友说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "puppy"
+      },
+      "want": "g",
+      "line": [
+       "旁白",
+       "小狗跑来了，汪汪，想啃骨头。"
+      ],
+      "thanks": [
+       "团团",
+       "骨头给你！叮！"
+      ]
+     },
+     {
+      "who": {
+       "art": "piglet"
+      },
+      "want": "c",
+      "line": [
+       "旁白",
+       "小猪哼哼，它想吃糖果。"
+      ],
+      "thanks": [
+       "圆圆",
+       "糖果给你！叮！"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "五位客人都买到啦！小掌柜真能干。"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "小店里，哪一样是炒菜时用的？"
+      ],
+      "opts": [
+       {
+        "art": "soysauce",
+        "label": "酱油",
+        "ok": true
+       },
+       {
+        "art": "notebook",
+        "label": "作业本"
+       },
+       {
+        "art": "umbrella",
+        "label": "雨伞"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，酱油是炒菜、做饭时用的。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "小店收到钱，要放进哪里？"
+      ],
+      "opts": [
+       {
+        "art": "coinjar",
+        "label": "钱罐",
+        "ok": true
+       },
+       {
+        "art": "basket",
+        "label": "箩筐"
+       },
+       {
+        "art": "teapot",
+        "label": "茶壶"
+       }
+      ],
+      "after": [
+       "团团",
+       "对，放进钱罐，叮！"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么买东西要给钱呀？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "coinjar",
+      "x": 1000,
+      "y": 640
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "小店里的东西，是爷爷奶奶一样一样买回来的。"
+    ],
+    [
+     "乌龟爷爷",
+     "大家想要，就用钱来换，这就叫买东西。"
+    ],
+    [
+     "乌龟爷爷",
+     "小掌柜收了钱，再去买新的东西，小店就一直开着啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么小店里什么都有？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "shopshelf",
+      "x": 1000,
+      "y": 640
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "因为邻居们天天要用的东西，小店都准备着。"
+    ],
+    [
+     "乌龟爷爷",
+     "炒菜要酱油和盐，上学要本子和铅笔，下雨要雨伞。"
+    ],
+    [
+     "乌龟爷爷",
+     "大家不用跑远路，走几步就能买到，真方便。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "邻居想买盐，应该去哪里？"
+     ],
+     "opts": [
+      {
+       "art": "shopshelf",
+       "label": "小店",
+       "ok": true
+      },
+      {
+       "art": "tree",
+       "arg": "summer",
+       "label": "大树下"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "对，去小店买。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "去小店，帮爷爷奶奶看一会儿店吧！"
+  ],
+  "text": "带孩子到小店里，让他认一认货架上的东西，当一会儿小掌柜：递东西、说“谢谢”。也可以在家用玩具和积木摆个小店，玩“开小店”过家家。",
+  "safety": "硬币别放嘴里；两岁的孩子不要单独待在柜台后面，货架上的瓶子由大人拿。"
+ },
+ "stamp": "小掌柜"
+}

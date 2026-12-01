@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><title>国风零件对照</title>
+<!-- 国风零件对照：每格左边简洁版、右边国风版（同一个取景框）。用法：/ink-gallery.html?only=sun,boat,horse  （不带 only 就全部） -->
+<style>body{margin:0;background:#e8e2d4;font:13px sans-serif;display:flex;flex-wrap:wrap;gap:6px;padding:6px}
+.c{width:300px;background:#fbf4e3;border-radius:4px}.c b{display:block;padding:2px 6px;color:#6d5f4e}.r{display:flex}
+.r>div{width:150px;height:150px;position:relative}.r>div+div{background:#f7f0df}.r svg{position:absolute;inset:0;width:100%;height:100%}</style>
+<script type="module">
+import { P, BOX } from './src/art/scenery.js'
+import { inkPart, INK_REDRAWN } from './src/art/ink/scene.js'
+import { FILTERS } from './src/art/ink/theme.js'
+document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" style="position:absolute">${FILTERS}</svg>`)
+const q = new URLSearchParams(location.search), only = q.get('only'), arg = q.get('arg') ?? undefined
+const box = k => BOX[k] || '-120 -260 240 270'
+const svg = html => `<svg viewBox="${''}" preserveAspectRatio="xMidYMid meet">${html}</svg>`
+for (const k of Object.keys(P)) {
+  if (only && !only.split(',').includes(k)) continue
+  if (!only && q.get('redrawn') && !INK_REDRAWN.includes(k)) continue
+  const c = document.createElement('div'); c.className = 'c'
+  c.innerHTML = `<b>${k}${INK_REDRAWN.includes(k) ? ' ✓国风' : ''}</b><div class="r"><div>${svg(P[k](arg))}</div><div>${svg(inkPart(k, arg))}</div></div>`
+  c.querySelectorAll('svg').forEach(s => s.setAttribute('viewBox', box(k)))
+  document.body.append(c)
+}
+</script>

@@ -1,0 +1,22 @@
+// 跟读页截图：node test/readshot.mjs <id> <输出前缀> [kid=xi] [band] — 拍：刚开始读、读到后半、读完
+import puppeteer from 'puppeteer-core'
+const [id, out, kid = 'xi', band = '', w = '915', hgt = '412'] = process.argv.slice(2)
+const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] })
+const p = await b.newPage(); await p.setViewport({ width: +w, height: +hgt, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true })
+p.on('pageerror', e => console.log('pageerror', e.message))
+const sleep = ms => new Promise(r => setTimeout(r, ms))
+await p.goto('http://localhost:' + (process.env.PORT || 5180) + '/', { waitUntil: 'networkidle0' }); await sleep(400)
+await p.evaluate(() => window.__xileDebug.noLimit())
+if (band) await p.evaluate((k, bd) => window.__xileDebug.band(k, bd), kid, band)
+await p.click(kid === 'le' ? '.kid:nth-child(2)' : '.kid:nth-child(1)'); await p.waitForSelector('.town'); await sleep(500)
+await p.evaluate(() => document.querySelector('.surprise button')?.click())
+await p.evaluate(id => window.__xileDebug.item(id), id); await sleep(1200)
+await p.evaluate(() => { const s = [...document.querySelectorAll('#app > .item:last-child .step')]; const k = s.findIndex(x => x.textContent === '玩'); s[k]?.click() })
+await sleep(2600); await p.screenshot({ path: `${out}-a.png` })
+// 读到后半
+await p.waitForFunction(() => { const e = [...document.querySelectorAll('.read .say')]; const k = e.findIndex(x => x.classList.contains('speaking')); return k >= e.length - 2 }, { timeout: 90000 }).catch(() => {})
+await sleep(800); await p.screenshot({ path: `${out}-b.png` })
+await p.waitForFunction(() => !document.querySelector('.read .poem.reading'), { timeout: 60000 }).catch(() => {})
+await sleep(1200); await p.screenshot({ path: `${out}-c.png` })
+console.log(await p.evaluate(() => ({ font: document.querySelector('.read .poem')?.style.fontSize, pages: document.querySelectorAll('.read .page').length, cols: document.querySelectorAll('.read .page.on .col').length })))
+await b.close()

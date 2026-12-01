@@ -1,0 +1,125 @@
+/* 喜乐小镇全局样式。1rem = 屏幕高度的 1/36（由 main.js 设置），所以横屏手机和平板上比例一致。 */
+:root {
+  --paper: #f6e9cc;
+  --paper-2: #fbf4e3;
+  --paper-3: #ecd9b0;
+  --ink: #3b3127;
+  --ink-2: #6d5f4e;
+  --blue: #2f5c9e;      /* 青花蓝 */
+  --blue-2: #dfe8f5;
+  --red: #c4402f;       /* 印章红 */
+  --red-2: #f6dcd5;
+  --green: #5f9a4f;
+  --green-2: #dcedd2;
+  --gold: #e9b23c;
+  --clay: #f6c945;      /* 团团圆圆的黏土黄 */
+  --clay-2: #e3a72c;
+  --shadow: 0 0.3rem 0 rgba(80, 55, 20, .18);
+  --font-kai: "XileKai", "STKaiti", "KaiTi", "Kaiti SC", "楷体", "AR PL UKai CN", serif;
+  --font-song: "XileKai", "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  --font-ui: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--paper); color: var(--ink);
+  font-family: var(--font-ui); user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  overscroll-behavior: none; touch-action: manipulation; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+input, textarea, select { font: inherit; user-select: text; -webkit-user-select: text; }
+svg { display: block; }
+
+#app { position: fixed; inset: 0; overflow: hidden; }
+#layer { position: fixed; inset: 0; pointer-events: none; z-index: 50; }
+#layer > * { pointer-events: auto; }
+#rotate { display: none; position: fixed; inset: 0; z-index: 99; background: var(--paper); align-items: center;
+  justify-content: center; font: 2rem var(--font-kai); }
+@media (orientation: portrait) and (max-width: 700px) { #rotate { display: flex; } }
+
+/* 宣纸底纹：两层很淡的渐变 */
+.paper { background:
+  radial-gradient(ellipse at 20% 10%, rgba(255,255,255,.55), transparent 60%),
+  radial-gradient(ellipse at 90% 90%, rgba(190,150,90,.18), transparent 55%),
+  var(--paper); }
+
+/* 屏幕切换 */
+.screen { position: absolute; inset: 0; display: flex; flex-direction: column; animation: screen-in .28s ease-out; }
+@keyframes screen-in { from { opacity: 0; transform: translateX(3rem); } to { opacity: 1; transform: none; } }
+.screen.leaving { animation: screen-out .2s ease-in forwards; }
+@keyframes screen-out { to { opacity: 0; transform: translateX(-2rem); } }
+
+/* 顶栏：返回、标题、右侧按钮 */
+.topbar { position: relative; z-index: 3; display: flex; align-items: center; gap: 1rem; padding: 0.8rem 1.4rem 0;
+  padding-left: max(1.4rem, env(safe-area-inset-left)); padding-right: max(1.4rem, env(safe-area-inset-right)); }
+.topbar .title { font: 2.2rem/1 var(--font-kai); color: var(--ink); }
+.topbar .spacer { flex: 1; }
+.round-btn { width: 4.6rem; height: 4.6rem; border-radius: 50%; background: var(--paper-2); box-shadow: var(--shadow);
+  display: grid; place-items: center; flex: none; transition: transform .1s; }
+.round-btn:active { transform: scale(.92); }
+.round-btn svg { width: 60%; height: 60%; }
+
+/* 大按钮 */
+.big-btn { display: inline-flex; align-items: center; justify-content: center; gap: .8rem; min-height: 5.2rem;
+  padding: 0 2.2rem; border-radius: 2.6rem; background: var(--red); color: #fff8ec; font: 2.2rem var(--font-kai);
+  box-shadow: 0 .4rem 0 #8e2a1e; transition: transform .1s; }
+.big-btn:active { transform: translateY(.3rem); box-shadow: 0 .1rem 0 #8e2a1e; }
+.big-btn.blue { background: var(--blue); box-shadow: 0 .4rem 0 #1d3d6e; }
+.big-btn.green { background: var(--green); box-shadow: 0 .4rem 0 #3d6a31; }
+.big-btn.ghost { background: var(--paper-2); color: var(--ink); box-shadow: var(--shadow); }
+
+/* 能点读的文字 */
+.say { cursor: pointer; border-radius: .4rem; transition: background .15s; }
+.say.speaking { background: rgba(233, 178, 60, .35); }
+ruby { ruby-position: over; }
+rt { font: .45em/1 var(--font-ui); color: var(--ink-2); letter-spacing: 0; }
+.hz { display: inline-block; transition: color .12s, transform .12s; }
+.hz.lit { color: var(--red); transform: translateY(-.1em); }
+.hz.tap { animation: hz-tap .4s; }
+@keyframes hz-tap { 50% { transform: scale(1.35); color: var(--blue); } }
+
+/* 动画小工具 */
+@keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6%); } }
+@keyframes wiggle { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+@keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.25); } 100% { transform: scale(1); } }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4%); } 75% { transform: translateX(4%); } }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+@keyframes floatup { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(-4rem); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+.anim-bob { animation: bob 1.6s ease-in-out infinite; }
+.anim-pop { animation: pop .45s ease-out; }
+.anim-wiggle { animation: wiggle .5s ease-in-out 2; }
+.anim-shake { animation: shake .4s ease-in-out; }
+.anim-spin { animation: spin 1.2s linear; }
+[data-anim] { transform-box: fill-box; transform-origin: center; }
+
+/* 印章 */
+.seal { display: inline-grid; place-items: center; width: 7rem; height: 7rem; border: .35rem solid var(--red);
+  border-radius: .8rem; color: var(--red); font: 2.4rem/1.05 var(--font-kai); text-align: center; transform: rotate(-6deg);
+  background: rgba(255, 250, 240, .6); }
+.seal.small { width: 3.4rem; height: 3.4rem; border-width: .2rem; font-size: 1.2rem; border-radius: .4rem; }
+
+/* 覆盖层：弹窗、休息提示 */
+.overlay { position: fixed; inset: 0; background: rgba(60, 45, 25, .45); display: grid; place-items: center; z-index: 60;
+  animation: fadein .2s; }
+.dialog { background: var(--paper-2); border-radius: 1.6rem; padding: 2rem 2.6rem; box-shadow: 0 1rem 3rem rgba(0,0,0,.25);
+  max-width: 80vw; max-height: 90vh; overflow: auto; display: flex; flex-direction: column; gap: 1.4rem; align-items: center; }
+
+/* 家长区（给大人看，用常规字号） */
+.parent { font-size: 1.5rem; }
+.parent h2 { font: 2rem var(--font-kai); margin: 0; }
+.parent h3 { font-size: 1.6rem; margin: 1.2rem 0 .6rem; }
+.parent p { margin: .4rem 0; line-height: 1.6; }
+.parent .muted { color: var(--ink-2); font-size: 1.3rem; }
+.parent label { display: flex; align-items: center; gap: .8rem; padding: .5rem 0; }
+.parent input[type=text], .parent input[type=password], .parent input[type=number], .parent input[type=date], .parent select, .parent textarea {
+  font-size: 1.5rem; padding: .5rem .8rem; border: 1px solid #c9b48a; border-radius: .6rem; background: #fffdf7; color: var(--ink); min-width: 0; }
+.parent input[type=checkbox] { width: 1.8rem; height: 1.8rem; accent-color: var(--blue); }
+.pbtn { padding: .6rem 1.4rem; border-radius: .8rem; background: var(--blue); color: #fff; font-size: 1.4rem; }
+.pbtn.ghost { background: transparent; color: var(--blue); border: 1px solid var(--blue); }
+.pbtn.red { background: var(--red); }
+.card { background: var(--paper-2); border-radius: 1.2rem; padding: 1.2rem 1.6rem; box-shadow: var(--shadow); }
+
+/* 提示条 */
+.toast { position: fixed; left: 50%; bottom: 2rem; transform: translateX(-50%); background: rgba(50,40,30,.88); color: #fff;
+  padding: .8rem 1.6rem; border-radius: 2rem; font-size: 1.4rem; z-index: 80; animation: fadein .2s; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }

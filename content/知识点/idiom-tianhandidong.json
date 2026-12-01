@@ -1,0 +1,676 @@
+{
+ "id": "idiom-tianhandidong",
+ "module": "idiom",
+ "title": "天寒地冻",
+ "group": "季节",
+ "season": "冬",
+ "cover": {
+  "art": "frost",
+  "bg": "#e1e9f1"
+ },
+ "links": [
+  "jieqi-xiaohan",
+  "jieqi-dahan",
+  "poem-meihua",
+  "idiom-bingtianxuedi"
+ ],
+ "titleLine": [
+  "旁白",
+  "天寒地冻"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "tree",
+      "id": "tr",
+      "x": 250,
+      "y": 600,
+      "s": 1.0,
+      "arg": "winter"
+     },
+     {
+      "art": "frost",
+      "id": "f1",
+      "x": 700,
+      "y": 655,
+      "s": 1.4,
+      "hidden": true
+     },
+     {
+      "art": "icedisc",
+      "id": "ic",
+      "x": 1150,
+      "y": 640,
+      "s": 0.9,
+      "hidden": true
+     },
+     {
+      "art": "house",
+      "id": "hs",
+      "x": 1380,
+      "y": 600,
+      "s": 0.8
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 560,
+      "y": 660,
+      "s": 1.0,
+      "wear": [
+       "coat"
+      ]
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 900,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "冬天的早晨，地上结了白白的霜。",
+     {
+      "do": [
+       {
+        "id": "f1",
+        "act": "show"
+       }
+      ],
+      "py": "dōng tiān de zǎo chén dì shàng jié le bái bái de shuāng"
+     }
+    ],
+    [
+     "团团",
+     "好冷呀，我的手都缩起来啦！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "shiver"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "快穿上棉袄，围上围巾。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wear",
+        "what": "coat"
+       },
+       {
+        "id": "yy",
+        "act": "wear",
+        "what": "scarf"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "天很冷，地冻得硬硬的，叫天寒地冻。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ic",
+        "act": "show"
+       },
+       {
+        "id": "tr",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "f1",
+     "line": [
+      "旁白",
+      "霜，白白的。"
+     ]
+    },
+    {
+     "id": "ic",
+     "line": [
+      "旁白",
+      "水结成冰啦。",
+      {
+       "py": "shuǐ jié chéng bīng la"
+      }
+     ]
+    },
+    {
+     "id": "tr",
+     "line": [
+      "旁白",
+      "树枝光光的。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "stove",
+      "id": "st",
+      "x": 380,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "art": "table",
+      "id": "tb",
+      "x": 820,
+      "y": 650,
+      "s": 1.0
+     },
+     {
+      "art": "bowl",
+      "id": "b1",
+      "x": 760,
+      "y": 555,
+      "s": 1.0,
+      "hidden": true
+     },
+     {
+      "art": "bowl",
+      "id": "b2",
+      "x": 900,
+      "y": 555,
+      "s": 1.0,
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 1150,
+      "y": 660,
+      "s": 1.0,
+      "wear": [
+       "coat"
+      ]
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1360,
+      "y": 660,
+      "s": 1.0,
+      "wear": [
+       "coat",
+       "hat"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "回到屋里，灶上煮着热汤。",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "一人一碗热汤，暖暖的。",
+     {
+      "do": [
+       {
+        "id": "b1",
+        "act": "show"
+       },
+       {
+        "id": "b2",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "喝一口，身上就不冷啦。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "bowl"
+       },
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "我们江西的冬天，常常又湿又冷。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“天寒地冻”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是天很冷，地也冻住了。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "常用来说天气特别冷，比如下雪的冬天。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "灶台热，别靠近。"
+     ]
+    },
+    {
+     "id": "b1",
+     "line": [
+      "团团",
+      "热汤，吹一吹。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "帽子暖暖的。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "天好冷，什么能暖和？点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "snow",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "coat",
+      "id": "a",
+      "x": 350,
+      "y": 640,
+      "s": 1.0
+     },
+     {
+      "art": "scarf",
+      "id": "b",
+      "x": 660,
+      "y": 600,
+      "s": 1.8
+     },
+     {
+      "art": "bowl",
+      "id": "c",
+      "x": 980,
+      "y": 620,
+      "s": 1.5
+     },
+     {
+      "art": "frost",
+      "id": "d",
+      "x": 1300,
+      "y": 640,
+      "s": 1.1
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "厚棉袄。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "红围巾。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "团团",
+      "热汤！"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "霜，冰冰凉。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "天寒地冻，出门穿哪件？"
+      ],
+      "opts": [
+       {
+        "art": "coat",
+        "label": "棉袄",
+        "ok": true
+       },
+       {
+        "art": "tshirt",
+        "label": "短袖"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，穿厚棉袄。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "哪一个，是天寒地冻？"
+      ],
+      "opts": [
+       {
+        "art": "icedisc",
+        "label": "水结成冰",
+        "ok": true
+       },
+       {
+        "art": "lotus",
+        "label": "荷花开了"
+       },
+       {
+        "art": "watermelon",
+        "label": "吃冰西瓜解热"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，冷得水都结冰了。",
+       {
+        "py": "duì lěng de shuǐ dōu jié bīng le"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "天寒地冻"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "天寒地冻里的“寒”，是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "冷",
+        "ok": true
+       },
+       {
+        "text": "热"
+       },
+       {
+        "text": "甜"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "寒，就是冷。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪个节气在最冷的时候？"
+      ],
+      "opts": [
+       {
+        "text": "大寒",
+        "ok": true
+       },
+       {
+        "text": "大暑"
+       },
+       {
+        "text": "清明"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "小寒、大寒前后，是一年里很冷的时候。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "天寒地冻"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "冷的时候，为什么会发抖？"
+   ],
+   "scene": {
+    "sky": "snow",
+    "mountains": "ink",
+    "ground": "snow",
+    "items": [
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 550,
+      "y": 660,
+      "s": 1.2,
+      "wear": [
+       "coat"
+      ]
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1150,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "身体觉得冷，肌肉就快快地动。",
+     {
+      "py": "shēn tǐ jué de lěng jī ròu jiù kuài kuài de dòng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "动一动，会生出热量。"
+    ],
+    [
+     "乌龟爷爷",
+     "发抖，是身体在给自己取暖呢。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "早上的霜，是从天上落下来的吗？",
+    {
+     "py": "zǎo shàng de shuāng shì cóng tiān shàng luò xià lái de ma"
+    }
+   ],
+   "scene": {
+    "sky": "snow",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "frost",
+      "id": "f",
+      "x": 700,
+      "y": 650,
+      "s": 1.8
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 350,
+      "y": 660,
+      "s": 1.0,
+      "wear": [
+       "coat"
+      ]
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "霜不是从天上掉下来的。"
+    ],
+    [
+     "乌龟爷爷",
+     "空气里藏着看不见的水汽。",
+     {
+      "py": "kōng qì lǐ cáng zhe kàn bú jiàn de shuǐ qì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "夜里地面很冷，水汽碰上去，直接结成小冰晶。",
+     {
+      "py": "yè lǐ dì miàn hěn lěng shuǐ qì pèng shàng qù zhí jiē jié chéng xiǎo bīng jīng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "一层小冰晶，就是白白的霜。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "霜是什么变成的？"
+     ],
+     "opts": [
+      {
+       "text": "水汽",
+       "ok": true
+      },
+      {
+       "text": "白糖"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是空气里的水汽变成的。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "出门前，自己试着穿好棉袄！"
+  ],
+  "text": "天冷时让孩子练习自己穿外套、戴帽子，大人帮忙拉拉链。摸一摸窗玻璃，说一说冷不冷。",
+  "safety": "热汤要放温再给孩子；炉子、取暖器和热水袋由大人管，小手不靠近。"
+ },
+ "stamp": "天寒"
+}

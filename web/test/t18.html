@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>html,body{margin:0;height:100%;overflow:hidden} #stage{position:fixed;inset:0}</style></head>
+<body><div id="stage"></div>
+<!-- 单独打开一个玩法看效果（不进安装包）：
+     /test/t18.html?demo=名字&i=0&b=seedling     读 test/demo/名字.json（{"play": 玩法} 或完整知识点）
+     /test/t18.html?item=知识点id&b=tree&i=1      读已生成的 content/items/id.json（带配音）
+     &page=2 看故事第几页的画面；&art=simple|ink 画风 -->
+<script type="module">
+import '../src/style.css'
+import { TEMPLATES } from '../src/templates/index.js'
+import { scene } from '../src/art/scenery.js'
+const q = new URLSearchParams(location.search)
+const ROLES = ['旁白', '旁白读诗', '圆圆', '团团', '乌龟爷爷']
+function norm(x) {
+  if (Array.isArray(x)) {
+    if (ROLES.includes(x[0]) && typeof x[1] === 'string') {
+      const o = { role: x[0], text: x[1] }
+      for (const e of x.slice(2)) { if (typeof e === 'string') o.b = e; else Object.assign(o, e) }
+      return o
+    }
+    return x.map(norm)
+  }
+  if (x && typeof x === 'object') return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, norm(v)]))
+  return x
+}
+const it = q.get('item') ? await (await fetch('../content/items/' + q.get('item') + '.json')).json()
+  : norm(await (await fetch('demo/' + q.get('demo') + '.json')).json())
+const band = q.get('b') || 'seedling'
+let plays = it.play ? (it.play[band] || it.play.seedling || it.play) : []
+plays = Array.isArray(plays) ? plays : [plays]
+const ctx = { item: it, band, kid: 'xi', showText: true, showPinyin: band === 'tree', filter: l => l.filter ? l.filter(x => !x.b || x.b.includes({ sprout: '芽', seedling: '苗', tree: '树' }[band])) : l,
+  cheer() {}, done() { document.title = 'DONE' } }
+const stage = document.getElementById('stage')
+if (q.get('page') == null) { const p = plays[+(q.get('i') || 0)]; const r = TEMPLATES[p.t](ctx, p); stage.append(r.el); window.__tpl = r }
+else { const pg = it.story[+q.get('page')]; const { svg, pieces } = scene(pg.scene); svg.style.cssText = 'width:100%;height:100%'; stage.append(svg); pieces.forEach(g => g.classList.remove('hidden-piece')) }
+window.__ready = true
+</script></body></html>

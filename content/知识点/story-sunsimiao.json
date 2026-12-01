@@ -1,0 +1,1001 @@
+{
+ "id": "story-sunsimiao",
+ "title": "孙思邈",
+ "season": "夏",
+ "cover": {
+  "art": "herbs",
+  "bg": "#e6efdc"
+ },
+ "links": [
+  "story-lishizhenxiebencao",
+  "story-huatuowuqinxi"
+ ],
+ "titleLine": [
+  "旁白",
+  "孙思邈",
+  {
+   "py": "sūn sī miǎo"
+  }
+ ],
+ "stamp": "大医",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "house",
+      "x": 1250,
+      "y": 610,
+      "s": 0.9,
+      "id": "hs"
+     },
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "ss",
+      "arg": "#5a7a8c"
+     },
+     {
+      "art": "herbs",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "hb"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "唐朝有一位医生，叫孙思邈。",
+     {
+      "do": [
+       {
+        "id": "ss",
+        "act": "wave"
+       }
+      ],
+      "py": "táng cháo yǒu yī wèi yī shēng jiào sūn sī miǎo"
+     }
+    ],
+    [
+     "旁白",
+     "他小时候，常常生病，家里为了给他治病，花了不少钱。",
+     {
+      "do": [
+       {
+        "id": "ss",
+        "act": "shiver"
+       }
+      ],
+      "py": "tā xiǎo shí hòu cháng cháng shēng bìng jiā lǐ wèi le gěi tā zhì bìng huā le bù shǎo qián"
+     }
+    ],
+    [
+     "旁白",
+     "所以他长大后，决心学医，帮别人治病。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "hb",
+        "act": "glow"
+       }
+      ],
+      "py": "suǒ yǐ tā zhǎng dà hòu jué xīn xué yī bāng bié rén zhì bìng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ss",
+     "line": [
+      "旁白",
+      "这位是孙思邈。",
+      {
+       "py": "zhè wèi shì sūn sī miǎo"
+      }
+     ],
+     "do": [
+      {
+       "id": "ss",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "hb",
+     "line": [
+      "旁白",
+      "一篮草药。"
+     ],
+     "do": [
+      {
+       "id": "hb",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "他想帮大家变好。",
+      {
+       "py": "tā xiǎng bāng dà jiā biàn hǎo"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "ss",
+      "arg": "#5a7a8c"
+     },
+     {
+      "art": "oldwoman",
+      "x": 1150,
+      "y": 650,
+      "s": 1,
+      "id": "pt",
+      "arg": "#8a5a3a"
+     },
+     {
+      "art": "medjar",
+      "x": 450,
+      "y": 640,
+      "s": 1,
+      "id": "mj"
+     },
+     {
+      "art": "bed",
+      "x": 1300,
+      "y": 640,
+      "s": 0.9,
+      "id": "bd"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "有人生病了，不管是穷人，还是有钱人，孙思邈都一样认真。",
+     {
+      "do": [
+       {
+        "id": "ss",
+        "act": "nod"
+       }
+      ],
+      "py": "yǒu rén shēng bìng le bù guǎn shì qióng rén hái shì yǒu qián rén sūn sī miǎo dōu yī yàng rèn zhēn"
+     }
+    ],
+    [
+     "旁白",
+     "不管路远路近，不管天黑天亮，他都去。",
+     {
+      "do": [
+       {
+        "id": "ss",
+        "act": "walk",
+        "dx": 200
+       }
+      ],
+      "py": "bù guǎn lù yuǎn lù jìn bù guǎn tiān hēi tiān liàng tā dōu qù"
+     }
+    ],
+    [
+     "旁白",
+     "他说：医生要用心，要有一颗爱心。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "mj",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ss",
+     "line": [
+      "旁白",
+      "孙思邈，一样地认真。",
+      {
+       "py": "sūn sī miǎo yī yàng de rèn zhēn"
+      }
+     ],
+     "do": [
+      {
+       "id": "ss",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "pt",
+     "line": [
+      "旁白",
+      "生病的婆婆，等着医生。",
+      {
+       "py": "shēng bìng de pó po děng zhe yī shēng"
+      }
+     ],
+     "do": [
+      {
+       "id": "pt",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "mj",
+     "line": [
+      "旁白",
+      "药罐，咕嘟咕嘟。"
+     ],
+     "do": [
+      {
+       "id": "mj",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "ss",
+      "arg": "#5a7a8c"
+     },
+     {
+      "art": "herbs",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "hb"
+     },
+     {
+      "art": "book",
+      "x": 1150,
+      "y": 630,
+      "s": 1,
+      "id": "bk",
+      "hidden": true
+     },
+     {
+      "art": "peaks",
+      "x": 1400,
+      "y": 540,
+      "s": 1,
+      "id": "pk"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他还到山里，采草药，试药方，一点一点记下来。",
+     {
+      "do": [
+       {
+        "id": "hb",
+        "act": "shake"
+       }
+      ],
+      "py": "tā hái dào shān lǐ cǎi cǎo yào shì yào fāng yì diǎn yì diǎn jì xià lái"
+     }
+    ],
+    [
+     "旁白",
+     "他写了一部书，叫《千金方》。",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "show"
+       }
+      ],
+      "py": "tā xiě le yī bù shū jiào qiān jīn fāng"
+     }
+    ],
+    [
+     "旁白",
+     "意思是：人的生命，比千金还要贵重。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "glow"
+       }
+      ],
+      "py": "yì si shì rén de shēng mìng bǐ qiān jīn hái yào guì zhòng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "hb",
+     "line": [
+      "旁白",
+      "草药，要认真试。"
+     ],
+     "do": [
+      {
+       "id": "hb",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "《千金方》，是他写的书。",
+      {
+       "py": "qiān jīn fāng shì tā xiě de shū"
+      }
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ss",
+     "line": [
+      "旁白",
+      "他一边走，一边记。"
+     ],
+     "do": [
+      {
+       "id": "ss",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "turtle"
+     },
+     {
+      "art": "medjar",
+      "x": 500,
+      "y": 640,
+      "s": 1,
+      "id": "mj"
+     },
+     {
+      "art": "herbs",
+      "x": 1150,
+      "y": 650,
+      "s": 1,
+      "id": "hb"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "孙思邈活了很久，大家都叫他“药王”。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "sūn sī miǎo huó le hěn jiǔ dà jiā dōu jiào tā yào wáng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "他的书里有一篇，叫《大医精诚》。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "mj",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "意思是：好医生，要又认真，又有爱心。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "yì si shì hǎo yī shēng yào yòu rèn zhēn yòu yǒu ài xīn"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "mj",
+     "line": [
+      "旁白",
+      "药罐，药香飘出来。"
+     ],
+     "do": [
+      {
+       "id": "mj",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "hb",
+     "line": [
+      "旁白",
+      "草药。"
+     ],
+     "do": [
+      {
+       "id": "hb",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "好医生，认真又善良。",
+      {
+       "py": "hǎo yī shēng rèn zhēn yòu shàn liáng"
+      }
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "草药、药罐、书，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "herbs",
+      "x": 450,
+      "y": 650,
+      "s": 1.1,
+      "id": "a"
+     },
+     {
+      "art": "medjar",
+      "x": 850,
+      "y": 640,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "book",
+      "x": 1200,
+      "y": 640,
+      "s": 1.1,
+      "id": "c"
+     },
+     {
+      "art": "man",
+      "x": 1400,
+      "y": 650,
+      "s": 1,
+      "id": "e",
+      "arg": "#5a7a8c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "一篮草药。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "药罐，冒热气。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "很厚的书。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "这是孙思邈。",
+      {
+       "py": "zhè shì sūn sī miǎo"
+      }
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "好医生，要怎样对病人？",
+       {
+        "py": "hǎo yī shēng yào zěn yàng duì bìng rén"
+       }
+      ],
+      "opts": [
+       {
+        "text": "认真，有爱心",
+        "ok": true
+       },
+       {
+        "text": "急急忙忙"
+       },
+       {
+        "text": "不理不睬"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "要认真、有爱心，对谁都一样。",
+       {
+        "py": "yào rèn zhēn yǒu ài xīn duì shéi dōu yī yàng"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "孙思邈，去山里做什么？",
+       {
+        "py": "sūn sī miǎo qù shān lǐ zuò shén me"
+       }
+      ],
+      "opts": [
+       {
+        "art": "herbs",
+        "label": "采草药",
+        "ok": true
+       },
+       {
+        "art": "kite",
+        "label": "放风筝"
+       },
+       {
+        "art": "boat",
+        "label": "划船"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "采草药，认真试。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "孙思邈是怎么当好医生的？排一排！",
+     {
+      "py": "sūn sī miǎo shì zěn me dāng hǎo yī shēng de pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "herbs",
+      "line": [
+       "旁白",
+       "到山里采草药。"
+      ]
+     },
+     {
+      "art": "medjar",
+      "line": [
+       "旁白",
+       "认真给病人治病。"
+      ]
+     },
+     {
+      "art": "book",
+      "line": [
+       "旁白",
+       "把办法写进书里。"
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "孙思邈，真是好医生！",
+     {
+      "py": "sūn sī miǎo zhēn shì hǎo yī shēng"
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "孙思邈，是哪个朝代的人？",
+      {
+       "py": "sūn sī miǎo shì nǎ ge cháo dài de rén"
+      }
+     ],
+     "opts": [
+      {
+       "text": "唐朝",
+       "ok": true
+      },
+      {
+       "text": "清朝"
+      },
+      {
+       "text": "汉朝"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "唐朝。",
+      {
+       "py": "táng cháo"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "孙思邈写的书里，有一篇叫什么？",
+      {
+       "py": "sūn sī miǎo xiě de shū lǐ yǒu yī piān jiào shén me"
+      }
+     ],
+     "opts": [
+      {
+       "text": "大医精诚",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "静夜思"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《大医精诚》，讲好医生该怎么做。",
+      {
+       "py": "dà yī jīng chéng jiǎng hǎo yī shēng gāi zěn me zuò"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "“千金方”的意思，是什么？",
+      {
+       "py": "qiān jīn fāng de yì si shì shén me"
+      }
+     ],
+     "opts": [
+      {
+       "text": "生命比千金还贵",
+       "ok": true
+      },
+      {
+       "text": "药很便宜"
+      },
+      {
+       "text": "一千个药罐"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "人的生命，比千金还要贵重。",
+      {
+       "py": "rén de shēng mìng bǐ qiān jīn hái yào guì zhòng"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "大家叫孙思邈什么？",
+      {
+       "py": "dà jiā jiào sūn sī miǎo shén me"
+      }
+     ],
+     "opts": [
+      {
+       "text": "药王",
+       "ok": true
+      },
+      {
+       "text": "诗仙"
+      },
+      {
+       "text": "棋王"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "药王。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "生病了，为什么要看医生？",
+    {
+     "py": "shēng bìng le wèi shén me yào kàn yī shēng"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "medjar",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "医生学了很多本领，知道身体哪里不舒服。"
+    ],
+    [
+     "乌龟爷爷",
+     "他会告诉我们，吃什么药，怎么休息。",
+     {
+      "py": "tā huì gào sù wǒ men chī shén me yào zěn me xiū xī"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "听医生的话，病才会好得快。",
+     {
+      "py": "tīng yī shēng de huà bìng cái huì hǎo de kuài"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么药不能多吃、不能乱吃？",
+    {
+     "py": "wèi shén me yào bù néng duō chī bù néng luàn chī"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "medjar",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "药是用来治病的，吃对了有用，吃多了、吃错了会伤身体。",
+     {
+      "py": "yào shì yòng lái zhì bìng de chī duì le yǒu yòng chī duō le chī cuò le huì shāng shēn tǐ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "每个人的身体不一样，吃多少，要听医生的。",
+     {
+      "py": "měi gè rén de shēn tǐ bù yí yàng chī duō shǎo yào tīng yī shēng de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "孙思邈要求医生认真，就是不能马虎，不能拿病人的身体开玩笑。",
+     {
+      "py": "sūn sī miǎo yāo qiú yī shēng rèn zhēn jiù shì bù néng mǎ hǔ bù néng ná bìng rén de shēn tǐ kāi wán xiào"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "小朋友，自己找到的药、糖，也要问了大人再吃。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来玩小医生的游戏！"
+  ],
+  "text": "让孩子用玩具听诊器（或一个圆圆的杯子）给娃娃、小熊“看病”，说说：哪里不舒服？要多喝水、多休息。教孩子认识爸爸妈妈带的真药：药只有大人能拿，要听大人的。",
+  "safety": "真的药和药罐一律放在孩子够不着的地方；玩游戏只用玩具，不要放进嘴里；两岁的孩子大人全程看着。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

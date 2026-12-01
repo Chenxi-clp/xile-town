@@ -1,0 +1,915 @@
+{
+ "id": "story-mozizuomuyuan",
+ "title": "墨子做木鸢",
+ "season": "春",
+ "cover": {
+  "art": "muyuan",
+  "bg": "#e6eef2"
+ },
+ "links": [
+  "story-lubanzaoju",
+  "story-kongmingdeng"
+ ],
+ "titleLine": [
+  "旁白",
+  "墨子做木鸢",
+  {
+   "py": "mò zǐ zuò mù yuān"
+  }
+ ],
+ "stamp": "木鸟",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "firewood",
+      "x": 620,
+      "y": 650,
+      "s": 1,
+      "id": "wd"
+     },
+     {
+      "art": "saw",
+      "x": 480,
+      "y": 650,
+      "s": 1,
+      "id": "saw"
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "mz",
+      "arg": "#5b6e8c"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，有一个人叫墨子，很会做东西。",
+     {
+      "do": [
+       {
+        "id": "mz",
+        "act": "bounce"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu yí gè rén jiào mò zǐ hěn huì zuò dōng xī"
+     }
+    ],
+    [
+     "旁白",
+     "他想用木头，做一只会飞的鸟。",
+     {
+      "do": [
+       {
+        "id": "saw",
+        "act": "shake"
+       }
+      ],
+      "py": "tā xiǎng yòng mù tou zuò yī zhī huì fēi de niǎo"
+     }
+    ],
+    [
+     "旁白",
+     "他一点一点削，一点一点磨，做了好久好久。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wd",
+        "act": "shake"
+       }
+      ],
+      "py": "tā yì diǎn yì diǎn xuē yì diǎn yì diǎn mó zuò le hǎo jiǔ hǎo jiǔ"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "mz",
+     "line": [
+      "旁白",
+      "这位是墨子，很会做东西。",
+      {
+       "py": "zhè wèi shì mò zǐ hěn huì zuò dōng xī"
+      }
+     ],
+     "do": [
+      {
+       "id": "mz",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "saw",
+     "line": [
+      "旁白",
+      "锯子，吱呀吱呀锯木头。"
+     ],
+     "do": [
+      {
+       "id": "saw",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "wd",
+     "line": [
+      "旁白",
+      "一堆木头。"
+     ],
+     "do": [
+      {
+       "id": "wd",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "muyuan",
+      "x": 800,
+      "y": 330,
+      "s": 1.2,
+      "id": "bird",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 500,
+      "y": 650,
+      "s": 1,
+      "id": "mz",
+      "arg": "#5b6e8c"
+     },
+     {
+      "art": "man",
+      "x": 1150,
+      "y": 650,
+      "s": 1,
+      "id": "st",
+      "arg": "#8a5a3a"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "三年过去了，木头做的鸟，做好了！",
+     {
+      "do": [
+       {
+        "id": "bird",
+        "act": "show"
+       }
+      ],
+      "py": "sān nián guò qù le mù tou zuò de niǎo zuò hǎo le"
+     }
+    ],
+    [
+     "旁白",
+     "它像风筝一样，飞上了天。",
+     {
+      "do": [
+       {
+        "id": "bird",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "可是，只飞了一天，就落下来了。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bird",
+        "act": "fall"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bird",
+     "line": [
+      "旁白",
+      "一只木头做的鸟。"
+     ],
+     "do": [
+      {
+       "id": "bird",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "mz",
+     "line": [
+      "旁白",
+      "墨子，做了三年。",
+      {
+       "py": "mò zǐ zuò le sān nián"
+      }
+     ],
+     "do": [
+      {
+       "id": "mz",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "哇，木头也能飞！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "cart",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "cart"
+     },
+     {
+      "art": "man",
+      "x": 480,
+      "y": 650,
+      "s": 1,
+      "id": "mz",
+      "arg": "#5b6e8c"
+     },
+     {
+      "art": "man",
+      "x": 1150,
+      "y": 650,
+      "s": 1,
+      "id": "st",
+      "arg": "#8a5a3a"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "学生夸他：“先生真厉害，让木头鸟飞起来了！”",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "墨子摇摇头说：“还不如车上的一小块木头有用。”",
+     {
+      "do": [
+       {
+        "id": "mz",
+        "act": "swing"
+       }
+      ],
+      "py": "mò zǐ yáo yáo tóu shuō hái bù rú chē shàng de yī xiǎo kuài mù tou yǒu yòng"
+     }
+    ],
+    [
+     "旁白",
+     "那一小块木头，能让大车拉很重的东西。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "cart",
+        "act": "shake"
+       }
+      ],
+      "py": "nà yī xiǎo kuài mù tou néng ràng dà chē lā hěn zhòng de dōng xī"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cart",
+     "line": [
+      "旁白",
+      "一辆大车，拉得动很重的东西。",
+      {
+       "py": "yī liàng dà chē lā de dòng hěn zhòng de dōng xī"
+      }
+     ],
+     "do": [
+      {
+       "id": "cart",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "学生，夸墨子很厉害。",
+      {
+       "py": "xué shēng kuā mò zǐ hěn lì hài"
+      }
+     ],
+     "do": [
+      {
+       "id": "st",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "mz",
+     "line": [
+      "旁白",
+      "墨子觉得，有用，最要紧。",
+      {
+       "py": "mò zǐ jué de yǒu yòng zuì yào jǐn"
+      }
+     ],
+     "do": [
+      {
+       "id": "mz",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1.1,
+      "id": "turtle"
+     },
+     {
+      "art": "tree",
+      "x": 1450,
+      "y": 600,
+      "s": 0.8,
+      "arg": "spring"
+     },
+     {
+      "art": "muyuan",
+      "x": 500,
+      "y": 400,
+      "s": 1.0,
+      "id": "kt",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "做东西，不光要好看，更要对大家有用。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       },
+       {
+        "id": "kt",
+        "act": "show"
+       }
+      ],
+      "py": "zuò dōng xī bù guāng yào hǎo kàn gèng yào duì dà jiā yǒu yòng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这个故事，记在《韩非子》里。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "zhè ge gù shì jì zài hán fēi zǐ lǐ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "如果是你，你想做一个什么有用的东西？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "hold",
+        "what": "kite"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "好好想一想。",
+      {
+       "py": "hǎo hǎo xiǎng yī xiǎng"
+      }
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "kt",
+     "line": [
+      "旁白",
+      "一只木头做的鸟，飞在天上。"
+     ],
+     "do": [
+      {
+       "id": "kt",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我想做一只，会飞的木头鸟！",
+      {}
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "木头鸟、大车、锯子，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "muyuan",
+      "x": 450,
+      "y": 360,
+      "s": 1.1,
+      "id": "a",
+      "anim": "float"
+     },
+     {
+      "art": "cart",
+      "x": 850,
+      "y": 650,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "saw",
+      "x": 1150,
+      "y": 650,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "man",
+      "x": 1350,
+      "y": 650,
+      "s": 1,
+      "id": "e",
+      "arg": "#5b6e8c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "一只会飞的木头鸟！",
+      {
+       "py": "yī zhī huì fēi de mù tou niǎo"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "一辆大车。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "锯子，吱呀吱呀。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "这是墨子。",
+      {
+       "py": "zhè shì mò zǐ"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "墨子的故事，排一排！",
+     {
+      "py": "mò zǐ de gù shì pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "saw",
+      "line": [
+       "旁白",
+       "先动手，削木头，磨木头。"
+      ]
+     },
+     {
+      "art": "muyuan",
+      "line": [
+       "旁白",
+       "木头做的鸟，飞上了天。"
+      ]
+     },
+     {
+      "art": "cart",
+      "line": [
+       "旁白",
+       "墨子说，车上的小木头更有用。",
+       {
+        "py": "mò zǐ shuō chē shàng de xiǎo mù tou gèng yǒu yòng"
+       }
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "墨子，真会想！",
+     {
+      "py": "mò zǐ zhēn huì xiǎng"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "墨子做木头鸟，做了多久？",
+       {
+        "py": "mò zǐ zuò mù tou niǎo zuò le duō jiǔ"
+       }
+      ],
+      "opts": [
+       {
+        "text": "三年",
+        "ok": true
+       },
+       {
+        "text": "三天"
+       },
+       {
+        "text": "三个月"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "做了三年。好久好久！",
+       {
+        "py": "zuò le sān nián hǎo jiǔ hǎo jiǔ"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "这个故事，记在哪本书里？"
+     ],
+     "opts": [
+      {
+       "text": "韩非子",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "西游记"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是《韩非子》，一本战国时候的书。",
+      {
+       "py": "shì hán fēi zǐ yī běn zhàn guó shí hòu de shū"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "墨子的木头鸟，飞了多久？",
+      {
+       "py": "mò zǐ de mù tou niǎo fēi le duō jiǔ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "一天",
+       "ok": true
+      },
+      {
+       "text": "一年"
+      },
+      {
+       "text": "一小时"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "书里说，只飞了一天。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "墨子觉得，什么更有用？",
+      {
+       "py": "mò zǐ jué de shén me gèng yǒu yòng"
+      }
+     ],
+     "opts": [
+      {
+       "art": "cart",
+       "label": "车上的小木头",
+       "ok": true
+      },
+      {
+       "art": "muyuan",
+       "label": "木头鸟"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "对，能让大车拉重东西，对大家有用。",
+      {
+       "py": "duì néng ràng dà chē lā zhòng dōng xī duì dà jiā yǒu yòng"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "风筝为什么能飞起来？",
+    {
+     "py": "fēng zhēng wèi shén me néng fēi qǐ lái"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "kite",
+      "x": 800,
+      "y": 330,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1100,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "风吹过来，推着风筝，把它托高。",
+     {
+      "py": "fēng chuī guò lái tuī zhe fēng zhēng bǎ tā tuō gāo"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "手里的线拉着它，风筝就不会飞跑。",
+     {
+      "py": "shǒu lǐ de xiàn lā zhe tā fēng zhēng jiù bú huì fēi pǎo"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "没有风的时候，我们跑一跑，也能让风筝飞起来。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么风筝要斜着对着风？",
+    {
+     "py": "wèi shén me fēng zhēng yào xié zhe duì zhe fēng"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "kite",
+      "x": 800,
+      "y": 330,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1100,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "风筝是一块平平的面，会微微斜着。",
+     {
+      "py": "fēng zhēng shì yī kuài píng píng de miàn huì wēi wēi xié zhe"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "风吹过来，被斜面挡住，往下走，风筝就被往上推。"
+    ],
+    [
+     "乌龟爷爷",
+     "风往上推，线往回拉，两个力平衡了，风筝就稳稳地停在天上。",
+     {
+      "py": "fēng wǎng shàng tuī xiàn wǎng huí lā liǎng gè lì píng héng le fēng zhēng jiù wěn wěn de tíng zài tiān shàng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "木头鸟能飞，也是靠风托着它。",
+     {
+      "py": "mù tou niǎo néng fēi yě shì kào fēng tuō zhe tā"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们去放风筝！"
+  ],
+  "text": "找一块风大一点、没有电线和马路的空地，和孩子一起放风筝。让孩子摸摸风，看风筝线怎么被拉直。在家也可以拿一张纸，抓住一边跑一跑，看纸是不是被风托起来。",
+  "safety": "离电线、马路、水塘远一点；风筝线会勒手，别缠在手上；两岁的孩子由大人牵着、抱着。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

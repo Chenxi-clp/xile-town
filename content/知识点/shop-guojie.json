@@ -1,0 +1,1269 @@
+{
+ "id": "shop-guojie",
+ "module": "shop",
+ "title": "过节卖什么",
+ "order": 3,
+ "bands": [
+  "sprout",
+  "seedling",
+  "tree"
+ ],
+ "lifeEducation": false,
+ "cover": {
+  "art": "couplet",
+  "arg": "single",
+  "bg": "#f6dcd0"
+ },
+ "titleLine": [
+  "旁白",
+  "过节卖什么"
+ ],
+ "links": [
+  "festival-chunjie",
+  "festival-yuanxiao",
+  "festival-duanwu",
+  "festival-zhongqiu",
+  "festival-qingming"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "couplet",
+      "arg": "single",
+      "x": 1150,
+      "y": 420,
+      "id": "cp",
+      "hidden": true
+     },
+     {
+      "art": "redenvelope",
+      "x": 1330,
+      "y": 560,
+      "id": "re",
+      "hidden": true
+     },
+     {
+      "art": "oldman",
+      "arg": "#7a8fa6",
+      "x": 1450,
+      "y": 660,
+      "id": "nb",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "快过年了！奶奶说：来买春联的人真多！",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "hang"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "王伯伯笑着走进来，买了春联和红包。",
+     {
+      "do": [
+       {
+        "id": "nb",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "re",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "叮！红红的春联，红红的红包！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "jar",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cp",
+     "line": [
+      "圆圆",
+      "春联，过年贴在门上。"
+     ],
+     "do": [
+      {
+       "id": "cp",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "re",
+     "line": [
+      "团团",
+      "红包，红彤彤的。"
+     ],
+     "do": [
+      {
+       "id": "re",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "lantern",
+      "x": 300,
+      "y": 280,
+      "id": "lan"
+     },
+     {
+      "art": "tangyuanball",
+      "x": 1150,
+      "y": 560,
+      "id": "ty",
+      "hidden": true
+     },
+     {
+      "art": "paperlantern",
+      "x": 1330,
+      "y": 560,
+      "id": "pl",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "元宵节快到了，小店挂起了红灯笼。",
+     {
+      "do": [
+       {
+        "id": "lan",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "大家都来买汤圆和小灯笼！",
+     {
+      "do": [
+       {
+        "id": "ty",
+        "act": "show"
+       },
+       {
+        "id": "pl",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "汤圆圆圆，灯笼亮亮！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lan",
+     "line": [
+      "旁白",
+      "灯笼亮起来啦。"
+     ],
+     "do": [
+      {
+       "id": "lan",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ty",
+     "line": [
+      "圆圆",
+      "汤圆，圆圆的。"
+     ],
+     "do": [
+      {
+       "id": "ty",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "zongzi",
+      "x": 1000,
+      "y": 560,
+      "id": "zz",
+      "hidden": true
+     },
+     {
+      "art": "mooncake",
+      "x": 1180,
+      "y": 560,
+      "id": "mc",
+      "hidden": true
+     },
+     {
+      "art": "qingtuan",
+      "x": 1360,
+      "y": 560,
+      "id": "qt",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一年里，节日一个接一个。",
+     {
+      "do": [
+       {
+        "id": "zz",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "端午有粽子，中秋有月饼，清明有青团。",
+     {
+      "do": [
+       {
+        "id": "mc",
+        "act": "show"
+       },
+       {
+        "id": "qt",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "小店里，什么节日卖什么，奶奶都记得！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zz",
+     "line": [
+      "团团",
+      "粽子，端午节吃。"
+     ],
+     "do": [
+      {
+       "id": "zz",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "mc",
+     "line": [
+      "圆圆",
+      "月饼，中秋节吃。"
+     ],
+     "do": [
+      {
+       "id": "mc",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "qt",
+     "line": [
+      "团团",
+      "青团，清明吃，绿绿的。"
+     ],
+     "do": [
+      {
+       "id": "qt",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": [
+   {
+    "t": "explore",
+    "intro": [
+     "圆圆",
+     "过节啦！小店里有什么？点一点！"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "shopshelf",
+       "x": 800,
+       "y": 660,
+       "s": 1.6,
+       "id": "shelf"
+      },
+      {
+       "art": "couplet",
+       "x": 420,
+       "y": 560,
+       "id": "a",
+       "arg": "single"
+      },
+      {
+       "art": "lantern",
+       "x": 620,
+       "y": 520,
+       "id": "b"
+      },
+      {
+       "art": "zongzi",
+       "x": 820,
+       "y": 560,
+       "id": "c"
+      },
+      {
+       "art": "mooncake",
+       "x": 1020,
+       "y": 560,
+       "id": "d"
+      },
+      {
+       "art": "qingtuan",
+       "x": 1220,
+       "y": 560,
+       "id": "e"
+      }
+     ]
+    },
+    "hot": [
+     {
+      "id": "a",
+      "line": [
+       "圆圆",
+       "春联，过年贴门上。"
+      ]
+     },
+     {
+      "id": "b",
+      "line": [
+       "团团",
+       "灯笼，元宵节亮起来。"
+      ]
+     },
+     {
+      "id": "c",
+      "line": [
+       "圆圆",
+       "粽子，端午节吃。"
+      ]
+     },
+     {
+      "id": "d",
+      "line": [
+       "团团",
+       "月饼，中秋节吃。"
+      ]
+     },
+     {
+      "id": "e",
+      "line": [
+       "圆圆",
+       "青团，清明节吃。"
+      ]
+     }
+    ],
+    "need": 3
+   }
+  ],
+  "seedling": [
+   {
+    "t": "match",
+    "intro": [
+     "旁白",
+     "节日和东西，连一连！"
+    ],
+    "pairs": [
+     {
+      "a": {
+       "art": "firecracker",
+       "label": "春节",
+       "say": [
+        "旁白",
+        "春节"
+       ]
+      },
+      "b": {
+       "art": "couplet",
+       "label": "春联",
+       "say": [
+        "旁白",
+        "春联"
+       ],
+       "arg": "single"
+      },
+      "line": [
+       "旁白",
+       "春节，要贴春联。"
+      ]
+     },
+     {
+      "a": {
+       "art": "lantern",
+       "label": "元宵",
+       "say": [
+        "旁白",
+        "元宵节"
+       ]
+      },
+      "b": {
+       "art": "tangyuanball",
+       "label": "汤圆",
+       "say": [
+        "旁白",
+        "汤圆"
+       ]
+      },
+      "line": [
+       "旁白",
+       "元宵节，吃汤圆。"
+      ]
+     },
+     {
+      "a": {
+       "art": "dragonboat",
+       "label": "端午",
+       "say": [
+        "旁白",
+        "端午节"
+       ]
+      },
+      "b": {
+       "art": "zongzi",
+       "label": "粽子",
+       "say": [
+        "旁白",
+        "粽子"
+       ]
+      },
+      "line": [
+       "旁白",
+       "端午节，吃粽子。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "连对啦！"
+    ]
+   },
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "快过节了，邻居来买东西！"
+    ],
+    "shelf": [
+     {
+      "id": "c",
+      "art": "couplet",
+      "say": [
+       "旁白",
+       "春联"
+      ],
+      "arg": "single"
+     },
+     {
+      "id": "r",
+      "art": "redenvelope",
+      "say": [
+       "旁白",
+       "红包"
+      ]
+     },
+     {
+      "id": "l",
+      "art": "lantern",
+      "say": [
+       "旁白",
+       "灯笼"
+      ]
+     },
+     {
+      "id": "t",
+      "art": "tangyuanball",
+      "say": [
+       "旁白",
+       "汤圆"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "oldman",
+       "arg": "#7a8fa6"
+      },
+      "want": "c",
+      "line": [
+       "旁白",
+       "奶奶说：快过年了，买春联的人真多！王伯伯也来买春联。"
+      ],
+      "thanks": [
+       "旁白",
+       "王伯伯说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "woman",
+       "arg": "#c4726a"
+      },
+      "want": "t",
+      "line": [
+       "旁白",
+       "元宵节要到了，李阿姨想买汤圆。"
+      ],
+      "thanks": [
+       "旁白",
+       "李阿姨说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "kid",
+       "arg": "#e0a640"
+      },
+      "want": "l",
+      "line": [
+       "旁白",
+       "小朋友说：我想要灯笼，元宵节提着玩！"
+      ],
+      "thanks": [
+       "旁白",
+       "小朋友说：谢谢，给你一块钱。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "过节卖东西，真热闹！"
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "match",
+    "intro": [
+     "旁白",
+     "五个节日，各配什么？连一连！"
+    ],
+    "pairs": [
+     {
+      "a": {
+       "art": "firecracker",
+       "label": "春节",
+       "say": [
+        "旁白",
+        "春节"
+       ]
+      },
+      "b": {
+       "art": "couplet",
+       "label": "春联",
+       "say": [
+        "旁白",
+        "春联"
+       ],
+       "arg": "single"
+      },
+      "line": [
+       "旁白",
+       "春节，要贴春联。"
+      ]
+     },
+     {
+      "a": {
+       "art": "lantern",
+       "label": "元宵",
+       "say": [
+        "旁白",
+        "元宵节"
+       ]
+      },
+      "b": {
+       "art": "tangyuanball",
+       "label": "汤圆",
+       "say": [
+        "旁白",
+        "汤圆"
+       ]
+      },
+      "line": [
+       "旁白",
+       "元宵节，吃汤圆。"
+      ]
+     },
+     {
+      "a": {
+       "art": "dragonboat",
+       "label": "端午",
+       "say": [
+        "旁白",
+        "端午节"
+       ]
+      },
+      "b": {
+       "art": "zongzi",
+       "label": "粽子",
+       "say": [
+        "旁白",
+        "粽子"
+       ]
+      },
+      "line": [
+       "旁白",
+       "端午节，吃粽子。"
+      ]
+     },
+     {
+      "a": {
+       "art": "moon",
+       "label": "中秋",
+       "say": [
+        "旁白",
+        "中秋节"
+       ]
+      },
+      "b": {
+       "art": "mooncake",
+       "label": "月饼",
+       "say": [
+        "旁白",
+        "月饼"
+       ]
+      },
+      "line": [
+       "旁白",
+       "中秋节，吃月饼。"
+      ]
+     },
+     {
+      "a": {
+       "art": "willow",
+       "label": "清明",
+       "say": [
+        "旁白",
+        "清明节"
+       ]
+      },
+      "b": {
+       "art": "qingtuan",
+       "label": "青团",
+       "say": [
+        "旁白",
+        "青团"
+       ]
+      },
+      "line": [
+       "旁白",
+       "清明节，吃青团。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "五个节日，都连对了！"
+    ]
+   },
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "节日一个接一个，邻居们来买东西！"
+    ],
+    "shelf": [
+     {
+      "id": "c",
+      "art": "couplet",
+      "say": [
+       "旁白",
+       "春联"
+      ],
+      "arg": "single"
+     },
+     {
+      "id": "r",
+      "art": "redenvelope",
+      "say": [
+       "旁白",
+       "红包"
+      ]
+     },
+     {
+      "id": "l",
+      "art": "lantern",
+      "say": [
+       "旁白",
+       "灯笼"
+      ]
+     },
+     {
+      "id": "t",
+      "art": "tangyuanball",
+      "say": [
+       "旁白",
+       "汤圆"
+      ]
+     },
+     {
+      "id": "z",
+      "art": "zongzi",
+      "say": [
+       "旁白",
+       "粽子"
+      ]
+     },
+     {
+      "id": "m",
+      "art": "mooncake",
+      "say": [
+       "旁白",
+       "月饼"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "oldman",
+       "arg": "#7a8fa6"
+      },
+      "want": "c",
+      "line": [
+       "旁白",
+       "奶奶说：快过年了，买春联的人真多！王伯伯来买春联。"
+      ],
+      "thanks": [
+       "旁白",
+       "王伯伯说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "kid",
+       "arg": "#e0a640"
+      },
+      "want": "r",
+      "line": [
+       "旁白",
+       "过年啦，小朋友想要红包。"
+      ],
+      "thanks": [
+       "旁白",
+       "小朋友说：谢谢，新年好！给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "woman",
+       "arg": "#c4726a"
+      },
+      "want": "t",
+      "line": [
+       "旁白",
+       "元宵节到了，李阿姨想买汤圆。"
+      ],
+      "thanks": [
+       "旁白",
+       "李阿姨说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "oldwoman",
+       "arg": "#8a6aa8"
+      },
+      "want": "z",
+      "line": [
+       "旁白",
+       "端午节要到了，张奶奶想买粽子。"
+      ],
+      "thanks": [
+       "旁白",
+       "张奶奶说：谢谢，给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "man",
+       "arg": "#5a8a6a"
+      },
+      "want": "m",
+      "line": [
+       "旁白",
+       "中秋节，叔叔想买月饼，一家人一起吃。"
+      ],
+      "thanks": [
+       "旁白",
+       "叔叔说：谢谢，给你一块钱。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "奶奶笑了：一年到头，过节的时候小店最忙。"
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么过节要吃不一样的东西？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "zongzi",
+      "x": 900,
+      "y": 620
+     },
+     {
+      "art": "mooncake",
+      "x": 1050,
+      "y": 620
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "每个节日，都有自己的好吃的。"
+    ],
+    [
+     "乌龟爷爷",
+     "端午吃粽子，中秋吃月饼，元宵吃汤圆。"
+    ],
+    [
+     "乌龟爷爷",
+     "一家人一起吃，就是过节啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么快过节的时候，小店会特别忙？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "couplet",
+      "arg": "single",
+      "x": 900,
+      "y": 560
+     },
+     {
+      "art": "lantern",
+      "x": 1050,
+      "y": 560
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "因为每个节日，人们都要准备应节的东西。"
+    ],
+    [
+     "乌龟爷爷",
+     "过年要春联和红包，元宵要汤圆和灯笼。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以小店会提前把这些东西摆出来。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "过年的时候，家家门上要贴什么？"
+     ],
+     "opts": [
+      {
+       "art": "couplet",
+       "arg": "single",
+       "label": "春联",
+       "ok": true
+      },
+      {
+       "art": "zongzi",
+       "label": "粽子"
+      },
+      {
+       "art": "mooncake",
+       "label": "月饼"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "对，红红的春联，贴在门上。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "团团",
+   "问问奶奶，小店哪个节日最忙？"
+  ],
+  "text": "问问爷爷奶奶：一年里，小店哪个节日前最忙？卖得最多的是什么？也可以和孩子一起，说说每个节日家里会吃什么。",
+  "safety": "汤圆、粽子是糯米做的，两岁的孩子要切小块，大人看着吃；鞭炮、烟花由大人放。"
+ },
+ "stamp": "过节"
+}

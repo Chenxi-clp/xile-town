@@ -1,0 +1,825 @@
+{
+ "id": "academy-duiduizi",
+ "module": "academy",
+ "title": "对对子·云对雨",
+ "order": 2,
+ "cover": {
+  "art": "cloud",
+  "bg": "#e3ecf4"
+ },
+ "links": [],
+ "titleLine": [
+  "旁白",
+  "云对雨"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "cloud",
+      "x": 500,
+      "y": 260,
+      "s": 1.5,
+      "id": "cloud"
+     },
+     {
+      "art": "umbrella",
+      "x": 1000,
+      "y": 560,
+      "s": 1.2,
+      "id": "rain",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 750,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "art": "flowers",
+      "x": 1300,
+      "y": 650
+     },
+     {
+      "art": "cloud",
+      "x": 1250,
+      "y": 190,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "对对子，就是给每个词，找一个好朋友。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "天上有云，云的好朋友是雨。",
+     {
+      "do": [
+       {
+        "id": "cloud",
+        "act": "move",
+        "dx": 80
+       },
+       {
+        "id": "rain",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "云对雨。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "rain",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cloud",
+     "line": [
+      "旁白",
+      "云对雨。"
+     ],
+     "do": [
+      {
+       "id": "cloud",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "rain",
+     "line": [
+      "旁白",
+      "雨点，是云的好朋友。"
+     ],
+     "do": [
+      {
+       "id": "rain",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "weather": "snow",
+    "items": [
+     {
+      "art": "snowflake",
+      "x": 500,
+      "y": 300,
+      "s": 1.4,
+      "arg": "#9db7d6",
+      "id": "snow"
+     },
+     {
+      "art": "willow",
+      "x": 1050,
+      "y": 600,
+      "s": 1.1,
+      "id": "wind",
+      "anim": "sway"
+     },
+     {
+      "char": "tuantuan",
+      "x": 800,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     },
+     {
+      "art": "sunset",
+      "x": 1250,
+      "y": 200,
+      "id": "sunset",
+      "hidden": true
+     },
+     {
+      "art": "grass",
+      "x": 300,
+      "y": 650
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "雪的好朋友，是风。",
+     {
+      "do": [
+       {
+        "id": "snow",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "雪对风！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "wind",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "晚上的霞光，对晴朗的天空。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sunset",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "snow",
+     "line": [
+      "旁白",
+      "雪对风。"
+     ],
+     "do": [
+      {
+       "id": "snow",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "wind",
+     "line": [
+      "旁白",
+      "风一吹，柳枝摇。"
+     ],
+     "do": [
+      {
+       "id": "wind",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "wildgoose",
+      "x": 450,
+      "y": 260,
+      "s": 1,
+      "id": "goose",
+      "anim": "float"
+     },
+     {
+      "art": "bird",
+      "x": 900,
+      "y": 300,
+      "s": 0.9,
+      "id": "bird"
+     },
+     {
+      "art": "butterfly",
+      "x": 1200,
+      "y": 400,
+      "s": 0.8,
+      "arg": "#f2b632",
+      "id": "bf",
+      "anim": "float"
+     },
+     {
+      "art": "swallow",
+      "x": 1100,
+      "y": 200,
+      "id": "swallow",
+      "hidden": true
+     },
+     {
+      "art": "tree",
+      "arg": "summer",
+      "x": 1380,
+      "y": 600,
+      "s": 0.9,
+      "id": "nest"
+     },
+     {
+      "art": "cricket",
+      "x": 1000,
+      "y": 650,
+      "id": "cricket",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "来的大雁，对去的燕子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "goose",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "swallow",
+        "act": "enter",
+        "from": "left"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "回窝休息的鸟，对唱歌的虫。",
+     {
+      "do": [
+       {
+        "id": "bird",
+        "act": "move",
+        "dx": 430,
+        "dy": 250
+       },
+       {
+        "id": "cricket",
+        "act": "show"
+       },
+       {
+        "id": "cricket",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "鸟对虫，成了好朋友。",
+     {
+      "do": [
+       {
+        "id": "bird",
+        "act": "bounce"
+       },
+       {
+        "id": "bf",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "goose",
+     "line": [
+      "旁白",
+      "大雁来，燕子去。"
+     ],
+     "do": [
+      {
+       "id": "goose",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "bird",
+     "line": [
+      "旁白",
+      "小鸟，回窝睡觉。"
+     ],
+     "do": [
+      {
+       "id": "bird",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "bf",
+     "line": [
+      "旁白",
+      "小虫子，在唱歌。"
+     ],
+     "do": [
+      {
+       "id": "bf",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "turtle"
+     },
+     {
+      "art": "cloud",
+      "x": 500,
+      "y": 220,
+      "id": "c3",
+      "hidden": true
+     },
+     {
+      "art": "snowflake",
+      "arg": "#9db7d6",
+      "x": 700,
+      "y": 300,
+      "id": "s3",
+      "hidden": true
+     },
+     {
+      "art": "willow",
+      "x": 1200,
+      "y": 600,
+      "id": "w3",
+      "hidden": true
+     },
+     {
+      "art": "wildgoose",
+      "x": 450,
+      "y": 380,
+      "id": "g3",
+      "hidden": true
+     },
+     {
+      "art": "swallow",
+      "x": 1000,
+      "y": 300,
+      "id": "sw3",
+      "hidden": true
+     },
+     {
+      "art": "bird",
+      "arg": "#c0392b",
+      "x": 650,
+      "y": 450,
+      "id": "b3",
+      "hidden": true
+     },
+     {
+      "art": "cricket",
+      "x": 1050,
+      "y": 650,
+      "id": "cr3",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "云对雨，雪对风，",
+     {
+      "do": [
+       {
+        "id": "c3",
+        "act": "show"
+       },
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "晚照对晴空。",
+     {
+      "do": [
+       {
+        "id": "s3",
+        "act": "show"
+       },
+       {
+        "id": "w3",
+        "act": "show"
+       },
+       {
+        "id": "w3",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "来鸿对去燕，",
+     {
+      "do": [
+       {
+        "id": "g3",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "sw3",
+        "act": "enter",
+        "from": "left"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "宿鸟对鸣虫。",
+     {
+      "do": [
+       {
+        "id": "b3",
+        "act": "show"
+       },
+       {
+        "id": "cr3",
+        "act": "show"
+       },
+       {
+        "id": "cr3",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "这是《声律启蒙》的开头。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "天上有好多东西，点一点，它们的好朋友是谁？"
+   ],
+   "need": 4,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "cloud",
+      "x": 400,
+      "y": 220,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "darkcloud",
+      "x": 800,
+      "y": 200,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "snowflake",
+      "x": 1150,
+      "y": 260,
+      "s": 1,
+      "arg": "#9db7d6",
+      "id": "c"
+     },
+     {
+      "art": "bird",
+      "x": 600,
+      "y": 400,
+      "s": 0.9,
+      "id": "d"
+     },
+     {
+      "art": "rainbow",
+      "x": 1250,
+      "y": 420,
+      "s": 0.8,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "圆圆",
+      "云对雨。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "下雨的云，黑黑的。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "团团",
+      "雪对风。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "鸟对虫。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "彩虹，在雨后出现。"
+     ]
+    }
+   ]
+  },
+  "seedling": {
+   "t": "flip",
+   "intro": [
+    "圆圆",
+    "翻一翻，找出好朋友！"
+   ],
+   "pairs": [
+    {
+     "a": {
+      "text": "云"
+     },
+     "b": {
+      "text": "雨"
+     },
+     "line": [
+      "旁白读诗",
+      "云对雨"
+     ]
+    },
+    {
+     "a": {
+      "text": "雪"
+     },
+     "b": {
+      "text": "风"
+     },
+     "line": [
+      "旁白读诗",
+      "雪对风"
+     ]
+    },
+    {
+     "a": {
+      "text": "鸟"
+     },
+     "b": {
+      "text": "虫"
+     },
+     "line": [
+      "旁白读诗",
+      "宿鸟对鸣虫"
+     ]
+    }
+   ]
+  },
+  "tree": {
+   "t": "flip",
+   "intro": [
+    "圆圆",
+    "翻一翻，找出好朋友！"
+   ],
+   "pairs": [
+    {
+     "a": {
+      "text": "云"
+     },
+     "b": {
+      "text": "雨"
+     },
+     "line": [
+      "旁白读诗",
+      "云对雨"
+     ]
+    },
+    {
+     "a": {
+      "text": "雪"
+     },
+     "b": {
+      "text": "风"
+     },
+     "line": [
+      "旁白读诗",
+      "雪对风"
+     ]
+    },
+    {
+     "a": {
+      "text": "鸟"
+     },
+     "b": {
+      "text": "虫"
+     },
+     "line": [
+      "旁白读诗",
+      "宿鸟对鸣虫"
+     ]
+    },
+    {
+     "a": {
+      "text": "山"
+     },
+     "b": {
+      "text": "水"
+     },
+     "line": [
+      "旁白读诗",
+      "观山对玩水"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "tree": {
+   "q": [
+    "团团",
+    "对对子，为什么好玩？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "cloud",
+      "x": 600,
+      "y": 250,
+      "s": 1.4
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "对对子，要找意思相对的词。"
+    ],
+    [
+     "乌龟爷爷",
+     "天对地，云对雨，雪对风。"
+    ],
+    [
+     "乌龟爷爷",
+     "读起来，像唱歌一样好听。"
+    ],
+    [
+     "乌龟爷爷",
+     "《声律启蒙》，是教小朋友对对子的书。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "云的好朋友是谁？"
+     ],
+     "opts": [
+      {
+       "text": "雨",
+       "ok": true
+      },
+      {
+       "text": "虫"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "云对雨。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "出门看天，找一找好朋友！"
+  ],
+  "text": "出门时，和孩子一起看天上的东西，玩对对子：我说云，你说雨；我说风，你说雪。也可以自己编，比如“白天对黑夜”“大对小”。",
+  "safety": ""
+ },
+ "stamp": "对子",
+ "group": "对对子"
+}

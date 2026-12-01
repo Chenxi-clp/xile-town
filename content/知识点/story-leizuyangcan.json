@@ -1,0 +1,1186 @@
+{
+ "id": "story-leizuyangcan",
+ "module": "story",
+ "title": "嫘祖养蚕",
+ "group": "科学和发明",
+ "season": "春",
+ "cover": {
+  "art": "silkworm",
+  "bg": "#e8efd8"
+ },
+ "links": [
+  "story-huangdaopo",
+  "poem-sangchakengdaozhong",
+  "jieqi-guyu"
+ ],
+ "titleLine": [
+  "旁白",
+  "嫘祖养蚕"
+ ],
+ "stamp": "养蚕",
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "mulberry",
+      "x": 950,
+      "y": 640,
+      "s": 1.3,
+      "id": "sang"
+     },
+     {
+      "art": "woman",
+      "x": 620,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#c4605a",
+      "id": "lz",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 380,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#d8a43a",
+      "id": "hd",
+      "hidden": true
+     },
+     {
+      "art": "basket",
+      "x": 760,
+      "y": 655,
+      "s": 0.9,
+      "id": "bs"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 180,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1330,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久很久以前，传说有位嫘祖。",
+     {
+      "do": [
+       {
+        "id": "lz",
+        "act": "show"
+       },
+       {
+        "id": "lz",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "她是黄帝的妻子，《史记》里记着她的名字。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "hd",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "春天，桑树长出绿绿的叶子。",
+     {
+      "do": [
+       {
+        "id": "sang",
+        "act": "swing"
+       },
+       {
+        "id": "sang",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "嫘祖提着筐，来到桑树下。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lz",
+        "act": "walk",
+        "dx": 150
+       },
+       {
+        "id": "bs",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lz",
+     "line": [
+      "旁白",
+      "这位是嫘祖。"
+     ],
+     "do": [
+      {
+       "id": "lz",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "sang",
+     "line": [
+      "圆圆",
+      "桑树上还有紫紫的桑葚。"
+     ],
+     "do": [
+      {
+       "id": "sang",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "bs",
+     "line": [
+      "旁白",
+      "小筐子。"
+     ],
+     "do": [
+      {
+       "id": "bs",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "mulberry",
+      "x": 420,
+      "y": 640,
+      "s": 1.2,
+      "id": "sang"
+     },
+     {
+      "art": "silkworm",
+      "x": 860,
+      "y": 620,
+      "s": 1.4,
+      "id": "can",
+      "hidden": true
+     },
+     {
+      "art": "cocoon",
+      "x": 1150,
+      "y": 655,
+      "s": 0.9,
+      "id": "jian",
+      "hidden": true
+     },
+     {
+      "art": "woman",
+      "x": 660,
+      "y": 650,
+      "s": 0.95,
+      "arg": "#c4605a",
+      "id": "lz"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1380,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "传说她看见，白白的小虫在吃桑叶。",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "沙沙沙，它吃得真香！",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "bounce"
+       },
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "小虫长大了，吐出细细的丝，把自己包起来。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "包成的小白团，叫蚕茧。这小虫就是蚕。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lz",
+        "act": "nod"
+       },
+       {
+        "id": "jian",
+        "act": "show"
+       },
+       {
+        "id": "jian",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "can",
+     "line": [
+      "旁白",
+      "蚕宝宝吃桑叶。"
+     ],
+     "do": [
+      {
+       "id": "can",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "sang",
+     "line": [
+      "旁白",
+      "蚕最爱吃桑叶。"
+     ],
+     "do": [
+      {
+       "id": "sang",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "蚕宝宝，软软的。"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "bigpot",
+      "x": 720,
+      "y": 650,
+      "s": 1.1,
+      "id": "pot"
+     },
+     {
+      "art": "woman",
+      "x": 1020,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#c4605a",
+      "id": "lz"
+     },
+     {
+      "art": "stick",
+      "x": 900,
+      "y": 520,
+      "s": 0.9,
+      "id": "st",
+      "hidden": true
+     },
+     {
+      "art": "mulberry",
+      "x": 350,
+      "y": 630,
+      "s": 0.9,
+      "id": "sang"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1220,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1440,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "art": "cocoon",
+      "x": 720,
+      "y": 490,
+      "s": 0.55,
+      "id": "jian",
+      "hidden": true
+     },
+     {
+      "art": "silk",
+      "x": 480,
+      "y": 660,
+      "s": 0.9,
+      "id": "si",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "民间还传说，有蚕茧掉进了热水里。",
+     {
+      "do": [
+       {
+        "id": "pot",
+        "act": "shake"
+       },
+       {
+        "id": "jian",
+        "act": "enter",
+        "from": "top"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "嫘祖用小树枝去捞，挑起了一根丝。",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "show"
+       },
+       {
+        "id": "lz",
+        "act": "nod"
+       }
+      ],
+      "py": "léi zǔ yòng xiǎo shù zhī qù lāo tiǎo qǐ le yī gēn sī"
+     }
+    ],
+    [
+     "旁白",
+     "丝拉呀拉，越拉越长，总也拉不完！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "move",
+        "dx": 120,
+        "dy": -60
+       },
+       {
+        "id": "lz",
+        "act": "walk",
+        "dx": 80
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "原来小小的茧，藏着这么长的丝！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "si",
+        "act": "show"
+       }
+      ],
+      "py": "yuán lái xiǎo xiǎo de jiǎn cáng zhe zhè me cháng de sī"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pot",
+     "line": [
+      "旁白",
+      "热水烫，小朋友不能碰。"
+     ],
+     "do": [
+      {
+       "id": "pot",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "lz",
+     "line": [
+      "旁白",
+      "嫘祖在想办法。"
+     ],
+     "do": [
+      {
+       "id": "lz",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "丝好长呀！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "mulberry",
+      "x": 300,
+      "y": 630,
+      "s": 1,
+      "id": "sang"
+     },
+     {
+      "art": "silkworm",
+      "x": 500,
+      "y": 660,
+      "s": 0.8,
+      "id": "can"
+     },
+     {
+      "art": "loom",
+      "x": 820,
+      "y": 645,
+      "s": 1.5,
+      "id": "loom"
+     },
+     {
+      "art": "woman",
+      "x": 1070,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#c4605a",
+      "id": "lz"
+     },
+     {
+      "art": "coat",
+      "x": 1280,
+      "y": 640,
+      "s": 0.8,
+      "arg": "#e0605a",
+      "id": "ct",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 160,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "art": "silk",
+      "x": 640,
+      "y": 668,
+      "s": 0.75,
+      "id": "si",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "嫘祖教大家种桑树、养蚕。",
+     {
+      "do": [
+       {
+        "id": "sang",
+        "act": "glow"
+       },
+       {
+        "id": "can",
+        "act": "bounce"
+       }
+      ],
+      "tts": "嫘祖交大家种桑树、养蚕。",
+      "py": "léi zǔ jiāo dà jiā zhòng sāng shù yǎng cán"
+     }
+    ],
+    [
+     "旁白",
+     "蚕丝放到织布机上，织成又软又亮的绸子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "loom",
+        "act": "show"
+       },
+       {
+        "id": "lz",
+        "act": "nod"
+       },
+       {
+        "id": "si",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "人们做出了漂亮的丝绸衣服。",
+     {
+      "do": [
+       {
+        "id": "ct",
+        "act": "show"
+       },
+       {
+        "id": "ct",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "后来的人尊敬她，叫她“先蚕”。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "lz",
+        "act": "wave"
+       }
+      ],
+      "tts": "后来的人尊敬她，叫她先蚕。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "一条小小的蚕，让大家穿上了好衣裳。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "loom",
+     "line": [
+      "旁白",
+      "织布机，咔嗒咔嗒。"
+     ],
+     "do": [
+      {
+       "id": "loom",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ct",
+     "line": [
+      "圆圆",
+      "丝绸衣服真好看。"
+     ],
+     "do": [
+      {
+       "id": "ct",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "can",
+     "line": [
+      "旁白",
+      "谢谢你，蚕宝宝。"
+     ],
+     "do": [
+      {
+       "id": "can",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "蚕宝宝在哪里？点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "mulberry",
+      "x": 350,
+      "y": 640,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "silkworm",
+      "x": 760,
+      "y": 640,
+      "s": 1.5,
+      "id": "b"
+     },
+     {
+      "art": "loom",
+      "x": 1130,
+      "y": 645,
+      "s": 1.2,
+      "id": "c"
+     },
+     {
+      "art": "basket",
+      "x": 1380,
+      "y": 655,
+      "s": 1,
+      "id": "d"
+     },
+     {
+      "char": "tuantuan",
+      "x": 180,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "绿绿的桑树。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "蚕宝宝！"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "织布机。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "小筐子。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "沙沙沙，吃叶子。"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "丝绸衣服是怎么来的？排一排！"
+    ],
+    "cards": [
+     {
+      "art": "mulberry",
+      "line": [
+       "旁白",
+       "采桑叶，喂蚕宝宝。"
+      ]
+     },
+     {
+      "art": "cocoon",
+      "line": [
+       "旁白",
+       "蚕长大了，吐丝结茧。"
+      ]
+     },
+     {
+      "art": "loom",
+      "line": [
+       "旁白",
+       "抽出丝，织成绸。"
+      ]
+     },
+     {
+      "art": "coat",
+      "arg": "#e0605a",
+      "line": [
+       "旁白",
+       "做成漂亮衣服。"
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "小小的蚕，本领真大。"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "蚕宝宝最爱吃什么？"
+      ],
+      "opts": [
+       {
+        "art": "mulberry",
+        "label": "桑叶",
+        "ok": true
+       },
+       {
+        "art": "cabbage",
+        "label": "白菜"
+       },
+       {
+        "art": "lotusleaf",
+        "label": "荷叶"
+       }
+      ],
+      "after": [
+       "旁白",
+       "蚕最爱吃桑叶。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "传说嫘祖是谁的妻子？"
+     ],
+     "opts": [
+      {
+       "text": "黄帝",
+       "ok": true
+      },
+      {
+       "text": "大禹"
+      },
+      {
+       "text": "孔子"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《史记》里说，嫘祖是黄帝的妻子。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "丝绸是用什么做的？"
+     ],
+     "opts": [
+      {
+       "text": "蚕丝",
+       "ok": true
+      },
+      {
+       "text": "棉花"
+      },
+      {
+       "text": "羊毛"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是蚕吐出的丝。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "蚕吐丝以后，结成什么？"
+     ],
+     "opts": [
+      {
+       "text": "茧",
+       "ok": true
+      },
+      {
+       "text": "花"
+      },
+      {
+       "text": "果子"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "结成一个茧。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "蚕为什么要吐丝？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "silkworm",
+      "x": 700,
+      "y": 650,
+      "s": 1.7,
+      "id": "can"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1000,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1280,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "art": "cocoon",
+      "x": 460,
+      "y": 650,
+      "s": 0.9,
+      "id": "jian",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "蚕长大了，要给自己盖一间小房子。",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "它吐丝一圈一圈绕，绕成一个茧。",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "shake"
+       },
+       {
+        "id": "jian",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "它躲在里面，慢慢变样子。",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "茧里面的蚕，后来怎么样了？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "silkworm",
+      "x": 600,
+      "y": 650,
+      "s": 1.7,
+      "id": "can"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1000,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1280,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "art": "cocoon",
+      "x": 800,
+      "y": 650,
+      "s": 0.8,
+      "id": "jian",
+      "hidden": true
+     },
+     {
+      "art": "silkmoth",
+      "x": 820,
+      "y": 430,
+      "s": 0.9,
+      "id": "moth",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "蚕从小小的卵里爬出来，吃桑叶长大。",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "它要蜕几次皮，长大后结茧。",
+     {
+      "do": [
+       {
+        "id": "can",
+        "act": "shake"
+       },
+       {
+        "id": "jian",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "在茧里，它变成蛹。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "再后来，蛹变成蚕蛾钻出来，产下新的卵。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       },
+       {
+        "id": "moth",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来认识蚕丝吧！"
+  ],
+  "text": "春天可以养几条蚕宝宝，每天喂洗净擦干的桑叶，看它长大、吐丝、结茧。别的季节，就拿丝巾和棉布、毛线摸一摸，说说哪个滑、哪个软、哪个暖。",
+  "safety": "抽丝要用热水，只能大人做；摸过蚕要洗手，蚕和桑葚别随便放进嘴里；丝巾不要缠在孩子脖子上玩。"
+ }
+}

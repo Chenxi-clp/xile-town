@@ -1,0 +1,793 @@
+{
+ "id": "idiom-renzhongdaoyuan",
+ "module": "idiom",
+ "title": "任重道远",
+ "group": "故事",
+ "cover": {
+  "art": "mountain",
+  "bg": "#e8ebdb"
+ },
+ "links": [],
+ "titleLine": [
+  "旁白",
+  "任重道远"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "man",
+      "x": 650,
+      "y": 660,
+      "s": 1,
+      "id": "zz"
+     },
+     {
+      "art": "hill",
+      "x": 1100,
+      "y": 600,
+      "s": 1,
+      "id": "hill",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 300,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1250,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "孔子有个学生，叫曾子。",
+     {
+      "do": [
+       {
+        "id": "zz",
+        "act": "swing"
+       },
+       {
+        "id": "hill",
+        "act": "show"
+       }
+      ],
+      "py": "kǒng zi yǒu gè xué shēng jiào zēng zi"
+     }
+    ],
+    [
+     "旁白",
+     "有一天，曾子说了一句话。",
+     "苗树",
+     {
+      "py": "yǒu yī tiān zēng zi shuō le yī jù huà"
+     }
+    ],
+    [
+     "团团",
+     "曾子，你说什么？",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "zēng zi nǐ shuō shén me"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zz",
+     "line": [
+      "旁白",
+      "曾子，是孔子的学生。",
+      {
+       "py": "zēng zi shì kǒng zi de xué shēng"
+      }
+     ]
+    },
+    {
+     "id": "hill",
+     "line": [
+      "旁白",
+      "一座小山。"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "前面，路真长。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "man",
+      "x": 500,
+      "y": 660,
+      "s": 1,
+      "id": "zz"
+     },
+     {
+      "art": "slips",
+      "x": 420,
+      "y": 600,
+      "s": 1.2,
+      "id": "load"
+     },
+     {
+      "art": "hill",
+      "x": 900,
+      "y": 600,
+      "s": 1,
+      "id": "hill"
+     },
+     {
+      "art": "mountain",
+      "x": 1250,
+      "y": 600,
+      "s": 1.2,
+      "id": "mt",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 300,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他说：“读书人，担子重，路又远。”",
+     {
+      "do": [
+       {
+        "id": "load",
+        "act": "shake"
+       },
+       {
+        "id": "mt",
+        "act": "grow"
+       }
+      ],
+      "py": "tā shuō dú shū rén dàn zi zhòng lù yòu yuǎn"
+     }
+    ],
+    [
+     "旁白",
+     "所以，心要宽，意志要坚强。",
+     "苗树"
+    ],
+    [
+     "圆圆",
+     "担子重，路又远呀！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ],
+      "py": "dàn zi zhòng lù yòu yuǎn ya"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "load",
+     "line": [
+      "旁白",
+      "一个沉沉的担子。",
+      {
+       "py": "yí gè chén chén de dàn zi"
+      }
+     ]
+    },
+    {
+     "id": "mt",
+     "line": [
+      "旁白",
+      "远处，还有高山。"
+     ]
+    },
+    {
+     "id": "zz",
+     "line": [
+      "旁白",
+      "曾子，挑着担子。",
+      {
+       "py": "zēng zi tiāo zhe dàn zi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "man",
+      "x": 500,
+      "y": 660,
+      "s": 1,
+      "id": "zz"
+     },
+     {
+      "art": "star",
+      "x": 900,
+      "y": 350,
+      "s": 0.9,
+      "id": "st",
+      "hidden": true
+     },
+     {
+      "art": "bridge",
+      "x": 1150,
+      "y": 600,
+      "s": 1,
+      "id": "bridge"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1400,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "曾子说：“把爱人的心，当作自己的责任。”",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "show"
+       }
+      ],
+      "py": "zēng zi shuō bǎ ài rén de xīn dàng zuò zì jǐ de zé rèn"
+     }
+    ],
+    [
+     "旁白",
+     "“这担子，不重吗？要走一辈子，路不远吗？”",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zz",
+        "act": "walk",
+        "dx": 200
+       }
+      ],
+      "py": "zhè dàn zi bù zhòng ma yào zǒu yī bèi zi lù bù yuǎn ma"
+     }
+    ],
+    [
+     "团团",
+     "好重，也好远！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "心里亮亮的。"
+     ]
+    },
+    {
+     "id": "bridge",
+     "line": [
+      "旁白",
+      "一座桥，往前走。"
+     ]
+    },
+    {
+     "id": "zz",
+     "line": [
+      "旁白",
+      "曾子，一步一步走。",
+      {
+       "py": "zēng zi yí bù yí bù zǒu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "man",
+      "x": 450,
+      "y": 660,
+      "s": 1,
+      "id": "zz"
+     },
+     {
+      "art": "hill",
+      "x": 1100,
+      "y": 600,
+      "s": 1,
+      "id": "hill"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 750,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1000,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "路再远，也要一步一步地走。",
+     {
+      "do": [
+       {
+        "id": "zz",
+        "act": "walk",
+        "dx": 300
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "我们慢慢走，不着急！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ],
+      "py": "wǒ men màn màn zǒu bù zháo jí"
+     }
+    ],
+    [
+     "团团",
+     "我要走很远很远！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "你长大以后，想做什么大事？",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“任重道远”。",
+     {
+      "py": "zhè jiù shì chéng yǔ rèn zhòng dào yuǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "意思是担子很重，路又很远，责任大。",
+     "苗树",
+     {
+      "py": "yì si shì dàn zi hěn zhòng lù yòu hěn yuǎn zé rèn dà"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "常用它来说责任大，要长期努力，比如好好学习。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zz",
+     "line": [
+      "旁白",
+      "曾子，一步一步。",
+      {
+       "py": "zēng zi yí bù yí bù"
+      }
+     ]
+    },
+    {
+     "id": "hill",
+     "line": [
+      "旁白",
+      "翻过这座山。"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "慢慢走，会到的。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "远远的路，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "a"
+     },
+     {
+      "art": "hill",
+      "x": 850,
+      "y": 600,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "mountain",
+      "x": 1250,
+      "y": 600,
+      "s": 1.2,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "曾子，在赶路。",
+      {
+       "py": "zēng zi zài gǎn lù"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "一座小山。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "远处的高山。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "担子重，路又远，要怎么走？",
+       {
+        "py": "dàn zi zhòng lù yòu yuǎn yào zěn me zǒu"
+       }
+      ],
+      "opts": [
+       {
+        "art": "stone",
+        "label": "一步一步走",
+        "ok": true
+       },
+       {
+        "art": "bed",
+        "label": "躺着不动"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，一步一步，慢慢走。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "曾子说的话，是对谁说的？",
+       {
+        "py": "zēng zi shuō de huà shì duì shuí shuō de"
+       }
+      ],
+      "opts": [
+       {
+        "art": "scholar",
+        "label": "读书人",
+        "ok": true
+       },
+       {
+        "art": "rabbit",
+        "label": "小动物"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是对读书人说的，大家都要有大志气。",
+       {
+        "py": "shì duì dú shū rén shuō de dà jiā dōu yào yǒu dà zhì qì"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "任重道远，是什么意思？",
+       {
+        "py": "rèn zhòng dào yuǎn shì shén me yì si"
+       }
+      ],
+      "opts": [
+       {
+        "text": "责任大，路还很长",
+        "ok": true
+       },
+       {
+        "text": "路很近"
+       },
+       {
+        "text": "东西很轻"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是责任重大，要走很长的路。",
+       {
+        "py": "shì zé rèn zhòng dà yào zǒu hěn cháng de lù"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "曾子的名字叫什么？",
+       {
+        "py": "zēng zi de míng zì jiào shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "曾参",
+        "ok": true
+       },
+       {
+        "text": "颜回"
+       },
+       {
+        "text": "子路"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "叫曾参，字子舆，是孔子的学生。",
+       {
+        "py": "jiào zēng shēn zì zi yú shì kǒng zi de xué shēng"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "这句话，出自哪本书？"
+      ],
+      "opts": [
+       {
+        "text": "论语",
+        "ok": true
+       },
+       {
+        "text": "三字经"
+       },
+       {
+        "text": "史记"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "出自《论语·泰伯》。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "走很远的路，怎么走才不累？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "hill",
+      "x": 600,
+      "y": 600,
+      "s": 1
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "走很远的路，不要一下子跑得太快。"
+    ],
+    [
+     "乌龟爷爷",
+     "要一步一步，匀匀地走。"
+    ],
+    [
+     "乌龟爷爷",
+     "累了就歇一歇，喝点水。"
+    ],
+    [
+     "乌龟爷爷",
+     "这样，才能走得远。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "团团",
+    "马拉松，为什么不能一开始就冲刺？",
+    {
+     "py": "mǎ lā sōng wèi shén me bù néng yī kāi shǐ jiù chōng cì"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "hill",
+      "x": 600,
+      "y": 600,
+      "s": 1
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "马拉松有四十多公里，很长很长。"
+    ],
+    [
+     "乌龟爷爷",
+     "一开始跑太快，力气很快就用完了。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以跑得远的人，会先匀速跑，把力气省着用。",
+     {
+      "py": "suǒ yǐ pǎo de yuǎn de rén huì xiān yún sù pǎo bǎ lì qì shěng zhe yòng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是“耐力”。做大事，也要有耐力。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "一起去走一段路吧！"
+  ],
+  "text": "周末带孩子去公园走一段稍长的路。走累了，问问他：“怎样才能走得更远？”教孩子匀速走，累了歇一歇，不比谁走得快。",
+  "safety": "带够水，注意防晒；中途让孩子随时休息。"
+ },
+ "stamp": "任重"
+}

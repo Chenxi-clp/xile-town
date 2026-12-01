@@ -1,0 +1,741 @@
+{
+ "id": "idiom-qilingbaluo",
+ "module": "idiom",
+ "title": "七零八落",
+ "group": "数字",
+ "cover": {
+  "art": "leaf",
+  "bg": "#fbe3ec",
+  "arg": "#f6b4c4"
+ },
+ "links": [
+  "idiom-wuhuabamen",
+  "idiom-yimuliaoran"
+ ],
+ "titleLine": [
+  "旁白",
+  "七零八落",
+  {
+   "py": "qī líng bā luò"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "id": "pb",
+      "x": 560,
+      "y": 610,
+      "s": 1.1
+     },
+     {
+      "art": "leaf",
+      "id": "l1",
+      "x": 500,
+      "y": 330,
+      "s": 0.9,
+      "arg": "#f6b4c4"
+     },
+     {
+      "art": "leaf",
+      "id": "l2",
+      "x": 640,
+      "y": 300,
+      "s": 0.9,
+      "arg": "#f6b4c4"
+     },
+     {
+      "art": "darkcloud",
+      "id": "dc",
+      "x": 1050,
+      "y": 190,
+      "s": 1.3,
+      "hidden": true
+     },
+     {
+      "art": "leaf",
+      "id": "g1",
+      "x": 780,
+      "y": 650,
+      "s": 0.9,
+      "arg": "#f6b4c4",
+      "hidden": true
+     },
+     {
+      "art": "leaf",
+      "id": "g2",
+      "x": 980,
+      "y": 625,
+      "s": 0.9,
+      "arg": "#f6b4c4",
+      "hidden": true
+     },
+     {
+      "art": "leaf",
+      "id": "g3",
+      "x": 320,
+      "y": 640,
+      "s": 0.9,
+      "arg": "#f6b4c4",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 1220,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1380,
+      "y": 665,
+      "s": 0.85
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "呼呼呼，刮大风啦。",
+     {
+      "do": [
+       {
+        "id": "dc",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "pb",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "花瓣东一片、西一片，落了一地。",
+     {
+      "do": [
+       {
+        "id": "l1",
+        "act": "fall"
+       },
+       {
+        "id": "l2",
+        "act": "fall"
+       },
+       {
+        "id": "g1",
+        "act": "show"
+       },
+       {
+        "id": "g2",
+        "act": "show"
+       },
+       {
+        "id": "g3",
+        "act": "show"
+       }
+      ],
+      "py": "huā bàn dōng yī piàn xī yī piàn luò le yī dì"
+     }
+    ],
+    [
+     "圆圆",
+     "刚才开得满满的，现在七零八落。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ],
+      "py": "gāng cái kāi de mǎn mǎn de xiàn zài qī líng bā luò"
+     }
+    ],
+    [
+     "团团",
+     "花瓣到处都是！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pb",
+     "line": [
+      "旁白",
+      "桃花树摇呀摇。"
+     ]
+    },
+    {
+     "id": "dc",
+     "line": [
+      "旁白",
+      "呼，大风来了。"
+     ]
+    },
+    {
+     "id": "g1",
+     "line": [
+      "圆圆",
+      "地上的花瓣。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 300,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 1350,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "brick",
+      "id": "b1",
+      "x": 500,
+      "y": 640,
+      "s": 0.9
+     },
+     {
+      "art": "brick",
+      "id": "b2",
+      "x": 760,
+      "y": 560,
+      "s": 0.8
+     },
+     {
+      "art": "shoe",
+      "id": "sh",
+      "x": 950,
+      "y": 650,
+      "s": 0.9
+     },
+     {
+      "art": "book",
+      "id": "bk",
+      "x": 1130,
+      "y": 590,
+      "s": 1.1
+     },
+     {
+      "art": "basket",
+      "id": "bk2",
+      "x": 800,
+      "y": 665,
+      "s": 1.6,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "团团的玩具，丢得东一个、西一个。",
+     {
+      "do": [
+       {
+        "id": "b1",
+        "act": "bounce"
+       },
+       {
+        "id": "b2",
+        "act": "bounce"
+       },
+       {
+        "id": "bk",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "原来整整齐齐，现在七零八落。",
+     {
+      "do": [
+       {
+        "id": "sh",
+        "act": "shake"
+       },
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "yuán lái zhěng zhěng qí qí xiàn zài qī líng bā luò"
+     }
+    ],
+    [
+     "圆圆",
+     "我们一起收起来吧！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bk2",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "walk",
+        "dx": -200
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "收好啦，又整齐了！",
+     {
+      "do": [
+       {
+        "id": "b1",
+        "act": "hide"
+       },
+       {
+        "id": "b2",
+        "act": "hide"
+       },
+       {
+        "id": "bk",
+        "act": "hide"
+       },
+       {
+        "id": "sh",
+        "act": "hide"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“七零八落”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是东西乱糟糟，东一个西一个。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "人们常用它来说东西散乱，比如玩具七零八落，要收拾好。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bk2",
+     "line": [
+      "旁白",
+      "箩筐装玩具。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我来收！"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "一起收得快。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "东西落了一地，点一点！",
+    {
+     "py": "dōng xī luò le yī dì diǎn yì diǎn"
+    }
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "brick",
+      "id": "a",
+      "x": 350,
+      "y": 620,
+      "s": 1.2
+     },
+     {
+      "art": "book",
+      "id": "b",
+      "x": 650,
+      "y": 640,
+      "s": 1.7
+     },
+     {
+      "art": "shoe",
+      "id": "c",
+      "x": 980,
+      "y": 610,
+      "s": 1.3
+     },
+     {
+      "art": "drum",
+      "id": "d",
+      "x": 1300,
+      "y": 640,
+      "s": 1.2
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "小砖块。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "图画书。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "团团",
+      "一只鞋！"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "小鼓。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪个样子是七零八落？",
+       {
+        "py": "nǎ ge yàng zi shì qī líng bā luò"
+       }
+      ],
+      "opts": [
+       {
+        "text": "到处散着",
+        "ok": true
+       },
+       {
+        "text": "排得整齐"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，东一个西一个，就是七零八落。",
+       {
+        "py": "duì dōng yí gè xī yí gè jiù shì qī líng bā luò"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "把七零八落的玩具收进筐里。",
+     {
+      "py": "bǎ qī líng bā luò de wán jù shōu jìn kuāng lǐ"
+     }
+    ],
+    "targets": [
+     {
+      "id": "b",
+      "art": "basket",
+      "x": 800,
+      "y": 500,
+      "s": 2.4
+     }
+    ],
+    "pieces": [
+     {
+      "art": "brick",
+      "to": "b",
+      "line": [
+       "旁白",
+       "砖块回家啦。"
+      ]
+     },
+     {
+      "art": "book",
+      "to": "b",
+      "line": [
+       "旁白",
+       "书回家啦。"
+      ]
+     },
+     {
+      "art": "drum",
+      "to": "b",
+      "line": [
+       "旁白",
+       "小鼓回家啦。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "收得整整齐齐！"
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "七零八落",
+      {
+       "py": "qī líng bā luò"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "七零八落，是形容什么？",
+       {
+        "py": "qī líng bā luò shì xíng róng shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "零零散散",
+        "ok": true
+       },
+       {
+        "text": "整整齐齐"
+       },
+       {
+        "text": "又高又大"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "原来又多又整齐的东西，变得零零散散。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪句话，用对了七零八落？",
+       {
+        "py": "nǎ jù huà yòng duì le qī líng bā luò"
+       }
+      ],
+      "opts": [
+       {
+        "text": "叶子七零八落",
+        "ok": true
+       },
+       {
+        "text": "队排得七零八落齐"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，叶子被风吹得到处都是。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "七零八落",
+      {
+       "py": "qī líng bā luò"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "花瓣为什么被风一吹就落？",
+    {
+     "py": "huā bàn wèi shén me bèi fēng yī chuī jiù luò"
+    }
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "id": "pb",
+      "x": 650,
+      "y": 610,
+      "s": 1.1
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "花开久了，花瓣和花枝连得没那么紧了。"
+    ],
+    [
+     "乌龟爷爷",
+     "风一推，花瓣就掉下来。"
+    ],
+    [
+     "乌龟爷爷",
+     "花瓣落了，有的花会结出果子呢。",
+     {
+      "py": "huā bàn luò le yǒu de huā huì jiē chū guǒ zi ne"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "成语里的七和八，是在数数吗？",
+    {
+     "py": "chéng yǔ lǐ de qī hé bā shì zài shǔ shù ma"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 450,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "slips",
+      "id": "s",
+      "x": 780,
+      "y": 620,
+      "s": 1.4
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "不是真的七个、八个。"
+    ],
+    [
+     "乌龟爷爷",
+     "七和八放在一起，常常说又多又乱。"
+    ],
+    [
+     "乌龟爷爷",
+     "像七上八下、七嘴八舌。",
+     {
+      "py": "xiàng qī shàng bā xià qī zuǐ bā shé"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "七零八落，就是东西零零散散。",
+     {
+      "py": "qī líng bā luò jiù shì dōng xī líng líng sǎn sǎn"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "玩完玩具，我们来比赛收一收！"
+  ],
+  "text": "玩具散了一地时，和孩子说“七零八落啦”，一起按种类收进盒子，收完说“整整齐齐”。",
+  "safety": "地上的小零件及时收好，别让两岁的孩子放进嘴里，也防止踩到滑倒。"
+ },
+ "stamp": "零落"
+}

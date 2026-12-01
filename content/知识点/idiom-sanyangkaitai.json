@@ -1,0 +1,828 @@
+{
+ "id": "idiom-sanyangkaitai",
+ "module": "idiom",
+ "title": "三阳开泰",
+ "group": "动物",
+ "season": "春",
+ "cover": {
+  "art": "sheep",
+  "bg": "#fbe3d3"
+ },
+ "links": [
+  "festival-chunjie",
+  "jieqi-lichun",
+  "idiom-yangchangxiaodao"
+ ],
+ "titleLine": [
+  "旁白",
+  "三阳开泰"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "sheep",
+      "x": 470,
+      "y": 650,
+      "s": 1.2,
+      "id": "s1",
+      "hidden": true
+     },
+     {
+      "art": "sheep",
+      "x": 760,
+      "y": 640,
+      "s": 1.3,
+      "id": "s2",
+      "hidden": true
+     },
+     {
+      "art": "sheep",
+      "x": 1060,
+      "y": 650,
+      "s": 1.2,
+      "id": "s3",
+      "hidden": true
+     },
+     {
+      "art": "sun",
+      "x": 1350,
+      "y": 230,
+      "s": 0.9,
+      "id": "su"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 180,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1390,
+      "y": 665,
+      "s": 0.9,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一只小羊，两只小羊，三只小羊来啦！",
+     {
+      "do": [
+       {
+        "id": "s1",
+        "act": "show"
+       },
+       {
+        "id": "s2",
+        "act": "show"
+       },
+       {
+        "id": "s3",
+        "act": "show"
+       }
+      ],
+      "py": "yī zhī xiǎo yáng liǎng zhī xiǎo yáng sān zhī xiǎo yáng lái la"
+     }
+    ],
+    [
+     "旁白",
+     "太阳暖暖的，春天快到啦。",
+     {
+      "do": [
+       {
+        "id": "su",
+        "act": "glow"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "“羊”和太阳的“阳”，听起来一样。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "过年常说三阳开泰，常常画三只羊。",
+     "苗树",
+     {
+      "py": "guò nián cháng shuō sān yáng kāi tài cháng cháng huà sān zhī yáng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "s1",
+     "line": [
+      "旁白",
+      "第一只小羊，咩！"
+     ],
+     "do": [
+      {
+       "id": "s1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "line": [
+      "旁白",
+      "第二只小羊，咩咩！",
+      {
+       "py": "dì èr zhī xiǎo yáng miē miē"
+      }
+     ],
+     "do": [
+      {
+       "id": "s2",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "su",
+     "line": [
+      "团团",
+      "暖暖的太阳。"
+     ],
+     "do": [
+      {
+       "id": "su",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "house",
+      "x": 1330,
+      "y": 610,
+      "s": 1.0,
+      "id": "hs"
+     },
+     {
+      "art": "couplet",
+      "x": 1110,
+      "y": 600,
+      "s": 0.9,
+      "id": "cp",
+      "hidden": true
+     },
+     {
+      "art": "fu",
+      "x": 900,
+      "y": 380,
+      "s": 0.8,
+      "id": "fu",
+      "hidden": true
+     },
+     {
+      "art": "oldman",
+      "x": 830,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#8a3a3a",
+      "id": "om"
+     },
+     {
+      "art": "oldwoman",
+      "x": 1040,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#b04a5a",
+      "id": "ow"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 500,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 270,
+      "y": 665,
+      "s": 0.9,
+      "id": "tt"
+     },
+     {
+      "art": "redenvelope",
+      "x": 670,
+      "y": 420,
+      "s": 0.9,
+      "id": "re",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "过年啦，圆圆给爷爷奶奶拜年。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "walk",
+        "dx": 80
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "祝爷爷奶奶三阳开泰，平平安安！",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "hang"
+       },
+       {
+        "id": "fu",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       },
+       {
+        "id": "om",
+        "act": "bounce"
+       },
+       {
+        "id": "ow",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "爷爷奶奶笑眯眯，递来红包。",
+     {
+      "do": [
+       {
+        "id": "re",
+        "act": "show"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这是新年祝福：冬去春来，事事顺利。",
+     "树"
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“三阳开泰”。"
+    ],
+    [
+     "乌龟爷爷",
+     "新一年开始，吉祥好运来。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "过年的祝福话，比如春节祝大家三阳开泰。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "fu",
+     "line": [
+      "团团",
+      "红红的福字。"
+     ],
+     "do": [
+      {
+       "id": "fu",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "re",
+     "line": [
+      "圆圆",
+      "红包！谢谢爷爷奶奶。"
+     ],
+     "do": [
+      {
+       "id": "re",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "om",
+     "line": [
+      "旁白",
+      "爷爷笑哈哈。"
+     ],
+     "do": [
+      {
+       "id": "om",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "三只小羊来拜年，点一点！",
+    {
+     "py": "sān zhī xiǎo yáng lái bài nián diǎn yì diǎn"
+    }
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "sheep",
+      "x": 400,
+      "y": 650,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "sheep",
+      "x": 740,
+      "y": 650,
+      "s": 1.3,
+      "id": "b"
+     },
+     {
+      "art": "sheep",
+      "x": 1080,
+      "y": 650,
+      "s": 1.3,
+      "id": "c"
+     },
+     {
+      "art": "sun",
+      "x": 1340,
+      "y": 260,
+      "s": 0.9,
+      "id": "d"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "一只羊。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "两只羊。",
+      {
+       "py": "liǎng zhī yáng"
+      }
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "三只羊。",
+      {
+       "py": "sān zhī yáng"
+      }
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "大太阳！"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "请三只小羊回到草地上！",
+     {
+      "py": "qǐng sān zhī xiǎo yáng huí dào cǎo dì shàng"
+     }
+    ],
+    "scene": {
+     "sky": "spring",
+     "mountains": "green",
+     "ground": "spring",
+     "items": []
+    },
+    "targets": [
+     {
+      "id": "m",
+      "art": "grass",
+      "x": 800,
+      "y": 600,
+      "s": 3.2
+     }
+    ],
+    "pieces": [
+     {
+      "art": "sheep",
+      "to": "m",
+      "line": [
+       "旁白",
+       "一只小羊来啦。"
+      ]
+     },
+     {
+      "art": "sheep",
+      "to": "m",
+      "line": [
+       "旁白",
+       "两只小羊来啦。",
+       {
+        "py": "liǎng zhī xiǎo yáng lái la"
+       }
+      ]
+     },
+     {
+      "art": "sheep",
+      "to": "m",
+      "line": [
+       "旁白",
+       "三只小羊来啦。",
+       {
+        "py": "sān zhī xiǎo yáng lái la"
+       }
+      ]
+     }
+    ],
+    "done": [
+     "团团",
+     "三只小羊到齐啦！",
+     {
+      "py": "sān zhī xiǎo yáng dào qí la"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "三阳开泰的画上，常画什么？"
+      ],
+      "opts": [
+       {
+        "art": "sheep",
+        "label": "小羊",
+        "ok": true
+       },
+       {
+        "art": "pig",
+        "label": "小猪"
+       },
+       {
+        "art": "duck",
+        "label": "鸭子"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "常常画三只小羊。",
+       {
+        "py": "cháng cháng huà sān zhī xiǎo yáng"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "什么时候说三阳开泰？"
+      ],
+      "opts": [
+       {
+        "art": "fu",
+        "label": "过年",
+        "ok": true
+       },
+       {
+        "art": "watermelon",
+        "label": "吃西瓜"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "过新年的时候，用它送祝福。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "跟我一起读一读吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "三阳开泰"
+     ],
+     [
+      "旁白读诗",
+      "三阳开泰，平平安安。"
+     ]
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "三阳开泰里，写的是哪个字？"
+      ],
+      "opts": [
+       {
+        "text": "阳",
+        "ok": true
+       },
+       {
+        "text": "羊"
+       },
+       {
+        "text": "洋"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "写的是太阳的阳，画羊是因为读音一样。"
+      ]
+     },
+     {
+      "q": [
+       "乌龟爷爷",
+       "三阳开泰，是什么话？"
+      ],
+      "opts": [
+       {
+        "art": "redenvelope",
+        "label": "新年吉祥话",
+        "ok": true
+       },
+       {
+        "art": "sadkid",
+        "label": "难过的话"
+       },
+       {
+        "art": "darkcloud",
+        "label": "说要下雨"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是祝新年顺利吉祥的话。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "三阳开泰的“泰”，是什么意思？"
+      ],
+      "opts": [
+       {
+        "art": "happykids",
+        "label": "平安顺利",
+        "ok": true
+       },
+       {
+        "art": "darkcloud",
+        "label": "天要黑了"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "泰，就是平安、顺利、通畅。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么画三只羊？",
+    {
+     "py": "wèi shén me huà sān zhī yáng"
+    }
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "sheep",
+      "x": 420,
+      "y": 650,
+      "s": 1.1,
+      "id": "a"
+     },
+     {
+      "art": "sheep",
+      "x": 660,
+      "y": 650,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "sheep",
+      "x": 900,
+      "y": 650,
+      "s": 1.1,
+      "id": "c"
+     },
+     {
+      "art": "sun",
+      "x": 700,
+      "y": 280,
+      "s": 0.8,
+      "id": "d"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "“阳”和“羊”，读起来一模一样。"
+    ],
+    [
+     "乌龟爷爷",
+     "人们画三只羊，就代表“三阳”。",
+     {
+      "py": "rén men huà sān zhī yáng jiù dài biǎo sān yáng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "盼着太阳暖和，新年平安又顺利。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "“三阳”是三个太阳吗？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "bagua",
+      "x": 520,
+      "y": 620,
+      "s": 1.3,
+      "id": "bg"
+     },
+     {
+      "art": "sun",
+      "x": 880,
+      "y": 380,
+      "s": 1.0,
+      "id": "su"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "三阳可不是三个太阳。"
+    ],
+    [
+     "乌龟爷爷",
+     "冬至过后，白天一天比一天长，古人说阳气回来了。",
+     {
+      "py": "dōng zhì guò hòu bái tiān yī tiān bǐ yī tiān cháng gǔ rén shuō yáng qì huí lái le"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "古书《周易》里有个“泰卦”，代表农历正月。"
+    ],
+    [
+     "乌龟爷爷",
+     "它下面有三道阳线，所以叫三阳开泰。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们画三只小羊送祝福吧！",
+   {
+    "py": "wǒ men huà sān zhī xiǎo yáng sòng zhù fú ba"
+   }
+  ],
+  "text": "过年或立春时，和孩子一起画三只小羊（用棉花团粘在纸上当羊毛也很好玩），送给长辈，并说一句“祝您三阳开泰”。",
+  "safety": "胶水和棉花别放进嘴里，两岁的弟弟要大人看着。"
+ },
+ "stamp": "开泰"
+}

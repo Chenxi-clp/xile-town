@@ -1,0 +1,920 @@
+{
+ "id": "story-wangxizhichimo",
+ "title": "王羲之吃墨",
+ "season": "春",
+ "cover": {
+  "art": "inkstone",
+  "bg": "#e8e2d0"
+ },
+ "links": [
+  "story-wangxianzhixiewanshibagangshui",
+  "story-huaisubajiaolianzi"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 650,
+      "s": 1.5,
+      "id": "tb"
+     },
+     {
+      "art": "inkstone",
+      "x": 700,
+      "y": 560,
+      "s": 0.9,
+      "id": "ink"
+     },
+     {
+      "art": "brush",
+      "x": 900,
+      "y": 560,
+      "s": 0.9,
+      "id": "br"
+     },
+     {
+      "art": "paper",
+      "x": 1050,
+      "y": 560,
+      "s": 0.8,
+      "id": "pp"
+     },
+     {
+      "art": "kid",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "wang"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，有个小朋友叫王羲之。",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu gè xiǎo péng yǒu jiào wáng xī zhī"
+     }
+    ],
+    [
+     "旁白",
+     "他最爱写毛笔字，天天练。",
+     {
+      "do": [
+       {
+        "id": "br",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "桌上有砚台，还有毛笔！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "zhuō shàng yǒu yàn tāi hái yǒu máo bǐ"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ink",
+     "line": [
+      "旁白",
+      "砚台里有黑黑的墨。",
+      {
+       "py": "yàn tāi lǐ yǒu hēi hēi de mò"
+      }
+     ],
+     "do": [
+      {
+       "id": "ink",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "br",
+     "line": [
+      "旁白",
+      "一支毛笔。"
+     ],
+     "do": [
+      {
+       "id": "br",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "他写得可认真了！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 650,
+      "s": 1.5,
+      "id": "tb"
+     },
+     {
+      "art": "inkstone",
+      "x": 700,
+      "y": 560,
+      "s": 0.9,
+      "id": "ink"
+     },
+     {
+      "art": "bowl",
+      "x": 920,
+      "y": 560,
+      "s": 0.8,
+      "id": "bowl",
+      "hidden": true
+     },
+     {
+      "art": "kid",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "wang"
+     },
+     {
+      "art": "boy",
+      "x": 1250,
+      "y": 650,
+      "s": 0.9,
+      "id": "ser"
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他写呀写，写得忘了吃饭。",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "书童端来了馒头，还有一碗蒜泥。",
+     {
+      "do": [
+       {
+        "id": "ser",
+        "act": "walk",
+        "dx": -250
+       },
+       {
+        "id": "bowl",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "“公子，快吃吧！”",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ser",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "饭菜都要凉啦！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bowl",
+     "line": [
+      "旁白",
+      "一碗蒜泥，是吃馒头用的。"
+     ],
+     "do": [
+      {
+       "id": "bowl",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "ser",
+     "line": [
+      "旁白",
+      "书童在催他吃饭。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "快吃快吃！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 650,
+      "s": 1.5,
+      "id": "tb"
+     },
+     {
+      "art": "inkstone",
+      "x": 700,
+      "y": 560,
+      "s": 0.9,
+      "id": "ink"
+     },
+     {
+      "art": "bowl",
+      "x": 920,
+      "y": 560,
+      "s": 0.8,
+      "id": "bowl"
+     },
+     {
+      "art": "kid",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "wang"
+     },
+     {
+      "art": "boy",
+      "x": 1250,
+      "y": 650,
+      "s": 0.9,
+      "id": "ser"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "王羲之一边想着字，一边伸手拿馒头。",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "nod"
+       }
+      ],
+      "py": "wáng xī zhī yī biān xiǎng zhe zì yī biān shēn shǒu ná mán tou"
+     }
+    ],
+    [
+     "旁白",
+     "他把馒头，蘸在了砚台的墨汁里！",
+     {
+      "do": [
+       {
+        "id": "ink",
+        "act": "shake"
+       },
+       {
+        "id": "wang",
+        "act": "bounce"
+       }
+      ],
+      "py": "tā bǎ mán tou zhàn zài le yàn tāi de mò zhī lǐ"
+     }
+    ],
+    [
+     "旁白",
+     "吃进嘴里，嘴巴黑黑的，他还说：“今天的蒜泥，真香！”",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ser",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "哈哈，那是墨汁，不能吃！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ink",
+     "line": [
+      "旁白",
+      "砚台里，是黑黑的墨汁。",
+      {
+       "py": "yàn tāi lǐ shì hēi hēi de mò zhī"
+      }
+     ],
+     "do": [
+      {
+       "id": "ink",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "wang",
+     "line": [
+      "旁白",
+      "他写字写得太入迷了。"
+     ],
+     "do": [
+      {
+       "id": "wang",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "ser",
+     "line": [
+      "旁白",
+      "书童看得直笑。"
+     ],
+     "do": [
+      {
+       "id": "ser",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 650,
+      "s": 1.5,
+      "id": "tb"
+     },
+     {
+      "art": "inkstone",
+      "x": 650,
+      "y": 560,
+      "s": 0.9,
+      "id": "ink"
+     },
+     {
+      "art": "brush",
+      "x": 930,
+      "y": 560,
+      "s": 0.9,
+      "id": "br"
+     },
+     {
+      "art": "kid",
+      "x": 430,
+      "y": 650,
+      "s": 1,
+      "id": "wang"
+     },
+     {
+      "art": "man",
+      "x": 1280,
+      "y": 650,
+      "s": 1,
+      "id": "man",
+      "arg": "#8a6a3c"
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1500,
+      "y": 660,
+      "s": 0.7,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "王羲之练字，用的力气可大了。",
+     {
+      "do": [
+       {
+        "id": "br",
+        "act": "swing"
+       }
+      ],
+      "py": "wáng xī zhī liàn zì yòng de lì qì kě dà le"
+     }
+    ],
+    [
+     "旁白",
+     "传说，他在木板上写的字，工匠削掉一层又一层，墨还透进木头里很深。",
+     {
+      "do": [
+       {
+        "id": "man",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "这就是成语“入木三分”。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "原来，认真练到入迷，字就有力气。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "br",
+     "line": [
+      "旁白",
+      "毛笔写得有力气。"
+     ],
+     "do": [
+      {
+       "id": "br",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "man",
+     "line": [
+      "旁白",
+      "工匠大吃一惊。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "入木三分！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "桌上的文房宝贝，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 650,
+      "s": 1.6,
+      "id": "t"
+     },
+     {
+      "art": "inkstone",
+      "x": 620,
+      "y": 560,
+      "s": 1,
+      "id": "a"
+     },
+     {
+      "art": "brush",
+      "x": 820,
+      "y": 560,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "paper",
+      "x": 1000,
+      "y": 560,
+      "s": 0.9,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "砚台，黑黑的墨！",
+      {
+       "py": "yàn tāi hēi hēi de mò"
+      }
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "毛笔，软软的。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "白白的纸。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "王羲之把馒头蘸进了什么里？",
+       {
+        "py": "wáng xī zhī bǎ mán tou zhàn jìn le shén me lǐ"
+       }
+      ],
+      "opts": [
+       {
+        "art": "inkstone",
+        "label": "砚台",
+        "ok": true
+       },
+       {
+        "art": "bowl",
+        "label": "汤碗"
+       }
+      ],
+      "after": [
+       "旁白",
+       "蘸在砚台的墨汁里了。",
+       {
+        "py": "zhàn zài yàn tāi de mò zhī lǐ le"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "王羲之为什么忘了吃饭？",
+       {
+        "py": "wáng xī zhī wèi shén me wàng le chī fàn"
+       }
+      ],
+      "opts": [
+       {
+        "text": "写字太入迷",
+        "ok": true
+       },
+       {
+        "text": "不饿还想玩"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他写字写得太专心了。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "“入木三分”最早，说的是谁的字？"
+      ],
+      "opts": [
+       {
+        "text": "王羲之",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "孔子"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "传说是王羲之，字写得有力气，墨汁透进木头很深。",
+       {
+        "py": "chuán shuō shì wáng xī zhī zì xiě de yǒu lì qì mò zhī tòu jìn mù tou hěn shēn"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“入木三分”，后来还可以比喻什么？"
+      ],
+      "opts": [
+       {
+        "text": "看问题看得很深",
+        "ok": true
+       },
+       {
+        "text": "跑得很快"
+       },
+       {
+        "text": "吃得很多"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "形容分析问题，深刻透彻。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "王羲之被后人叫做什么？",
+       {
+        "py": "wáng xī zhī bèi hòu rén jiào zuò shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "书圣",
+        "ok": true
+       },
+       {
+        "text": "诗仙"
+       },
+       {
+        "text": "画圣"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "书圣，意思是写字写得特别好的人。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "墨汁为什么是黑色的，还不能吃？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "inkstone",
+      "x": 600,
+      "y": 640,
+      "s": 1.2,
+      "id": "k"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "墨是用烟灰和胶做成的，磨开了，水就变黑。"
+    ],
+    [
+     "乌龟爷爷",
+     "墨汁是写字用的，不是吃的东西，小朋友不能尝。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "写在纸上的墨，为什么不会掉色？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "inkstone",
+      "x": 600,
+      "y": 640,
+      "s": 1.2,
+      "id": "k"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "墨里有很细很细的黑炭粒，会渗进纸里的小缝。"
+    ],
+    [
+     "乌龟爷爷",
+     "里面的胶，干了以后，把炭粒牢牢粘在纸上。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以古时候的字，过了上千年，还是黑黑的。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们学王羲之，用水写大字！",
+   {
+    "py": "wǒ men xué wáng xī zhī yòng shuǐ xiě dà zì"
+   }
+  ],
+  "text": "用大毛笔或海绵刷蘸清水，在院子的地砖或黑板上写字，如“一、二、人、大”，水干了再写。小一点的孩子可以随便画线。强调：认真写字，不吃、不尝任何颜料。",
+  "safety": "只用清水；墨汁、颜料不能入口，大人收好；玩水后擦干地面防滑。"
+ },
+ "stamp": "吃墨",
+ "module": "idiom",
+ "group": "故事",
+ "titleLine": [
+  "旁白",
+  "王羲之吃墨",
+  {
+   "py": "wáng xī zhī chī mò"
+  }
+ ]
+}

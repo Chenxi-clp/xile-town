@@ -1,0 +1,919 @@
+{
+ "id": "story-liuanyudoufu",
+ "title": "刘安与豆腐",
+ "season": "冬",
+ "cover": {
+  "art": "tofu",
+  "bg": "#f1ece0"
+ },
+ "links": [
+  "story-huangdaopo",
+  "story-lubanqiziyunshifamingsan"
+ ],
+ "titleLine": [
+  "旁白",
+  "刘安与豆腐",
+  {
+   "py": "liú ān yǔ dòu fǔ"
+  }
+ ],
+ "stamp": "豆腐",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "la",
+      "arg": "#6a4a8c"
+     },
+     {
+      "art": "peaks",
+      "x": 450,
+      "y": 540,
+      "s": 1.2,
+      "id": "pk"
+     },
+     {
+      "art": "house",
+      "x": 1300,
+      "y": 610,
+      "s": 0.9,
+      "id": "hs"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "古时候，有一位淮南王，叫刘安。",
+     {
+      "do": [
+       {
+        "id": "la",
+        "act": "wave"
+       }
+      ],
+      "py": "gǔ shí hòu yǒu yī wèi huái nán wáng jiào liú ān"
+     }
+    ],
+    [
+     "旁白",
+     "他住在八公山下，爱吃好吃的，爱试新办法。",
+     {
+      "do": [
+       {
+        "id": "la",
+        "act": "nod"
+       }
+      ],
+      "py": "tā zhù zài bā gōng shān xià ài chī hǎo chī de ài shì xīn bàn fǎ"
+     }
+    ],
+    [
+     "旁白",
+     "人们说，豆腐，就是他想出来的。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "la",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "la",
+     "line": [
+      "旁白",
+      "这位是刘安。",
+      {
+       "py": "zhè wèi shì liú ān"
+      }
+     ],
+     "do": [
+      {
+       "id": "la",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "pk",
+     "line": [
+      "旁白",
+      "山不高，叫八公山。",
+      {
+       "py": "shān bù gāo jiào bā gōng shān"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "豆腐，是他做的吗？"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "bowl",
+      "x": 450,
+      "y": 640,
+      "s": 1.2,
+      "id": "bw"
+     },
+     {
+      "art": "millstone",
+      "x": 850,
+      "y": 640,
+      "s": 1.3,
+      "id": "ms"
+     },
+     {
+      "art": "man",
+      "x": 1250,
+      "y": 650,
+      "s": 1,
+      "id": "la",
+      "arg": "#6a4a8c"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "黄豆泡软，放进石磨里，转呀转。",
+     {
+      "do": [
+       {
+        "id": "ms",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "磨出来，白白的汁水，叫豆浆。",
+     {
+      "do": [
+       {
+        "id": "bw",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "把豆浆倒进锅里，用火慢慢烧开。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "la",
+        "act": "swing"
+       }
+      ],
+      "py": "bǎ dòu jiāng dào jìn guō lǐ yòng huǒ màn màn shāo kāi"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ms",
+     "line": [
+      "旁白",
+      "石磨，转呀转，磨豆子。"
+     ],
+     "do": [
+      {
+       "id": "ms",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "bw",
+     "line": [
+      "旁白",
+      "白白的豆浆。"
+     ],
+     "do": [
+      {
+       "id": "bw",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我也想转石磨！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "jar",
+      "x": 450,
+      "y": 640,
+      "s": 1,
+      "id": "jr"
+     },
+     {
+      "art": "tofu",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "tf",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 1250,
+      "y": 650,
+      "s": 1,
+      "id": "la",
+      "arg": "#6a4a8c"
+     },
+     {
+      "art": "fire",
+      "x": 800,
+      "y": 650,
+      "s": 0.8,
+      "id": "fr"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "烧开的豆浆里，加一点点盐卤。",
+     {
+      "do": [
+       {
+        "id": "jr",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "豆浆变啦，一块一块地凝在一起。",
+     {
+      "do": [
+       {
+        "id": "fr",
+        "act": "hide"
+       },
+       {
+        "id": "tf",
+        "act": "show"
+       }
+      ],
+      "py": "dòu jiāng biàn la yī kuài yī kuài de níng zài yì qǐ"
+     }
+    ],
+    [
+     "旁白",
+     "压一压，就成了白白嫩嫩的豆腐。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tf",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "jr",
+     "line": [
+      "旁白",
+      "盐卤，只加一点点。"
+     ],
+     "do": [
+      {
+       "id": "jr",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tf",
+     "line": [
+      "旁白",
+      "白白嫩嫩的豆腐。"
+     ],
+     "do": [
+      {
+       "id": "tf",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "la",
+     "line": [
+      "旁白",
+      "刘安，笑眯眯。",
+      {
+       "py": "liú ān xiào mī mī"
+      }
+     ],
+     "do": [
+      {
+       "id": "la",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "tofu",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "tf"
+     },
+     {
+      "char": "turtle",
+      "x": 450,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "art": "bowl",
+      "x": 1150,
+      "y": 640,
+      "s": 1.1,
+      "id": "bw"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这是民间的传说，不一定是真的。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "zhè shì mín jiān de chuán shuō bù yí dìng shì zhēn de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "不过，豆腐在中国，已经吃了一千多年啦。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tf",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "豆子变成豆腐，是古人的好办法。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bw",
+        "act": "glow"
+       }
+      ],
+      "py": "dòu zi biàn chéng dòu fǔ shì gǔ rén de hǎo bàn fǎ"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tf",
+     "line": [
+      "旁白",
+      "豆腐，软软的。"
+     ],
+     "do": [
+      {
+       "id": "tf",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "bw",
+     "line": [
+      "旁白",
+      "一碗豆腐汤。"
+     ],
+     "do": [
+      {
+       "id": "bw",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "你吃过豆腐吗？"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "石磨、豆浆、豆腐，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "millstone",
+      "x": 450,
+      "y": 640,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "bowl",
+      "x": 850,
+      "y": 640,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "tofu",
+      "x": 1200,
+      "y": 640,
+      "s": 1.2,
+      "id": "c"
+     },
+     {
+      "art": "jar",
+      "x": 1450,
+      "y": 640,
+      "s": 1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "石磨，转呀转。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "白白的豆浆。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "软软的豆腐。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "小罐子里是盐卤。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "豆腐是怎么做出来的？排一排！"
+    ],
+    "cards": [
+     {
+      "art": "millstone",
+      "line": [
+       "旁白",
+       "黄豆放进石磨里，磨成浆。"
+      ]
+     },
+     {
+      "art": "bowl",
+      "line": [
+       "旁白",
+       "豆浆烧开，白白的。"
+      ]
+     },
+     {
+      "art": "jar",
+      "line": [
+       "旁白",
+       "加一点点盐卤。"
+      ]
+     },
+     {
+      "art": "tofu",
+      "line": [
+       "旁白",
+       "压成一块一块的豆腐。"
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "豆腐，做好啦！",
+     {
+      "py": "dòu fǔ zuò hǎo la"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "豆腐，是用什么做的？"
+      ],
+      "opts": [
+       {
+        "art": "millstone",
+        "label": "黄豆",
+        "ok": true
+       },
+       {
+        "art": "rice",
+        "arg": true,
+        "label": "大米"
+       },
+       {
+        "art": "fish",
+        "label": "小鱼"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是黄豆，磨成浆，再变成豆腐。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "传说，豆腐是谁发明的？",
+      {
+       "py": "chuán shuō dòu fǔ shì shuí fā míng de"
+      }
+     ],
+     "opts": [
+      {
+       "text": "刘安",
+       "ok": true
+      },
+      {
+       "text": "鲁班"
+      },
+      {
+       "text": "孔融"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "传说是淮南王刘安。",
+      {
+       "py": "chuán shuō shì huái nán wáng liú ān"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "把豆浆变成豆腐，要加什么？"
+     ],
+     "opts": [
+      {
+       "text": "盐卤",
+       "ok": true
+      },
+      {
+       "text": "糖"
+      },
+      {
+       "text": "醋和辣椒"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "加一点盐卤，豆浆就凝成块。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "关于刘安发明豆腐，书里有明确记载吗？",
+      {
+       "py": "guān yú liú ān fā míng dòu fǔ shū lǐ yǒu míng què jì zǎi ma"
+      }
+     ],
+     "opts": [
+      {
+       "text": "没有，是传说",
+       "ok": true
+      },
+      {
+       "text": "有，写得很清楚"
+      },
+      {
+       "text": "是孔子说的"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是民间传说，我们听一听，不一定是真的。",
+      {
+       "py": "shì mín jiān chuán shuō wǒ men tīng yī tīng bù yí dìng shì zhēn de"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "豆浆为什么会变成豆腐？",
+    {
+     "py": "dòu jiāng wèi shén me huì biàn chéng dòu fǔ"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "bowl",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "豆浆里，有很多很小很小的豆子成分。",
+     {
+      "py": "dòu jiāng lǐ yǒu hěn duō hěn xiǎo hěn xiǎo de dòu zi chéng fēn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "加上一点盐卤，它们就手拉手，抱在一起，变成了块。"
+    ],
+    [
+     "乌龟爷爷",
+     "压一压，挤掉水，就是豆腐。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "盐卤是怎么让豆浆变块的？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "jar",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "豆浆里，有一种很小的蛋白质，平时分散在水里。",
+     {
+      "py": "dòu jiāng lǐ yǒu yī zhǒng hěn xiǎo de dàn bái zhì píng shí fēn sàn zài shuǐ lǐ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "盐卤里有镁、钙等盐，它们会让蛋白质聚到一起。",
+     {
+      "py": "yán lǔ lǐ yǒu měi gài děng yán tā men huì ràng dàn bái zhì jù dào yì qǐ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "聚起来的蛋白质，把水包在里面，就成了嫩嫩的豆腐脑。"
+    ],
+    [
+     "乌龟爷爷",
+     "压掉一些水，就是豆腐。做豆腐的办法，后来传到了很多国家。",
+     {
+      "py": "yā diào yī xiē shuǐ jiù shì dòu fǔ zuò dòu fǔ de bàn fǎ hòu lái chuán dào le hěn duō guó jiā"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来尝尝豆腐和豆浆！",
+   {
+    "py": "wǒ men lái cháng cháng dòu fǔ hé dòu jiāng"
+   }
+  ],
+  "text": "买一块嫩豆腐，让孩子摸一摸软不软、看一看白不白。大人把豆腐切成小丁，拌一点点酱油或蒸熟当小菜；再喝一杯温的豆浆。比一比：豆浆是水一样的，豆腐是一块一块的。",
+  "safety": "豆腐切小丁，大人看着吃，防噎；豆浆要放温再喝，防烫；有大豆过敏的孩子不吃；热锅和灶火只有大人操作。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

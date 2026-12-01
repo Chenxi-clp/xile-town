@@ -1,0 +1,1265 @@
+{
+ "id": "poem-beishan",
+ "module": "poem",
+ "title": "北山",
+ "group": "江西",
+ "season": "春",
+ "cover": {
+  "art": "peachblossom",
+  "bg": "#f6e4e8"
+ },
+ "links": [
+  "jieqi-guyu",
+  "poem-pochuanguazhou",
+  "poem-meihua",
+  "poem-chuxiajishi"
+ ],
+ "titleLine": [
+  "旁白",
+  "北山"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "mountain",
+      "x": 1000,
+      "y": 590,
+      "s": 1.5,
+      "id": "mt"
+     },
+     {
+      "art": "man",
+      "x": 640,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#6a5a8a",
+      "id": "wang",
+      "hidden": true
+     },
+     {
+      "art": "thatchhut",
+      "x": 320,
+      "y": 610,
+      "s": 0.8,
+      "arg": false,
+      "id": "hut"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 180,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "王安石是我们江西临川人。",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他是宋朝的大官，也是大诗人。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "年纪大了以后，他住在南京。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "hut",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他常常去北山走一走，北山就是钟山。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "walk",
+        "dx": 150
+       },
+       {
+        "id": "mt",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "春天的北山，绿绿的！",
+     {
+      "do": [
+       {
+        "id": "mt",
+        "act": "glow"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "wang",
+     "line": [
+      "旁白",
+      "王安石去看春天啦。"
+     ],
+     "do": [
+      {
+       "id": "wang",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "mt",
+     "line": [
+      "旁白",
+      "这就是北山。"
+     ],
+     "do": [
+      {
+       "id": "mt",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也想爬山！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "mountain",
+      "x": 480,
+      "y": 540,
+      "s": 1.4,
+      "id": "mt"
+     },
+     {
+      "art": "stream",
+      "x": 560,
+      "y": 590,
+      "s": 1.1,
+      "id": "st",
+      "hidden": true
+     },
+     {
+      "art": "pond",
+      "x": 900,
+      "y": 655,
+      "s": 2.4,
+      "id": "pd"
+     },
+     {
+      "art": "duckling",
+      "x": 900,
+      "y": 640,
+      "s": 0.8,
+      "id": "dk",
+      "anim": "swim"
+     },
+     {
+      "art": "willow",
+      "x": 1250,
+      "y": 620,
+      "s": 1,
+      "id": "wl"
+     },
+     {
+      "art": "sun",
+      "x": 1330,
+      "y": 170,
+      "s": 0.7,
+      "id": "sun"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 220,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "北山输绿涨横陂，",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "show"
+       }
+      ],
+      "py": "běi shān shū lǜ zhǎng héng bēi",
+      "tts": "北山输绿掌横杯，"
+     }
+    ],
+    [
+     "旁白",
+     "北山送来绿绿的春水，把池塘涨得满满的。",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "glow"
+       },
+       {
+        "id": "pd",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "直堑回塘滟滟时。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "pd",
+        "act": "glow"
+       }
+      ],
+      "py": "zhí qiàn huí táng yàn yàn shí"
+     }
+    ],
+    [
+     "旁白",
+     "直直的水沟，弯弯的池塘，水面亮闪闪。",
+     {
+      "do": [
+       {
+        "id": "pd",
+        "act": "glow"
+       },
+       {
+        "id": "dk",
+        "act": "move",
+        "dx": 150
+       },
+       {
+        "id": "sun",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pd",
+     "line": [
+      "旁白",
+      "池塘里的水亮闪闪。"
+     ],
+     "do": [
+      {
+       "id": "pd",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "dk",
+     "line": [
+      "团团",
+      "小鸭子游泳啦！"
+     ],
+     "do": [
+      {
+       "id": "dk",
+       "act": "move",
+       "dx": -150
+      }
+     ]
+    },
+    {
+     "id": "wl",
+     "line": [
+      "旁白",
+      "柳条垂到水边。"
+     ],
+     "do": [
+      {
+       "id": "wl",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "weather": "petals",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 480,
+      "y": 630,
+      "s": 1.1,
+      "id": "pk"
+     },
+     {
+      "art": "man",
+      "x": 760,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#6a5a8a",
+      "id": "wang"
+     },
+     {
+      "art": "grass",
+      "x": 1050,
+      "y": 655,
+      "s": 1.4,
+      "id": "gr",
+      "hidden": true
+     },
+     {
+      "art": "flowers",
+      "x": 1180,
+      "y": 655,
+      "s": 1.2,
+      "id": "fl",
+      "hidden": true
+     },
+     {
+      "art": "sunset",
+      "x": 1350,
+      "y": 230,
+      "s": 0.8,
+      "id": "ss",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 960,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "细数落花因坐久，",
+     "苗树",
+     {
+      "py": "xì shǔ luò huā yīn zuò jiǔ",
+      "tts": "细暑落花因坐久，"
+     }
+    ],
+    [
+     "旁白",
+     "他一片一片地数落下的花瓣，坐了好久好久。",
+     {
+      "do": [
+       {
+        "id": "pk",
+        "act": "swing"
+       },
+       {
+        "id": "wang",
+        "act": "nod"
+       },
+       {
+        "id": "wang",
+        "act": "nod"
+       },
+       {
+        "id": "pk",
+        "act": "shake"
+       }
+      ],
+      "py": "tā yī piàn yī piàn de shǔ luò xià de huā bàn zuò le hǎo jiǔ hǎo jiǔ"
+     }
+    ],
+    [
+     "旁白读诗",
+     "缓寻芳草得归迟。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gr",
+        "act": "show"
+       },
+       {
+        "id": "fl",
+        "act": "show"
+       }
+      ],
+      "py": "huǎn xún fāng cǎo dé guī chí"
+     }
+    ],
+    [
+     "旁白",
+     "他又慢慢地找香草，很晚才回家。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gr",
+        "act": "show"
+       },
+       {
+        "id": "wang",
+        "act": "walk",
+        "dx": 200
+       },
+       {
+        "id": "ss",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "一片，两片，三片！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "bounce"
+       },
+       {
+        "id": "gr",
+        "act": "show"
+       },
+       {
+        "id": "fl",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pk",
+     "line": [
+      "旁白",
+      "花瓣飘呀飘。"
+     ],
+     "do": [
+      {
+       "id": "pk",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "wang",
+     "line": [
+      "旁白",
+      "他看得很仔细。"
+     ],
+     "do": [
+      {
+       "id": "wang",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我来数花瓣！",
+      {
+       "py": "wǒ lái shǔ huā bàn"
+      }
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "weather": "petals",
+    "items": [
+     {
+      "art": "mountain",
+      "x": 1100,
+      "y": 570,
+      "s": 1.2,
+      "id": "mt"
+     },
+     {
+      "art": "pond",
+      "x": 1050,
+      "y": 640,
+      "s": 1.7,
+      "id": "pd"
+     },
+     {
+      "art": "peachblossom",
+      "x": 360,
+      "y": 630,
+      "s": 1,
+      "id": "pk"
+     },
+     {
+      "art": "man",
+      "x": 600,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#6a5a8a",
+      "id": "wang"
+     },
+     {
+      "art": "grass",
+      "x": 780,
+      "y": 658,
+      "s": 1.2,
+      "id": "gr"
+     },
+     {
+      "char": "tuantuan",
+      "x": 180,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1430,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "北山输绿涨横陂，",
+     {
+      "do": [
+       {
+        "id": "mt",
+        "act": "glow"
+       },
+       {
+        "id": "pd",
+        "act": "glow"
+       }
+      ],
+      "py": "běi shān shū lǜ zhǎng héng bēi",
+      "tts": "北山输绿掌横杯，"
+     }
+    ],
+    [
+     "旁白读诗",
+     "直堑回塘滟滟时。",
+     {
+      "do": [
+       {
+        "id": "pd",
+        "act": "swing"
+       }
+      ],
+      "py": "zhí qiàn huí táng yàn yàn shí"
+     }
+    ],
+    [
+     "旁白读诗",
+     "细数落花因坐久，",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "nod"
+       },
+       {
+        "id": "pk",
+        "act": "swing"
+       }
+      ],
+      "py": "xì shǔ luò huā yīn zuò jiǔ",
+      "tts": "细暑落花因坐久，"
+     }
+    ],
+    [
+     "旁白读诗",
+     "缓寻芳草得归迟。",
+     {
+      "do": [
+       {
+        "id": "wang",
+        "act": "walk",
+        "dx": 150
+       },
+       {
+        "id": "gr",
+        "act": "glow"
+       }
+      ],
+      "py": "huǎn xún fāng cǎo dé guī chí"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "mt",
+     "line": [
+      "旁白",
+      "北山青青的。"
+     ],
+     "do": [
+      {
+       "id": "mt",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "wang",
+     "line": [
+      "乌龟爷爷",
+      "慢慢看，就能看见好多美。"
+     ],
+     "do": [
+      {
+       "id": "wang",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "春天的北山，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "weather": "petals",
+    "items": [
+     {
+      "art": "mountain",
+      "x": 320,
+      "y": 590,
+      "s": 1.1,
+      "id": "a"
+     },
+     {
+      "art": "pond",
+      "x": 700,
+      "y": 650,
+      "s": 1.4,
+      "id": "b"
+     },
+     {
+      "art": "duckling",
+      "x": 700,
+      "y": 635,
+      "s": 0.9,
+      "id": "c",
+      "anim": "swim"
+     },
+     {
+      "art": "peachblossom",
+      "x": 1100,
+      "y": 630,
+      "s": 0.95,
+      "id": "d"
+     },
+     {
+      "art": "grass",
+      "x": 1330,
+      "y": 655,
+      "s": 1.4,
+      "id": "e"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "青青的山。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "亮亮的池塘。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "团团",
+      "小鸭子！"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "move",
+       "dx": 150
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "花瓣落下来。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "香香的青草。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读一读吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "北山输绿涨横陂，",
+      {
+       "py": "běi shān shū lǜ zhǎng héng bēi",
+       "tts": "北山输绿掌横杯，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "直堑回塘滟滟时。",
+      {
+       "py": "zhí qiàn huí táng yàn yàn shí"
+      }
+     ],
+     [
+      "旁白读诗",
+      "细数落花因坐久，",
+      {
+       "py": "xì shǔ luò huā yīn zuò jiǔ",
+       "tts": "细暑落花因坐久，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "缓寻芳草得归迟。",
+      {
+       "py": "huǎn xún fāng cǎo dé guī chí"
+      }
+     ]
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "王安石坐在那里，数什么？",
+       {
+        "py": "wáng ān shí zuò zài nà lǐ shǔ shén me"
+       }
+      ],
+      "opts": [
+       {
+        "art": "peachblossom",
+        "label": "落花",
+        "ok": true
+       },
+       {
+        "art": "star",
+        "label": "星星"
+       },
+       {
+        "art": "coin",
+        "label": "铜钱"
+       }
+      ],
+      "after": [
+       "旁白",
+       "细数落花因坐久。",
+       {
+        "py": "xì shǔ luò huā yīn zuò jiǔ"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "他回家回得早，还是晚？"
+      ],
+      "opts": [
+       {
+        "text": "晚",
+        "ok": true
+       },
+       {
+        "text": "早"
+       }
+      ],
+      "after": [
+       "旁白",
+       "缓寻芳草得归迟，他回家晚了。",
+       {
+        "py": "huǎn xún fāng cǎo dé guī chí tā huí jiā wǎn le"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读一读吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "北山输绿涨横陂，",
+      {
+       "py": "běi shān shū lǜ zhǎng héng bēi",
+       "tts": "北山输绿掌横杯，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "直堑回塘滟滟时。",
+      {
+       "py": "zhí qiàn huí táng yàn yàn shí"
+      }
+     ],
+     [
+      "旁白读诗",
+      "细数落花因坐久，",
+      {
+       "py": "xì shǔ luò huā yīn zuò jiǔ",
+       "tts": "细暑落花因坐久，"
+      }
+     ],
+     [
+      "旁白读诗",
+      "缓寻芳草得归迟。",
+      {
+       "py": "huǎn xún fāng cǎo dé guī chí"
+      }
+     ]
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "王安石是哪里人？"
+      ],
+      "opts": [
+       {
+        "text": "江西临川",
+        "ok": true
+       },
+       {
+        "text": "山东济南"
+       },
+       {
+        "text": "四川眉山"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他是我们江西临川人。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "这里的“北山”是哪座山？"
+      ],
+      "opts": [
+       {
+        "text": "南京钟山",
+        "ok": true
+       },
+       {
+        "text": "庐山"
+       },
+       {
+        "text": "泰山"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "北山就是南京的钟山。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "他为什么坐了那么久？"
+      ],
+      "opts": [
+       {
+        "text": "在数落花",
+        "ok": true
+       },
+       {
+        "text": "在睡大觉"
+       },
+       {
+        "text": "在钓鱼"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "因为他在仔细数落花。",
+       {
+        "py": "yīn wèi tā zài zǐ xì shǔ luò huā"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "花瓣为什么会落下来？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "weather": "petals",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 600,
+      "y": 630,
+      "s": 1.2,
+      "id": "pk"
+     },
+     {
+      "art": "peach",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "pc",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 850,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "花开的时候，请小蜜蜂来帮忙。",
+     {
+      "do": [
+       {
+        "id": "pk",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "忙完了，花瓣就一片片落下来。",
+     {
+      "do": [
+       {
+        "id": "pk",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "花心里的小果子，开始慢慢长大啦。",
+     {
+      "do": [
+       {
+        "id": "pc",
+        "act": "grow"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "花瓣落了，树上会长出什么？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 600,
+      "y": 630,
+      "s": 1.2,
+      "id": "pk"
+     },
+     {
+      "art": "bee",
+      "x": 850,
+      "y": 350,
+      "s": 1,
+      "id": "bee",
+      "anim": "float"
+     },
+     {
+      "art": "peach",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "pc",
+      "hidden": true
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "蜜蜂采蜜时，身上沾了花粉。",
+     {
+      "do": [
+       {
+        "id": "bee",
+        "act": "move",
+        "dx": -150
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "它把花粉带到别的花上，这叫传粉。",
+     {
+      "do": [
+       {
+        "id": "bee",
+        "act": "move",
+        "dx": 100,
+        "dy": -60
+       },
+       {
+        "id": "pk",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "传好了粉，花瓣落下，花里的子房慢慢长成果子。",
+     {
+      "do": [
+       {
+        "id": "pk",
+        "act": "shake"
+       },
+       {
+        "id": "pc",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以桃花开过，才会有桃子吃。",
+     {
+      "do": [
+       {
+        "id": "pc",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们去数一数落花吧！",
+   {
+    "py": "wǒ men qù shǔ yī shǔ luò huā ba"
+   }
+  ],
+  "text": "春天在树下捡几片落下的花瓣，和孩子一片一片地数，能数几个就数几个。再一起慢慢走，找找哪种草有香味，念“细数落花因坐久，缓寻芳草得归迟”。",
+  "safety": "花瓣和野草不要放进嘴里；摸完洗手；水边要大人牵着；看到蜜蜂别去抓。"
+ },
+ "stamp": "北山"
+}

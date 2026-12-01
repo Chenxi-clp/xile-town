@@ -1,0 +1,933 @@
+{
+ "id": "story-zuchongzhisuanyuanzhoulv",
+ "title": "祖冲之算圆周率",
+ "season": "秋",
+ "cover": {
+  "art": "suanchou",
+  "bg": "#efe6d0"
+ },
+ "links": [
+  "story-caochongchengxiang",
+  "story-zhanghengzaodidongyi"
+ ],
+ "titleLine": [
+  "旁白",
+  "祖冲之算圆周率",
+  {
+   "py": "zǔ chōng zhī suàn yuán zhōu lǜ"
+  }
+ ],
+ "stamp": "圆周率",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "zc",
+      "arg": "#6a4a8c"
+     },
+     {
+      "art": "table",
+      "x": 700,
+      "y": 650,
+      "s": 1.1,
+      "id": "tb"
+     },
+     {
+      "art": "plate",
+      "x": 700,
+      "y": 545,
+      "s": 0.7,
+      "id": "pl",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一千五百多年前，有个爱算数的人，叫祖冲之。",
+     {
+      "do": [
+       {
+        "id": "zc",
+        "act": "wave"
+       }
+      ],
+      "py": "yī qiān wǔ bǎi duō nián qián yǒu gè ài suàn shù de rén jiào zǔ chōng zhī"
+     }
+    ],
+    [
+     "旁白",
+     "他看着圆圆的东西，心里想：圆有多大？",
+     {
+      "do": [
+       {
+        "id": "pl",
+        "act": "show"
+       }
+      ],
+      "py": "tā kàn zhe yuán yuán de dōng xī xīn lǐ xiǎng yuán yǒu duō dà"
+     }
+    ],
+    [
+     "旁白",
+     "他想把圆，算得又细又准。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zc",
+        "act": "nod"
+       }
+      ],
+      "py": "tā xiǎng bǎ yuán suàn de yòu xì yòu zhǔn"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zc",
+     "line": [
+      "旁白",
+      "这位是祖冲之。",
+      {
+       "py": "zhè wèi shì zǔ chōng zhī"
+      }
+     ],
+     "do": [
+      {
+       "id": "zc",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "pl",
+     "line": [
+      "旁白",
+      "一个圆圆的盘子。"
+     ],
+     "do": [
+      {
+       "id": "pl",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "圆圆的东西，我最喜欢！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "zc",
+      "arg": "#6a4a8c"
+     },
+     {
+      "art": "ruler",
+      "x": 500,
+      "y": 650,
+      "s": 1,
+      "id": "ru",
+      "hidden": true
+     },
+     {
+      "art": "suanchou",
+      "x": 1100,
+      "y": 640,
+      "s": 1.1,
+      "id": "ab",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "圆一圈有多长，是直径的三倍多一点。",
+     {
+      "do": [
+       {
+        "id": "ru",
+        "act": "show"
+       }
+      ],
+      "py": "yuán yī quān yǒu duō cháng shì zhí jìng de sān bèi duō yì diǎn"
+     }
+    ],
+    [
+     "旁白",
+     "多出来的那一点，到底是多少呢？",
+     {
+      "do": [
+       {
+        "id": "zc",
+        "act": "swing"
+       }
+      ],
+      "py": "duō chū lái de nà yì diǎn dào dǐ shì duō shǎo ne"
+     }
+    ],
+    [
+     "旁白",
+     "祖冲之一遍一遍地算，算了好多好多年。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ab",
+        "act": "show"
+       },
+       {
+        "id": "ab",
+        "act": "shake"
+       }
+      ],
+      "py": "zǔ chōng zhī yī biàn yī biàn de suàn suàn le hǎo duō hǎo duō nián"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zc",
+     "line": [
+      "旁白",
+      "他用小木棍，一个数一个数地算。",
+      {}
+     ],
+     "do": [
+      {
+       "id": "zc",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "好多好多数字呀！",
+      {
+       "py": "hǎo duō hǎo duō shù zì ya"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "zc",
+      "arg": "#6a4a8c"
+     },
+     {
+      "art": "paper",
+      "x": 480,
+      "y": 650,
+      "s": 0.9,
+      "id": "pp"
+     },
+     {
+      "art": "suanchou",
+      "x": 1100,
+      "y": 640,
+      "s": 1.1,
+      "id": "ab"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "终于，他算出来了：三点一四一五九二六。",
+     {
+      "do": [
+       {
+        "id": "zc",
+        "act": "jump"
+       },
+       {
+        "id": "pp",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "这个数，比谁算的都准。",
+     {
+      "do": [
+       {
+        "id": "ab",
+        "act": "glow"
+       }
+      ],
+      "py": "zhè ge shù bǐ shuí suàn de dōu zhǔn"
+     }
+    ],
+    [
+     "旁白",
+     "过了九百多年，才有人算得比他更准。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zc",
+        "act": "nod"
+       }
+      ],
+      "py": "guò le jiǔ bǎi duō nián cái yǒu rén suàn de bǐ tā gèng zhǔn"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pp",
+     "line": [
+      "旁白",
+      "纸上写着：三点一四一五九二六。",
+      {
+       "py": "zhǐ shàng xiě zhe sān diǎn yī sì yī wǔ jiǔ èr liù"
+      }
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ab",
+     "line": [
+      "旁白",
+      "算筹，一根一根的小木棍。"
+     ],
+     "do": [
+      {
+       "id": "ab",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "zc",
+     "line": [
+      "旁白",
+      "祖冲之，真有耐心。",
+      {
+       "py": "zǔ chōng zhī zhēn yǒu nài xīn"
+      }
+     ],
+     "do": [
+      {
+       "id": "zc",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "turtle"
+     },
+     {
+      "art": "bi",
+      "x": 450,
+      "y": 600,
+      "s": 1,
+      "id": "bi"
+     },
+     {
+      "art": "plate",
+      "x": 1150,
+      "y": 620,
+      "s": 0.8,
+      "id": "pl"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这个数，叫圆周率。",
+     {
+      "do": [
+       {
+        "id": "bi",
+        "act": "spin"
+       }
+      ],
+      "py": "zhè ge shù jiào yuán zhōu lǜ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "后来，人们为了纪念他，用他的名字，给月亮上的山起名。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "hòu lái rén men wèi le jì niàn tā yòng tā de míng zì gěi yuè liàng shàng de shān qǐ míng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "有耐心，一点一点做，就能做成大事。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bi",
+     "line": [
+      "乌龟爷爷",
+      "圆，圆，圆。"
+     ],
+     "do": [
+      {
+       "id": "bi",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "pl",
+     "line": [
+      "旁白",
+      "盘子也是圆圆的。"
+     ],
+     "do": [
+      {
+       "id": "pl",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "你身边，有什么圆圆的东西？"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "找一找，哪些东西是圆圆的？"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "bi",
+      "x": 450,
+      "y": 620,
+      "s": 1,
+      "id": "a"
+     },
+     {
+      "art": "plate",
+      "x": 800,
+      "y": 620,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "clock",
+      "x": 1100,
+      "y": 560,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "suanchou",
+      "x": 1400,
+      "y": 640,
+      "s": 1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "圆圆的玉璧！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "圆圆的盘子！"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "圆圆的钟。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "算筹，用来算数。",
+      {
+       "py": "suàn chóu yòng lái suàn shù"
+      }
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "哪一个是圆的？"
+      ],
+      "opts": [
+       {
+        "art": "bi",
+        "ok": true
+       },
+       {
+        "art": "ruler"
+       },
+       {
+        "art": "book"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "玉璧，圆圆的。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "祖冲之爱做什么？",
+       {
+        "py": "zǔ chōng zhī ài zuò shén me"
+       }
+      ],
+      "opts": [
+       {
+        "art": "suanchou",
+        "label": "算数",
+        "ok": true
+       },
+       {
+        "art": "kite",
+        "label": "放风筝"
+       },
+       {
+        "art": "boat",
+        "label": "划船"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他最爱算数。",
+       {
+        "py": "tā zuì ài suàn shù"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "祖冲之算出来的圆周率，是多少？",
+      {
+       "py": "zǔ chōng zhī suàn chū lái de yuán zhōu lǜ shì duō shǎo"
+      }
+     ],
+     "opts": [
+      {
+       "text": "3.1415926",
+       "ok": true
+      },
+      {
+       "text": "3.5"
+      },
+      {
+       "text": "4.2"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "三点一四一五九二六，几乎和今天一样准。",
+      {
+       "py": "sān diǎn yī sì yī wǔ jiǔ èr liù jī hū hé jīn tiān yī yàng zhǔn"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "圆周率说的是什么？",
+      {
+       "py": "yuán zhōu lǜ shuō de shì shén me"
+      }
+     ],
+     "opts": [
+      {
+       "text": "一圈长，是直径的几倍",
+       "ok": true
+      },
+      {
+       "text": "圆有几个角"
+      },
+      {
+       "text": "圆有几条边"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "圆一圈的长度，是直径的三倍多一点。",
+      {
+       "py": "yuán yī quān de cháng dù shì zhí jìng de sān bèi duō yì diǎn"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "祖冲之的圆周率，故事记在哪本书里？",
+      {
+       "py": "zǔ chōng zhī de yuán zhōu lǜ gù shì jì zài nǎ běn shū lǐ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "隋书",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "西游记"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《隋书》，一本写隋朝的历史书。",
+      {
+       "py": "suí shū yī běn xiě suí cháo de lì shǐ shū"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "祖冲之那时用的是算筹吗？",
+      {
+       "py": "zǔ chōng zhī nà shí yòng de shì suàn pán ma"
+      }
+     ],
+     "opts": [
+      {
+       "text": "是，用小木棍，叫算筹",
+       "ok": true
+      },
+      {
+       "text": "是算筹"
+      },
+      {
+       "text": "用电脑"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "那时用一根根小棍子摆着算，叫算筹。",
+      {
+       "py": "nà shí yòng yī gēn gēn xiǎo gùn zi bǎi zhe suàn jiào suàn chóu"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "圆有什么特别？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "bi",
+      "x": 800,
+      "y": 620,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "圆没有角，也没有尖尖。"
+    ],
+    [
+     "乌龟爷爷",
+     "它从中间到边上，每个地方都一样远。",
+     {
+      "py": "tā cóng zhōng jiān dào biān shàng měi gè dì fāng dōu yī yàng yuǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以圆的东西会滚，车轮也是圆的。",
+     {
+      "py": "suǒ yǐ yuán de dōng xī huì gǔn chē lún yě shì yuán de"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "圆周率是什么意思？",
+    {
+     "py": "yuán zhōu lǜ shì shén me yì si"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "bi",
+      "x": 800,
+      "y": 620,
+      "s": 1.2,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "不管圆是大是小，量一量它转一圈有多长，再除以中间最宽的地方。",
+     {
+      "py": "bù guǎn yuán shì dà shì xiǎo liàng yī liàng tā zhuǎn yī quān yǒu duō cháng zài chú yǐ zhōng jiān zuì kuān de dì fāng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "得到的数，永远都是三点一四一五九二六……后面还有很多位。",
+     {
+      "py": "dé dào de shù yǒng yuǎn dōu shì sān diǎn yī sì yī wǔ jiǔ èr liù hòu miàn hái yǒu hěn duō wèi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "祖冲之那时候，没有计算器，是一个一个数摆着算出来的。",
+     {
+      "py": "zǔ chōng zhī nà shí hòu méi yǒu jì suàn qì shì yí gè yí gè shù bǎi zhe suàn chū lái de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以我们说，他很了不起。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来量一量圆圆的东西！"
+  ],
+  "text": "找一个圆杯子或圆盘子，用线绕一圈，再把线拉直量长度；再量它最宽的地方。孩子会发现：绕一圈的线，大约是最宽处的三倍多一点。小班的孩子，可以只做“绕一圈”和“比一比”。",
+  "safety": "用软线或软尺；别用剪刀，线别绕在手上；易碎的盘子由大人拿。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

@@ -1,0 +1,898 @@
+{
+ "id": "poem-qiusi",
+ "module": "poem",
+ "title": "秋思",
+ "group": "趣味",
+ "season": "秋",
+ "cover": {
+  "art": "paper",
+  "bg": "#f0e0c8"
+ },
+ "links": [
+  "jieqi-liqiu"
+ ],
+ "titleLine": [
+  "旁白",
+  "秋思"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": false,
+    "ground": "autumn",
+    "weather": "leaves",
+    "items": [
+     {
+      "art": "citywall",
+      "x": 1150,
+      "y": 580,
+      "s": 1.2,
+      "id": "city"
+     },
+     {
+      "art": "maple",
+      "x": 300,
+      "y": 600,
+      "s": 1,
+      "id": "tree"
+     },
+     {
+      "art": "scholar",
+      "x": 650,
+      "y": 645,
+      "s": 1.1,
+      "id": "zhang",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 880,
+      "y": 650,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "唐朝诗人张籍，住在洛阳城里。",
+     {
+      "do": [
+       {
+        "id": "zhang",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "秋风一吹，树叶哗啦啦落下来。",
+     {
+      "do": [
+       {
+        "id": "tree",
+        "act": "shake"
+       },
+       {
+        "id": "yy",
+        "act": "shiver"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他想起远方的家，心里暖暖又想念。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zhang",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tree",
+     "line": [
+      "旁白",
+      "秋天的红叶。"
+     ],
+     "do": [
+      {
+       "id": "tree",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "city",
+     "line": [
+      "旁白",
+      "洛阳城。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 750,
+      "y": 650,
+      "s": 1.2,
+      "id": "table"
+     },
+     {
+      "art": "paper",
+      "x": 720,
+      "y": 545,
+      "s": 1,
+      "id": "paper",
+      "hidden": true
+     },
+     {
+      "art": "brush",
+      "x": 850,
+      "y": 545,
+      "s": 0.9,
+      "id": "brush",
+      "hidden": true
+     },
+     {
+      "art": "inkstone",
+      "x": 620,
+      "y": 545,
+      "s": 0.7,
+      "id": "ink"
+     },
+     {
+      "art": "scholar",
+      "x": 480,
+      "y": 645,
+      "s": 1.1,
+      "id": "zhang"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1200,
+      "y": 650,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他铺开纸，拿起笔，要给家里写信。",
+     {
+      "do": [
+       {
+        "id": "paper",
+        "act": "show"
+       },
+       {
+        "id": "brush",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "想说的话太多啦，一层又一层。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "brush",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "要告诉家里人什么呢？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "brush",
+     "line": [
+      "旁白",
+      "毛笔沙沙写。"
+     ],
+     "do": [
+      {
+       "id": "brush",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "paper",
+     "line": [
+      "旁白",
+      "一张信纸。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": "ink",
+    "ground": "autumn",
+    "weather": "leaves",
+    "items": [
+     {
+      "art": "horse",
+      "x": 1000,
+      "y": 645,
+      "s": 1.1,
+      "id": "horse"
+     },
+     {
+      "art": "man",
+      "x": 800,
+      "y": 645,
+      "s": 1,
+      "arg": "#7a5a3a",
+      "id": "post"
+     },
+     {
+      "art": "scholar",
+      "x": 450,
+      "y": 645,
+      "s": 1.1,
+      "id": "zhang"
+     },
+     {
+      "art": "paper",
+      "x": 650,
+      "y": 520,
+      "s": 0.7,
+      "id": "letter",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 650,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "送信的人刚要出发，诗人喊：等一等！",
+     {
+      "do": [
+       {
+        "id": "zhang",
+        "act": "wave"
+       },
+       {
+        "id": "post",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他怕话没说完，又把信封打开看一看。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "letter",
+        "act": "show"
+       },
+       {
+        "id": "zhang",
+        "act": "move",
+        "dx": 100
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "添好了，送信人这才上路。",
+     {
+      "do": [
+       {
+        "id": "post",
+        "act": "move",
+        "dx": 300
+       },
+       {
+        "id": "horse",
+        "act": "move",
+        "dx": 300
+       },
+       {
+        "id": "letter",
+        "act": "hide"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "horse",
+     "line": [
+      "团团",
+      "小马要出发啦。"
+     ],
+     "do": [
+      {
+       "id": "horse",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "letter",
+     "line": [
+      "旁白",
+      "一封家书。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": false,
+    "ground": "autumn",
+    "weather": "leaves",
+    "items": [
+     {
+      "art": "citywall",
+      "x": 1250,
+      "y": 580,
+      "s": 1,
+      "id": "city"
+     },
+     {
+      "art": "maple",
+      "x": 200,
+      "y": 600,
+      "s": 1,
+      "id": "tree"
+     },
+     {
+      "art": "scholar",
+      "x": 550,
+      "y": 645,
+      "s": 1.1,
+      "id": "zhang"
+     },
+     {
+      "art": "paper",
+      "x": 700,
+      "y": 540,
+      "s": 0.8,
+      "id": "letter",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 645,
+      "s": 1,
+      "arg": "#7a5a3a",
+      "id": "post",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "洛阳城里见秋风，",
+     {
+      "do": [
+       {
+        "id": "tree",
+        "act": "shake"
+       },
+       {
+        "id": "city",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "欲作家书意万重。",
+     {
+      "do": [
+       {
+        "id": "letter",
+        "act": "show"
+       }
+      ], "py": "yù zuò jiā shū yì wàn chóng"}
+    ],
+    [
+     "旁白读诗",
+     "复恐匆匆说不尽，",
+     {
+      "do": [
+       {
+        "id": "zhang",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "行人临发又开封。",
+     {
+      "do": [
+       {
+        "id": "post",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "letter",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "letter",
+     "line": [
+      "旁白",
+      "信里装着想念。"
+     ]
+    },
+    {
+     "id": "tree",
+     "line": [
+      "旁白",
+      "叶子落下来。"
+     ],
+     "do": [
+      {
+       "id": "tree",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "秋天写信啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "autumn",
+    "mountains": false,
+    "ground": "autumn",
+    "weather": "leaves",
+    "items": [
+     {
+      "art": "maple",
+      "x": 250,
+      "y": 600,
+      "s": 1,
+      "id": "a"
+     },
+     {
+      "art": "table",
+      "x": 650,
+      "y": 650,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "paper",
+      "x": 600,
+      "y": 550,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "brush",
+      "x": 730,
+      "y": 550,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "horse",
+      "x": 1100,
+      "y": 645,
+      "s": 1,
+      "id": "d"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1350,
+      "y": 650,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "红红的枫树。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "白白的信纸。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "一支毛笔。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "送信的小马。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "圆圆",
+      "起秋风啦。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "洛阳城里见秋风，"
+     ],
+     [
+      "旁白读诗",
+      "欲作家书意万重。"
+     , {"py": "yù zuò jiā shū yì wàn chóng"}],
+     [
+      "旁白读诗",
+      "复恐匆匆说不尽，"
+     ],
+     [
+      "旁白读诗",
+      "行人临发又开封。"
+     ]
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "帮诗人准备写信的东西吧！"
+    ],
+    "targets": [
+     {
+      "id": "desk",
+      "art": "table",
+      "x": 800,
+      "y": 600,
+      "s": 1.5
+     }
+    ],
+    "pieces": [
+     {
+      "art": "paper",
+      "to": "desk",
+      "line": [
+       "旁白",
+       "铺好信纸。"
+      ]
+     },
+     {
+      "art": "brush",
+      "to": "desk",
+      "line": [
+       "旁白",
+       "拿来毛笔。"
+      ]
+     },
+     {
+      "art": "inkstone",
+      "to": "desk",
+      "line": [
+       "旁白",
+       "磨好墨。"
+      ]
+     }
+    ],
+    "done": [
+     "团团",
+     "可以写信啦！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "诗人见到了什么风？"
+      ],
+      "opts": [
+       {
+        "art": "maple",
+        "label": "秋风",
+        "ok": true
+       },
+       {
+        "art": "snowflake",
+        "label": "北风雪"
+       },
+       {
+        "art": "peachblossom",
+        "label": "春风"
+       }
+      ],
+      "after": [
+       "旁白",
+       "洛阳城里见秋风。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "洛阳城里见秋风，"
+     ],
+     [
+      "旁白读诗",
+      "欲作家书意万重。"
+     , {"py": "yù zuò jiā shū yì wàn chóng"}],
+     [
+      "旁白读诗",
+      "复恐匆匆说不尽，"
+     ],
+     [
+      "旁白读诗",
+      "行人临发又开封。"
+     ]
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "《秋思》是谁写的？"
+      ],
+      "opts": [
+       {
+        "text": "张籍",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "杜甫"
+       },
+       {
+        "text": "王绩"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是唐朝诗人张籍。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "诗里的“家书”是什么？"
+      ],
+      "opts": [
+       {
+        "text": "写给家里的信",
+        "ok": true
+       },
+       {
+        "text": "家里的课本"
+       },
+       {
+        "text": "门上的对联"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "家书就是家信。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "信要送走时，诗人做了什么？"
+      ],
+      "opts": [
+       {
+        "text": "又打开信封",
+        "ok": true
+       },
+       {
+        "text": "把信扔掉"
+       },
+       {
+        "text": "睡着了"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "行人临发又开封。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "古时候怎么送信？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "horse",
+      "x": 650,
+      "y": 640,
+      "s": 1.4
+     },
+     {
+      "art": "paper",
+      "x": 950,
+      "y": 500,
+      "s": 1
+     },
+     {
+      "char": "turtle",
+      "x": 1330,
+      "y": 660,
+      "id": "tu",
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "古时候没有电话和手机。"
+    ],
+    [
+     "乌龟爷爷",
+     "想跟远方的人说话，就写一封信。"
+    ],
+    [
+     "乌龟爷爷",
+     "托人带去，走路、骑马、坐船，要好多天。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "团团",
+    "秋天叶子为什么落下来？"
+   ],
+   "scene": {
+    "sky": "autumn",
+    "mountains": false,
+    "ground": "autumn",
+    "items": [
+     {
+      "art": "maple",
+      "x": 650,
+      "y": 620,
+      "s": 1.4
+     },
+     {
+      "char": "turtle",
+      "x": 1330,
+      "y": 660,
+      "id": "tu",
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "秋天变凉了，白天也短了。"
+    ],
+    [
+     "乌龟爷爷",
+     "大树喝水变慢，晒到的阳光也少。"
+    ],
+    [
+     "乌龟爷爷",
+     "它让叶子落下，好省下水分过冬。"
+    ],
+    [
+     "乌龟爷爷",
+     "落下的叶子烂在泥里，又变成树的养料。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们给家人写一封信吧！"
+  ],
+  "text": "让孩子口述想对远方亲人说的话，大人写下来，孩子画一幅画装进信封，寄出去或拍照发给亲人。装好后问问：还有话要添吗？",
+  "safety": "用胶水和剪刀要大人看着；小纸片别放进嘴里。"
+ },
+ "stamp": "家书"
+}

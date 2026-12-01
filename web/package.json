@@ -1,0 +1,19 @@
+{
+  "name": "xile-town",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "hanzi-writer": "3.7.2",
+    "lunar-javascript": "1.7.3"
+  },
+  "devDependencies": {
+    "puppeteer-core": "23.11.1",
+    "vite": "6.3.5"
+  }
+}

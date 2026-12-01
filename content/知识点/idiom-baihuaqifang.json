@@ -1,0 +1,934 @@
+{
+ "id": "idiom-baihuaqifang",
+ "module": "idiom",
+ "title": "百花齐放",
+ "group": "数字",
+ "season": "春",
+ "cover": {
+  "art": "flowerbasket",
+  "bg": "#fce4ec"
+ },
+ "links": [
+  "idiom-fanhuasijin",
+  "idiom-zhengqidouyan",
+  "poem-chunri"
+ ],
+ "titleLine": [
+  "旁白",
+  "百花齐放"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 260,
+      "y": 600,
+      "s": 0.95,
+      "id": "tao",
+      "hidden": true
+     },
+     {
+      "art": "peony",
+      "x": 530,
+      "y": 645,
+      "s": 1,
+      "id": "mudan",
+      "hidden": true
+     },
+     {
+      "art": "rose",
+      "x": 1060,
+      "y": 645,
+      "s": 0.95,
+      "id": "yueji",
+      "hidden": true
+     },
+     {
+      "art": "orchid",
+      "x": 1230,
+      "y": 650,
+      "s": 0.85,
+      "id": "lan",
+      "hidden": true
+     },
+     {
+      "art": "pearblossom",
+      "x": 1380,
+      "y": 480,
+      "s": 1,
+      "id": "li",
+      "hidden": true
+     },
+     {
+      "art": "rapeseed",
+      "x": 700,
+      "y": 590,
+      "s": 1,
+      "id": "cai",
+      "hidden": true
+     },
+     {
+      "art": "flowers",
+      "x": 900,
+      "y": 590,
+      "s": 1.4,
+      "id": "hua",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 790,
+      "y": 700,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 130,
+      "y": 700,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ],
+    "weather": "petals"
+   },
+   "lines": [
+    [
+     "旁白",
+     "春风一吹，好多花一起开啦！",
+     {
+      "do": [
+       {
+        "id": "tao",
+        "act": "grow"
+       },
+       {
+        "id": "mudan",
+        "act": "grow"
+       },
+       {
+        "id": "yueji",
+        "act": "grow"
+       },
+       {
+        "id": "lan",
+        "act": "grow"
+       },
+       {
+        "id": "li",
+        "act": "grow"
+       },
+       {
+        "id": "cai",
+        "act": "grow"
+       },
+       {
+        "id": "hua",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "桃花、牡丹、油菜花，真多！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "tao",
+        "act": "bounce"
+       },
+       {
+        "id": "mudan",
+        "act": "bounce"
+       },
+       {
+        "id": "cai",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "各种各样的花一齐开，叫百花齐放。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tao",
+        "act": "swing"
+       },
+       {
+        "id": "mudan",
+        "act": "swing"
+       },
+       {
+        "id": "yueji",
+        "act": "swing"
+       },
+       {
+        "id": "lan",
+        "act": "swing"
+       },
+       {
+        "id": "li",
+        "act": "swing"
+       },
+       {
+        "id": "cai",
+        "act": "swing"
+       },
+       {
+        "id": "hua",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "这里一朵，那里一朵，数不完！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "zhè lǐ yī duǒ nà lǐ yī duǒ shǔ bù wán"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tao",
+     "line": [
+      "旁白",
+      "桃花粉粉的。"
+     ]
+    },
+    {
+     "id": "cai",
+     "line": [
+      "旁白",
+      "油菜花黄黄的。"
+     ],
+     "do": [
+      {
+       "id": "cai",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "mudan",
+     "line": [
+      "旁白",
+      "牡丹大大的。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 560,
+      "y": 650,
+      "s": 1.1
+     },
+     {
+      "art": "paper",
+      "x": 560,
+      "y": 560,
+      "s": 0.8,
+      "id": "h1",
+      "hidden": true
+     },
+     {
+      "art": "drum",
+      "x": 860,
+      "y": 650,
+      "s": 1,
+      "id": "gu",
+      "hidden": true
+     },
+     {
+      "art": "erhu",
+      "x": 1050,
+      "y": 650,
+      "s": 0.8,
+      "id": "hu",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1300,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "六一联欢会，节目真多！",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "show"
+       },
+       {
+        "id": "gu",
+        "act": "show"
+       },
+       {
+        "id": "hu",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "有人画画，我来跳舞！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我打鼓，咚咚咚！",
+     {
+      "do": [
+       {
+        "id": "gu",
+        "act": "shake"
+       },
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "本领样样不同，也能夸百花齐放。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "h1",
+        "act": "bounce"
+       },
+       {
+        "id": "hu",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "gu",
+     "line": [
+      "旁白",
+      "咚咚咚！"
+     ],
+     "do": [
+      {
+       "id": "gu",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "hu",
+     "line": [
+      "旁白",
+      "二胡拉起来。"
+     ],
+     "do": [
+      {
+       "id": "hu",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "h1",
+     "line": [
+      "圆圆",
+      "画好的画。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "items": [
+     {
+      "art": "plum",
+      "x": 1380,
+      "y": 630,
+      "s": 1.2,
+      "id": "mei"
+     },
+     {
+      "art": "peony",
+      "x": 760,
+      "y": 645,
+      "s": 1.1,
+      "id": "mu",
+      "hidden": true
+     },
+     {
+      "art": "peachblossom",
+      "x": 420,
+      "y": 600,
+      "s": 1,
+      "id": "tao",
+      "hidden": true
+     },
+     {
+      "art": "lotus",
+      "x": 1050,
+      "y": 645,
+      "s": 1.3,
+      "id": "he",
+      "hidden": true
+     },
+     {
+      "char": "turtle",
+      "x": 180,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ],
+    "weather": "snow"
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "清朝小说《镜花缘》里，有个想象的故事。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "大冬天，女皇帝武则天下令：百花齐放！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "mei",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "管花的百花仙子在外面下棋，不知道。",
+     "树"
+    ],
+    [
+     "旁白",
+     "花儿们在冬天开啦！",
+     {
+      "do": [
+       {
+        "id": "mu",
+        "act": "grow"
+       },
+       {
+        "id": "tao",
+        "act": "grow"
+       },
+       {
+        "id": "he",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这是故事。平时的花，按自己的时节开。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "gy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“百花齐放”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是各种花一起开放。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "常用来说各种好东西一起出现，比如各种节目。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "mei",
+     "line": [
+      "乌龟爷爷",
+      "梅花本来就在冷天开。"
+     ]
+    },
+    {
+     "id": "mu",
+     "line": [
+      "乌龟爷爷",
+      "牡丹平时在春天开。"
+     ]
+    },
+    {
+     "id": "he",
+     "line": [
+      "乌龟爷爷",
+      "荷花平时在夏天开。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "好多花，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 260,
+      "y": 600,
+      "s": 0.95,
+      "id": "tao"
+     },
+     {
+      "art": "peony",
+      "x": 530,
+      "y": 645,
+      "s": 1,
+      "id": "mudan"
+     },
+     {
+      "art": "rose",
+      "x": 1060,
+      "y": 645,
+      "s": 0.95,
+      "id": "yueji"
+     },
+     {
+      "art": "orchid",
+      "x": 1230,
+      "y": 650,
+      "s": 0.85,
+      "id": "lan"
+     },
+     {
+      "art": "pearblossom",
+      "x": 1380,
+      "y": 480,
+      "s": 1,
+      "id": "li"
+     },
+     {
+      "art": "rapeseed",
+      "x": 700,
+      "y": 590,
+      "s": 1,
+      "id": "cai"
+     },
+     {
+      "art": "flowers",
+      "x": 900,
+      "y": 590,
+      "s": 1.4,
+      "id": "hua"
+     }
+    ],
+    "weather": "petals"
+   },
+   "hot": [
+    {
+     "id": "tao",
+     "line": [
+      "旁白",
+      "桃花。"
+     ]
+    },
+    {
+     "id": "mudan",
+     "line": [
+      "旁白",
+      "牡丹。"
+     ]
+    },
+    {
+     "id": "cai",
+     "line": [
+      "团团",
+      "黄花花！"
+     ]
+    },
+    {
+     "id": "yueji",
+     "line": [
+      "圆圆",
+      "红花花！"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "团团",
+     "把花儿装进花篮里！"
+    ],
+    "targets": [
+     {
+      "id": "l",
+      "art": "flowerbasket",
+      "x": 800,
+      "y": 620,
+      "s": 2
+     }
+    ],
+    "pieces": [
+     {
+      "art": "peony",
+      "to": "l",
+      "line": [
+       "旁白",
+       "放进牡丹。"
+      ]
+     },
+     {
+      "art": "rose",
+      "to": "l",
+      "line": [
+       "旁白",
+       "放进月季。"
+      ]
+     },
+     {
+      "art": "chrysanthemum",
+      "to": "l",
+      "line": [
+       "旁白",
+       "放进菊花。"
+      ]
+     },
+     {
+      "art": "lotus",
+      "to": "l",
+      "line": [
+       "旁白",
+       "放进荷花。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "花篮里真热闹！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪个是百花齐放？"
+      ],
+      "opts": [
+       {
+        "art": "flowerbasket",
+        "label": "好多花一起开",
+        "ok": true
+       },
+       {
+        "art": "tree",
+        "arg": "winter",
+        "label": "树枝光光"
+       }
+      ],
+      "after": [
+       "旁白",
+       "很多花一起开。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "百花齐放。"
+     ],
+     [
+      "旁白读诗",
+      "春天来了，百花齐放。"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "故事里是谁下令让百花齐放？"
+     ],
+     "opts": [
+      {
+       "text": "武则天",
+       "ok": true
+      },
+      {
+       "text": "嫦娥"
+      },
+      {
+       "text": "王母娘娘"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "小说《镜花缘》里，是女皇帝武则天。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "荷花一般在哪个季节开？"
+     ],
+     "opts": [
+      {
+       "text": "夏天",
+       "ok": true
+      },
+      {
+       "text": "冬天"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "荷花喜欢热天，在夏天开。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "哪一句用对了“百花齐放”？"
+     ],
+     "opts": [
+      {
+       "text": "公园里百花齐放",
+       "ok": true
+      },
+      {
+       "text": "冰箱里百花齐放"
+      },
+      {
+       "text": "鞋子百花齐放"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "很多花开，或很多本领一起亮相。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "花儿为什么不在同一个时候开？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 300,
+      "y": 600,
+      "s": 1
+     },
+     {
+      "art": "lotus",
+      "x": 620,
+      "y": 640,
+      "s": 1.3
+     },
+     {
+      "art": "chrysanthemum",
+      "x": 880,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "art": "plum",
+      "x": 1120,
+      "y": 630,
+      "s": 1.1
+     },
+     {
+      "char": "turtle",
+      "x": 1380,
+      "y": 660,
+      "s": 0.9,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "有的花喜欢暖和，有的喜欢凉快。"
+    ],
+    [
+     "乌龟爷爷",
+     "春天桃花开，夏天荷花开。"
+    ],
+    [
+     "乌龟爷爷",
+     "秋天菊花开，冬天梅花开。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "花儿怎么知道该开了？"
+   ],
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": "autumn",
+    "items": [
+     {
+      "art": "sun",
+      "x": 300,
+      "y": 220,
+      "s": 1
+     },
+     {
+      "art": "osmanthus",
+      "x": 650,
+      "y": 620,
+      "s": 1.1
+     },
+     {
+      "char": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "很多植物能感觉到天气冷还是热。"
+    ],
+    [
+     "乌龟爷爷",
+     "有的还能感觉白天是长还是短。",
+     {
+      "py": "yǒu de hái néng gǎn jué bái tiān shì cháng hái shì duǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "时候合适了，花苞就打开。"
+    ],
+    [
+     "乌龟爷爷",
+     "我们江西秋天的桂花，就是这时候香起来的。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们办个家庭小联欢！"
+  ],
+  "text": "全家每人表演一个拿手节目：唱歌、背诗、画画、翻跟头都行。演完一起说“百花齐放”。也可以按季节画四种花。",
+  "safety": "两岁的孩子做动作时地上铺垫子，周围不放尖角的东西。"
+ },
+ "stamp": "百花"
+}

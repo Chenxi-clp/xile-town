@@ -1,0 +1,920 @@
+{
+ "id": "story-songlianjieshu",
+ "title": "宋濂借书",
+ "season": "冬",
+ "cover": {
+  "art": "book",
+  "bg": "#e4ebf3"
+ },
+ "links": [
+  "story-kuanghengzaobitouguang",
+  "story-cailunzaozhi"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "thatchhut",
+      "x": 400,
+      "y": 640,
+      "s": 1,
+      "id": "hut",
+      "arg": false
+     },
+     {
+      "art": "student",
+      "x": 800,
+      "y": 650,
+      "s": 0.95,
+      "id": "song",
+      "arg": "#5a7a9a"
+     },
+     {
+      "art": "book",
+      "x": 1100,
+      "y": 620,
+      "s": 1,
+      "id": "bk"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1400,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，有个小朋友叫宋濂。",
+     {
+      "do": [
+       {
+        "id": "song",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu gè xiǎo péng yǒu jiào sòng lián"
+     }
+    ],
+    [
+     "旁白",
+     "他特别爱读书，可是家里穷，买不起书。",
+     {
+      "do": [
+       {
+        "id": "song",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "没有书，怎么办呀？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "song",
+     "line": [
+      "旁白",
+      "宋濂，爱读书的孩子。",
+      {
+       "py": "sòng lián ài dú shū de hái zi"
+      }
+     ],
+     "do": [
+      {
+       "id": "song",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "hut",
+     "line": [
+      "旁白",
+      "他的家，很简单。"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我家有好多书！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "house",
+      "x": 1100,
+      "y": 610,
+      "s": 1.2,
+      "id": "hs"
+     },
+     {
+      "art": "oldman",
+      "x": 1350,
+      "y": 650,
+      "s": 1,
+      "id": "own",
+      "arg": "#7a4a3a"
+     },
+     {
+      "art": "student",
+      "x": 500,
+      "y": 650,
+      "s": 0.95,
+      "id": "song",
+      "arg": "#5a7a9a"
+     },
+     {
+      "art": "book",
+      "x": 950,
+      "y": 620,
+      "s": 0.9,
+      "id": "bk",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他听说，有一户人家，有很多很多书。",
+     {
+      "do": [
+       {
+        "id": "hs",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他去敲门，对主人说：“我想借书，一定准时还！”",
+     {
+      "do": [
+       {
+        "id": "song",
+        "act": "walk",
+        "dx": 350
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "主人把书，借给了他。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "show"
+       },
+       {
+        "id": "own",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "宋濂真有礼貌！",
+     "树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "sòng lián zhēn yǒu lǐ mào"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "own",
+     "line": [
+      "旁白",
+      "主人是个爱书的人。"
+     ]
+    },
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "借来的书。"
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "要好好爱护书。"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "snow",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 650,
+      "s": 1.4,
+      "id": "tb"
+     },
+     {
+      "art": "inkstone",
+      "x": 700,
+      "y": 560,
+      "s": 0.9,
+      "id": "ink"
+     },
+     {
+      "art": "brush",
+      "x": 900,
+      "y": 560,
+      "s": 0.9,
+      "id": "br"
+     },
+     {
+      "art": "book",
+      "x": 1000,
+      "y": 560,
+      "s": 0.8,
+      "id": "bk"
+     },
+     {
+      "art": "paper",
+      "x": 600,
+      "y": 560,
+      "s": 0.8,
+      "id": "pp"
+     },
+     {
+      "art": "student",
+      "x": 450,
+      "y": 650,
+      "s": 0.95,
+      "id": "song",
+      "arg": "#5a7a9a"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1400,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "书是借来的，要按时还。他每天一笔一笔，把书抄下来。",
+     {
+      "do": [
+       {
+        "id": "br",
+        "act": "swing"
+       },
+       {
+        "id": "song",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "冬天，天气好冷，砚台里的墨，都结冰了，手指也冻得伸不直。",
+     {
+      "do": [
+       {
+        "id": "ink",
+        "act": "shake"
+       },
+       {
+        "id": "song",
+        "act": "shiver"
+       }
+      ],
+      "py": "dōng tiān tiān qì hǎo lěng yàn tāi lǐ de mò dōu jié bīng le shǒu zhǐ yě dòng de shēn bù zhí"
+     }
+    ],
+    [
+     "旁白",
+     "可是他一点也不偷懒，还是接着抄。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "song",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "他的手，一定冻红啦！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "shiver"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ink",
+     "line": [
+      "旁白",
+      "砚台里，墨结冰了。",
+      {
+       "py": "yàn tāi lǐ mò jié bīng le"
+      }
+     ],
+     "do": [
+      {
+       "id": "ink",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "pp",
+     "line": [
+      "旁白",
+      "一张张抄下来。"
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "song",
+     "line": [
+      "旁白",
+      "他从来不偷懒。"
+     ],
+     "do": [
+      {
+       "id": "song",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "house",
+      "x": 1050,
+      "y": 610,
+      "s": 1.2,
+      "id": "hs"
+     },
+     {
+      "art": "oldman",
+      "x": 1300,
+      "y": 650,
+      "s": 1,
+      "id": "own",
+      "arg": "#7a4a3a"
+     },
+     {
+      "art": "student",
+      "x": 700,
+      "y": 650,
+      "s": 0.95,
+      "id": "song",
+      "arg": "#5a7a9a"
+     },
+     {
+      "art": "book",
+      "x": 850,
+      "y": 620,
+      "s": 0.9,
+      "id": "bk"
+     },
+     {
+      "char": "tuantuan",
+      "x": 300,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "抄完了，他赶紧把书送回去，从来不敢晚一天。",
+     {
+      "do": [
+       {
+        "id": "song",
+        "act": "walk",
+        "dx": 350
+       },
+       {
+        "id": "bk",
+        "act": "hide"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "主人看他这么讲信用，以后又借给他很多书。",
+     {
+      "do": [
+       {
+        "id": "own",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "宋濂读了好多书，长大后成了有名的学者。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "song",
+        "act": "wave"
+       }
+      ],
+      "py": "sòng lián dú le hǎo duō shū zhǎng dà hòu chéng le yǒu míng de xué zhě"
+     }
+    ],
+    [
+     "旁白",
+     "这些事，他后来写在一篇文章里，叫《送东阳马生序》。",
+     "树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "own",
+     "line": [
+      "旁白",
+      "主人很放心。"
+     ],
+     "do": [
+      {
+       "id": "own",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "song",
+     "line": [
+      "旁白",
+      "说话算数的宋濂。",
+      {
+       "py": "shuō huà suàn shù de sòng lián"
+      }
+     ],
+     "do": [
+      {
+       "id": "song",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "借了要还！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "书和笔，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "book",
+      "x": 500,
+      "y": 620,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "brush",
+      "x": 800,
+      "y": 570,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "inkstone",
+      "x": 1100,
+      "y": 630,
+      "s": 1,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "一本书。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "毛笔。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "砚台。",
+      {
+       "py": "yàn tāi"
+      }
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "宋濂家里穷，没有书，怎么办？",
+       {
+        "py": "sòng lián jiā lǐ qióng méi yǒu shū zěn me bàn"
+       }
+      ],
+      "opts": [
+       {
+        "text": "向别人借",
+        "ok": true
+       },
+       {
+        "text": "不读了"
+       }
+      ],
+      "after": [
+       "旁白",
+       "他向有书的人家借。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "借来的书，宋濂是怎么做的？",
+       {
+        "py": "jiè lái de shū sòng lián shì zěn me zuò de"
+       }
+      ],
+      "opts": [
+       {
+        "art": "brush",
+        "label": "抄下来",
+        "ok": true
+       },
+       {
+        "art": "bed",
+        "label": "放着不看"
+       }
+      ],
+      "after": [
+       "旁白",
+       "他一笔一笔，把书抄了下来。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "抄完以后，宋濂做了什么？",
+       {
+        "py": "chāo wán yǐ hòu sòng lián zuò le shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "按时还书",
+        "ok": true
+       },
+       {
+        "text": "留着不还"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "借书要还，说话要算数。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "宋濂是怎么得到书的？",
+       {
+        "py": "sòng lián shì zěn me dé dào shū de"
+       }
+      ],
+      "opts": [
+       {
+        "text": "借来再抄下来",
+        "ok": true
+       },
+       {
+        "text": "花钱买的"
+       },
+       {
+        "text": "别人送的"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他借来书，亲手抄写，约好了日子就还。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "宋濂写这件事的文章叫什么？",
+       {
+        "py": "sòng lián xiě zhè jiàn shì de wén zhāng jiào shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "送东阳马生序",
+        "ok": true
+       },
+       {
+        "text": "静夜思"
+       },
+       {
+        "text": "三字经"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他写给一位姓马的年轻书生，鼓励他努力学习。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "为什么别人愿意借书给宋濂？",
+       {
+        "py": "wèi shén me bié rén yuàn yì jiè shū gěi sòng lián"
+       }
+      ],
+      "opts": [
+       {
+        "text": "他守信用，按时还",
+        "ok": true
+       },
+       {
+        "text": "他很有钱"
+       },
+       {
+        "text": "他个子高"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "守信用，大家才放心。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么借了东西，要按时还？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "book",
+      "x": 600,
+      "y": 640,
+      "s": 1.2,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "别人把东西借给你，是相信你。"
+    ],
+    [
+     "乌龟爷爷",
+     "按时还，别人才会放心，下次还愿意借。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "墨，为什么会结冰？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "book",
+      "x": 600,
+      "y": 640,
+      "s": 1.2,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "墨汁里，主要是水。天气冷到零度以下，水就会结冰。"
+    ],
+    [
+     "乌龟爷爷",
+     "我们江西冬天，偶尔也会结薄冰，宋濂他们那里，冬天更冷。",
+     {
+      "py": "wǒ men jiāng xī dōng tiān ǒu ěr yě huì jié báo bīng sòng lián tā men nà lǐ dōng tiān gèng lěng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "古人冬天写字，常要先哈哈气，暖一暖笔和砚台。",
+     {
+      "py": "gǔ rén dōng tiān xiě zì cháng yào xiān hā hā qì nuǎn yī nuǎn bǐ hé yàn tāi"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来做，小小的图书管理员！"
+  ],
+  "text": "和孩子一起整理书架，做一张“借书卡”，写好书名、借的日子、还的日子。家里人互相借书，按约定的日子还，孩子来当管理员，还书时说声“谢谢”。",
+  "safety": "书架要固定好，不要让孩子攀爬；整理时注意书角，防碰伤。"
+ },
+ "stamp": "借书",
+ "module": "story",
+ "group": "古代小朋友和历史",
+ "titleLine": [
+  "旁白",
+  "宋濂借书",
+  {
+   "py": "sòng lián jiè shū"
+  }
+ ]
+}

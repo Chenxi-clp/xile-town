@@ -1,0 +1,590 @@
+{
+ "id": "idiom-huanxiruokuang",
+ "module": "idiom",
+ "title": "欢喜若狂",
+ "group": "心情",
+ "season": "冬",
+ "cover": {
+  "art": "snowman",
+  "bg": "#e4edf8"
+ },
+ "links": [
+  "idiom-xinxiruokuang",
+  "idiom-huantianxidi",
+  "idiom-bingtianxuedi"
+ ],
+ "titleLine": [
+  "旁白",
+  "欢喜若狂"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "items": [
+     {
+      "art": "house",
+      "x": 230,
+      "y": 600,
+      "s": 1.0,
+      "arg": true,
+      "id": "hs"
+     },
+     {
+      "art": "pine",
+      "x": 1320,
+      "y": 610,
+      "s": 0.9,
+      "arg": true,
+      "id": "pn"
+     },
+     {
+      "char": "tuantuan",
+      "x": 750,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1050,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     }
+    ],
+    "weather": "snow"
+   },
+   "lines": [
+    [
+     "旁白",
+     "江西下大雪啦！好难得！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wear",
+        "what": "coat"
+       },
+       {
+        "id": "yy",
+        "act": "wear",
+        "what": "coat"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "姐弟俩欢喜若狂，又蹦又跳。",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "高兴得像要飞起来啦！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "雪花，雪花！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "哇，白白的！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "pn",
+     "line": [
+      "旁白",
+      "松树戴白帽。"
+     ],
+     "do": [
+      {
+       "id": "pn",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "items": [
+     {
+      "art": "snowman",
+      "x": 800,
+      "y": 640,
+      "s": 1.3,
+      "id": "sm",
+      "hidden": true
+     },
+     {
+      "art": "house",
+      "x": 1300,
+      "y": 600,
+      "s": 0.9,
+      "arg": true,
+      "id": "hs"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 480,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ],
+    "weather": "snow"
+   },
+   "lines": [
+    [
+     "旁白",
+     "他们堆了一个胖胖的雪人！",
+     {
+      "do": [
+       {
+        "id": "sm",
+        "act": "grow"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "欢喜若狂里，藏着“欢喜”两个字！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "高兴得像发了狂，就是欢喜若狂。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "sm",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“欢喜若狂”。"
+    ],
+    [
+     "乌龟爷爷",
+     "高兴得像发了狂一样。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "形容特别特别高兴，比如听说要去游乐园，欢喜若狂。",
+     "苗树",
+     {
+      "py": "xíng róng tè bié tè bié gāo xìng bǐ rú tīng shuō yào qù yóu lè yuán huān xǐ ruò kuáng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sm",
+     "line": [
+      "旁白",
+      "胖胖的雪人。"
+     ],
+     "do": [
+      {
+       "id": "sm",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "有我的名字呢！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我给雪人鼓掌！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "团团",
+    "下雪啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "items": [
+     {
+      "art": "snowman",
+      "x": 750,
+      "y": 640,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "pine",
+      "x": 1050,
+      "y": 620,
+      "s": 0.9,
+      "arg": true,
+      "id": "b"
+     },
+     {
+      "art": "house",
+      "x": 1330,
+      "y": 600,
+      "s": 0.9,
+      "arg": true,
+      "id": "c"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 430,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     }
+    ],
+    "weather": "snow"
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "雪人胖胖的。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "松树白白的。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "屋顶盖雪被。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "太开心啦！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪一个，是欢喜若狂？"
+      ],
+      "opts": [
+       {
+        "art": "happykids",
+        "label": "高兴得又蹦又叫",
+        "ok": true
+       },
+       {
+        "art": "sadkid",
+        "label": "难过得掉眼泪"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，高兴极了，停都停不下来。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "欢喜若狂"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "“若狂”的“若”，是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "好像",
+        "ok": true
+       },
+       {
+        "text": "如果下雨"
+       },
+       {
+        "text": "弱小"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "若，是好像。高兴得好像发了狂。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "用欢喜若狂说一句话，哪个合适？"
+      ],
+      "opts": [
+       {
+        "art": "snowman",
+        "label": "看见大雪乐坏了",
+        "ok": true
+       },
+       {
+        "art": "broom",
+        "label": "跟平常一样扫地"
+       },
+       {
+        "art": "clock",
+        "label": "看看现在几点钟"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对。看见大雪，我们欢喜若狂。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么我们江西很少见大雪？"
+   ],
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "items": [
+     {
+      "art": "snowman",
+      "x": 800,
+      "y": 640,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "x": 450,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "江西在南方，冬天比北方暖和。"
+    ],
+    [
+     "乌龟爷爷",
+     "雪花常常在半路化成雨。"
+    ],
+    [
+     "乌龟爷爷",
+     "偶尔特别冷，才能积起厚厚的雪。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "特别高兴的时候，要注意什么？"
+   ],
+   "scene": {
+    "sky": "snow",
+    "mountains": "snow",
+    "ground": "snow",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "x": 600,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "高兴得又蹦又跳，很好呀。"
+    ],
+    [
+     "乌龟爷爷",
+     "可也要看看脚下和周围，别摔倒、别撞到人。"
+    ],
+    [
+     "乌龟爷爷",
+     "雪地和冰面很滑，走慢一点。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "和家人说说最让你欢喜若狂的事！"
+  ],
+  "text": "大人和孩子轮流说一件“高兴得不得了”的事，并演出来：跳一跳、欢呼一声。告诉孩子：“欢喜”就是高兴。",
+  "safety": "玩雪戴手套、穿防滑鞋，玩完换干衣服；不吃雪。"
+ },
+ "stamp": "狂喜"
+}

@@ -1,0 +1,842 @@
+{
+ "id": "idiom-wanziqianhong",
+ "module": "idiom",
+ "title": "万紫千红",
+ "group": "颜色",
+ "season": "春",
+ "cover": {
+  "art": "peony",
+  "bg": "#f8e0ee"
+ },
+ "links": [
+  "poem-chunri",
+  "idiom-chaziyanhong",
+  "idiom-huatuanjincu"
+ ],
+ "titleLine": [
+  "旁白",
+  "万紫千红"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 300,
+      "y": 620,
+      "s": 1.0,
+      "id": "pb",
+      "hidden": true
+     },
+     {
+      "art": "peony",
+      "x": 620,
+      "y": 640,
+      "s": 1.1,
+      "id": "pe",
+      "hidden": true
+     },
+     {
+      "art": "rose",
+      "x": 900,
+      "y": 645,
+      "s": 1.0,
+      "id": "ro",
+      "hidden": true
+     },
+     {
+      "art": "rapeseed",
+      "x": 1100,
+      "y": 640,
+      "s": 1.0,
+      "id": "ra",
+      "hidden": true
+     },
+     {
+      "art": "flowers",
+      "x": 760,
+      "y": 665,
+      "s": 1.4,
+      "id": "fl",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1300,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1460,
+      "y": 665,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "春风一吹，花儿一下子全开啦！",
+     {
+      "do": [
+       {
+        "id": "pb",
+        "act": "grow"
+       },
+       {
+        "id": "pe",
+        "act": "grow"
+       },
+       {
+        "id": "ro",
+        "act": "grow"
+       },
+       {
+        "id": "ra",
+        "act": "grow"
+       },
+       {
+        "id": "fl",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "紫的、红的、粉的、黄的，好多呀！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "pe",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "万紫千红，就是花多、颜色多。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pb",
+     "line": [
+      "旁白",
+      "粉粉的桃花。"
+     ],
+     "do": [
+      {
+       "id": "pb",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ra",
+     "line": [
+      "旁白",
+      "黄黄的油菜花。"
+     ],
+     "do": [
+      {
+       "id": "ra",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "pe",
+     "line": [
+      "圆圆",
+      "大大的牡丹。"
+     ],
+     "do": [
+      {
+       "id": "pe",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "shop",
+      "x": 1250,
+      "y": 620,
+      "s": 1.1,
+      "id": "sp"
+     },
+     {
+      "art": "kite",
+      "x": 720,
+      "y": 430,
+      "s": 1.0,
+      "id": "kt",
+      "hidden": true
+     },
+     {
+      "art": "flowerbasket",
+      "x": 880,
+      "y": 650,
+      "s": 1.0,
+      "id": "fb",
+      "hidden": true
+     },
+     {
+      "art": "windowflower",
+      "x": 420,
+      "y": 430,
+      "s": 0.8,
+      "id": "wf",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 550,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 280,
+      "y": 665,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "街上有花篮、风筝，颜色真丰富。",
+     {
+      "do": [
+       {
+        "id": "fb",
+        "act": "show"
+       },
+       {
+        "id": "kt",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "小镇上万紫千红，好热闹！",
+     {
+      "do": [
+       {
+        "id": "wf",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我喜欢红色的那个！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "它也能比喻事物丰富多彩。",
+     "树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "kt",
+     "line": [
+      "团团",
+      "风筝飞起来！"
+     ],
+     "do": [
+      {
+       "id": "kt",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "fb",
+     "line": [
+      "圆圆",
+      "一篮子鲜花。"
+     ],
+     "do": [
+      {
+       "id": "fb",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "sp",
+     "line": [
+      "旁白",
+      "小卖部门口真好看。"
+     ],
+     "do": [
+      {
+       "id": "sp",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "willow",
+      "x": 280,
+      "y": 610,
+      "s": 1.1,
+      "id": "wl"
+     },
+     {
+      "art": "scholar",
+      "x": 620,
+      "y": 650,
+      "s": 1.1,
+      "id": "zx"
+     },
+     {
+      "art": "stream",
+      "x": 980,
+      "y": 660,
+      "s": 1.0,
+      "id": "st"
+     },
+     {
+      "art": "peachblossom",
+      "x": 1280,
+      "y": 620,
+      "s": 1.0,
+      "id": "pb",
+      "hidden": true
+     },
+     {
+      "art": "peony",
+      "x": 840,
+      "y": 590,
+      "s": 0.7,
+      "id": "pe",
+      "hidden": true
+     },
+     {
+      "char": "turtle",
+      "x": 440,
+      "y": 665,
+      "s": 0.75,
+      "id": "tu"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 150,
+      "y": 665,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "宋朝的朱熹，老家在现在的江西婺源。",
+     {
+      "do": [
+       {
+        "id": "zx",
+        "act": "bounce"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "他写《春日》，说到满眼的春花。",
+     {
+      "do": [
+       {
+        "id": "pb",
+        "act": "grow"
+       },
+       {
+        "id": "pe",
+        "act": "grow"
+       },
+       {
+        "id": "zx",
+        "act": "walk",
+        "dx": 60
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "等闲识得东风面，万紫千红总是春。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tu",
+        "act": "nod"
+       }
+      ],
+      "py": "děng xián shí de dōng fēng miàn wàn zǐ qiān hóng zǒng shì chūn"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zx",
+     "line": [
+      "旁白",
+      "朱熹去水边找春天。"
+     ],
+     "do": [
+      {
+       "id": "zx",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "小溪哗啦啦。"
+     ],
+     "do": [
+      {
+       "id": "st",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "wl",
+     "line": [
+      "圆圆",
+      "柳树发芽啦。"
+     ],
+     "do": [
+      {
+       "id": "wl",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "春天花开啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "peachblossom",
+      "x": 320,
+      "y": 620,
+      "s": 0.9,
+      "id": "a"
+     },
+     {
+      "art": "peony",
+      "x": 660,
+      "y": 645,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "rapeseed",
+      "x": 980,
+      "y": 645,
+      "s": 1.2,
+      "id": "c"
+     },
+     {
+      "art": "butterfly",
+      "x": 1250,
+      "y": 420,
+      "s": 1.6,
+      "id": "d"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "桃花粉粉的。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "牡丹大大的。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "油菜花黄黄的。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "蝴蝶！"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪一幅是万紫千红？"
+      ],
+      "opts": [
+       {
+        "art": "flowerbasket",
+        "label": "好多颜色的花",
+        "ok": true
+       },
+       {
+        "art": "snowman",
+        "label": "白白的雪地"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "花又多、颜色又多。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "万紫千红，说的是哪个季节的诗？"
+      ],
+      "opts": [
+       {
+        "art": "peachblossom",
+        "label": "春天",
+        "ok": true
+       },
+       {
+        "art": "snowflake",
+        "label": "冬天"
+       }
+      ],
+      "after": [
+       "团团",
+       "朱熹的诗叫《春日》，写春天。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "跟我一起读一读吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "万紫千红"
+     ],
+     [
+      "旁白读诗",
+      "万紫千红总是春。"
+     ]
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "“万紫千红总是春”是谁写的？"
+      ],
+      "opts": [
+       {
+        "text": "朱熹",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "杜甫"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是朱熹的《春日》。"
+      ]
+     },
+     {
+      "q": [
+       "乌龟爷爷",
+       "万紫千红里的“万”和“千”，说明什么？"
+      ],
+      "opts": [
+       {
+        "text": "多",
+        "ok": true
+       },
+       {
+        "text": "少"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "形容颜色和花非常多。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪一句话用对了万紫千红？"
+      ],
+      "opts": [
+       {
+        "art": "peony",
+        "label": "公园里万紫千红",
+        "ok": true
+       },
+       {
+        "art": "inkstone",
+        "label": "墨汁万紫千红"
+       },
+       {
+        "art": "snowman",
+        "label": "雪人万紫千红"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "花多色艳，才这么说。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "花儿为什么颜色那么鲜艳？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peony",
+      "x": 560,
+      "y": 650,
+      "s": 1.5,
+      "id": "pe"
+     },
+     {
+      "art": "bee",
+      "x": 820,
+      "y": 420,
+      "s": 1.8,
+      "id": "be"
+     },
+     {
+      "art": "butterfly",
+      "x": 990,
+      "y": 380,
+      "s": 1.4,
+      "id": "bf"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "鲜艳的颜色，能让蜜蜂和蝴蝶看见。"
+    ],
+    [
+     "乌龟爷爷",
+     "小虫子飞来吃花蜜，身上沾了花粉。"
+    ],
+    [
+     "乌龟爷爷",
+     "花粉带到别的花上，花才好结果。",
+     {
+      "py": "huā fěn dài dào bié de huā shàng huā cái hǎo jiē guǒ"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "“东风”是什么风？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "willow",
+      "x": 520,
+      "y": 610,
+      "s": 1.3,
+      "id": "wl"
+     },
+     {
+      "art": "peachblossom",
+      "x": 900,
+      "y": 620,
+      "s": 1.0,
+      "id": "pb"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "诗里的东风，就是春风。"
+    ],
+    [
+     "乌龟爷爷",
+     "春天，我们这里常吹来暖湿的风。"
+    ],
+    [
+     "乌龟爷爷",
+     "风是看不见的，可看到花开，就认出它啦。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "出门找一找颜色吧！"
+  ],
+  "text": "带孩子到公园或路边找花，数一数找到几种颜色，用彩笔照着点在纸上，最后说一句“万紫千红”。",
+  "safety": "不摘花、不尝花；有人花粉过敏要离远一点。"
+ },
+ "stamp": "千红"
+}

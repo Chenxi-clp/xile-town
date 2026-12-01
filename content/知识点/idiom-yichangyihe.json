@@ -1,0 +1,822 @@
+{
+ "id": "idiom-yichangyihe",
+ "module": "idiom",
+ "title": "一唱一和",
+ "group": "数字",
+ "cover": {
+  "art": "notes",
+  "bg": "#e3f0dc"
+ },
+ "links": [
+  "story-liusanjie",
+  "academy-duiduizi"
+ ],
+ "titleLine": [
+  "旁白",
+  "一唱一和",
+  {
+   "py": "yī chàng yī hè",
+   "tts": "一唱一贺"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "willow",
+      "id": "wl",
+      "x": 250,
+      "y": 600,
+      "s": 1.1
+     },
+     {
+      "art": "oriole",
+      "id": "b1",
+      "x": 420,
+      "y": 330,
+      "s": 1.6,
+      "hidden": true
+     },
+     {
+      "art": "cuckoo",
+      "id": "b2",
+      "x": 1250,
+      "y": 420,
+      "s": 1.6,
+      "hidden": true
+     },
+     {
+      "art": "tree",
+      "id": "tr",
+      "x": 1300,
+      "y": 600,
+      "s": 1.0,
+      "arg": "spring"
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 700,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 940,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "notes",
+      "id": "nt",
+      "x": 820,
+      "y": 380,
+      "s": 1.0,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "圆圆先唱一句：小鸟小鸟早！",
+     {
+      "do": [
+       {
+        "id": "b1",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       },
+       {
+        "id": "nt",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "团团跟着和一句：早呀早呀好！",
+     {
+      "do": [
+       {
+        "id": "b2",
+        "act": "show"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "nt",
+        "act": "bounce"
+       }
+      ],
+      "py": "tuán tuán gēn zhe hè yī jù zǎo ya zǎo ya hǎo",
+      "tts": "团团跟着贺一句：早呀早呀好！"
+     }
+    ],
+    [
+     "旁白",
+     "一个唱，一个接，就叫一唱一和。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       },
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "yí gè chàng yí gè jiē jiù jiào yī chàng yī hè",
+      "tts": "一个唱，一个接，就叫一唱一贺。"
+     }
+    ],
+    [
+     "圆圆",
+     "弟弟，我们唱得真好听！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "b1",
+     "line": [
+      "旁白",
+      "黄鹂唱一声。"
+     ]
+    },
+    {
+     "id": "b2",
+     "line": [
+      "旁白",
+      "杜鹃和一声。",
+      {
+       "py": "dù juān hè yī shēng",
+       "tts": "杜鹃贺一声。"
+      }
+     ]
+    },
+    {
+     "id": "nt",
+     "line": [
+      "旁白",
+      "歌声飘呀飘。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 450,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1150,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "drum",
+      "id": "dr",
+      "x": 800,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "art": "notes",
+      "id": "nt",
+      "x": 800,
+      "y": 360,
+      "s": 1.0,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "在幼儿园，你拍一下鼓，我接一下手。",
+     {
+      "do": [
+       {
+        "id": "dr",
+        "act": "bounce"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "你唱我和，配合得好开心。",
+     {
+      "do": [
+       {
+        "id": "nt",
+        "act": "show"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "nǐ chàng wǒ hè pèi hé de hǎo kāi xīn",
+      "tts": "你唱我贺，配合得好开心。"
+     }
+    ],
+    [
+     "旁白",
+     "两个人说话，一个帮着一个，也叫一唱一和。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       },
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "liǎng gè rén shuō huà yí gè bāng zhe yí gè yě jiào yī chàng yī hè",
+      "tts": "两个人说话，一个帮着一个，也叫一唱一贺。"
+     }
+    ],
+    [
+     "团团",
+     "姐姐唱，我来和！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       },
+       {
+        "id": "nt",
+        "act": "glow"
+       }
+      ],
+      "py": "jiě jiě chàng wǒ lái hè",
+      "tts": "姐姐唱，我来贺！"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dr",
+     "line": [
+      "团团",
+      "咚！咚！"
+     ]
+    },
+    {
+     "id": "nt",
+     "line": [
+      "旁白",
+      "好听的歌。"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我先唱！"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": "autumn",
+    "weather": "leaves",
+    "items": [
+     {
+      "art": "reed",
+      "id": "r",
+      "x": 250,
+      "y": 610,
+      "s": 1.0
+     },
+     {
+      "art": "wutong",
+      "id": "wt",
+      "x": 1320,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "art": "man",
+      "id": "m1",
+      "x": 620,
+      "y": 650,
+      "s": 1.0,
+      "arg": "#4f7fb0"
+     },
+     {
+      "art": "woman",
+      "id": "w1",
+      "x": 940,
+      "y": 650,
+      "s": 1.0,
+      "arg": "#c9584a"
+     },
+     {
+      "art": "leaf",
+      "id": "lf",
+      "x": 800,
+      "y": 300,
+      "s": 1.4,
+      "hidden": true
+     },
+     {
+      "art": "notes",
+      "id": "nt",
+      "x": 780,
+      "y": 420,
+      "s": 0.9,
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "很早很早的《诗经》里，有一首小歌。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "风吹着树叶，有人说：你先唱，我来和。",
+     {
+      "do": [
+       {
+        "id": "nt",
+        "act": "show"
+       },
+       {
+        "id": "m1",
+        "act": "bounce"
+       },
+       {
+        "id": "w1",
+        "act": "bounce"
+       }
+      ],
+      "py": "fēng chuī zhe shù yè yǒu rén shuō nǐ xiān chàng wǒ lái hè",
+      "tts": "风吹着树叶，有人说：你先唱，我来贺。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "原来的句子是：叔兮伯兮，倡予和女。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "fall"
+       }
+      ],
+      "py": "yuán lái de jù zi shì shū xī bó xī chàng yǔ hè rǔ",
+      "tts": "原来的句子是：叔兮伯兮，唱与贺汝。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“一唱一和”。",
+     {
+      "py": "zhè jiù shì chéng yǔ yī chàng yī hè"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "意思是一个唱，一个跟着应和，配合很好。",
+     "苗树",
+     {
+      "py": "yì si shì yí gè chàng yí gè gēn zhe yìng hè pèi hé hěn hǎo"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "常用它来说两人配合，比如我和妹妹一唱一和表演。",
+     "苗树",
+     {
+      "py": "cháng yòng tā lái shuō liǎng rén pèi hé bǐ rú wǒ hé mèi mèi yī chàng yī hè biǎo yǎn"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "m1",
+     "line": [
+      "旁白",
+      "他唱起来了。"
+     ]
+    },
+    {
+     "id": "w1",
+     "line": [
+      "旁白",
+      "她跟着和。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "谁在唱歌呀？点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "oriole",
+      "id": "a",
+      "x": 350,
+      "y": 400,
+      "s": 1.8
+     },
+     {
+      "art": "frog",
+      "id": "b",
+      "x": 650,
+      "y": 620,
+      "s": 1.8
+     },
+     {
+      "art": "rooster",
+      "id": "c",
+      "x": 980,
+      "y": 620,
+      "s": 1.1
+     },
+     {
+      "art": "duck",
+      "id": "d",
+      "x": 1300,
+      "y": 620,
+      "s": 1.5
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "黄鹂，啾啾啾。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "青蛙，呱呱呱！"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "公鸡，喔喔喔。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "鸭子，嘎嘎嘎！"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪个是一唱一和？",
+       {
+        "py": "nǎ ge shì yī chàng yī hè",
+        "tts": "哪个是一唱一贺？"
+       }
+      ],
+      "opts": [
+       {
+        "art": "happykids",
+        "label": "你唱我和",
+        "ok": true
+       },
+       {
+        "art": "sadkid",
+        "label": "一个人不出声"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，一个唱，一个跟着应，就是一唱一和。",
+       {
+        "py": "duì yí gè chàng yí gè gēn zhe yìng jiù shì yī chàng yī hè",
+        "tts": "对，一个唱，一个跟着应，就是一唱一贺。"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "一唱一和",
+      {
+       "py": "yī chàng yī hè",
+       "tts": "一唱一贺"
+      }
+     ]
+    ],
+    "record": true
+   },
+   {
+    "t": "rhythm",
+    "lines": [
+     [
+      "旁白",
+      "我唱小鸟叫，"
+     ],
+     [
+      "旁白",
+      "你和风儿笑。",
+      {
+       "py": "nǐ hè fēng ér xiào",
+       "tts": "你贺风儿笑。"
+      }
+     ]
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "“一唱一和”的和，是什么意思？",
+       {
+        "py": "yī chàng yī hè de hè shì shén me yì si",
+        "tts": "“一唱一贺”的贺，是什么意思？"
+       }
+      ],
+      "opts": [
+       {
+        "text": "跟着应声",
+        "ok": true
+       },
+       {
+        "text": "河里的水"
+       },
+       {
+        "text": "盒子"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "这里读贺，是跟着唱、跟着应的意思。",
+       {
+        "py": "zhè lǐ dú hè shì gēn zhe chàng gēn zhe yìng de yì si"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "哪句话，用对了一唱一和？",
+       {
+        "py": "nǎ jù huà yòng duì le yī chàng yī hè",
+        "tts": "哪句话，用对了一唱一贺？"
+       }
+      ],
+      "opts": [
+       {
+        "text": "姐弟一唱一和",
+        "ok": true
+       },
+       {
+        "text": "石头一唱一和"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，两个人配合着唱和说，才是一唱一和。",
+       {
+        "py": "duì liǎng gè rén pèi hé zhe chàng hè shuō cái shì yī chàng yī hè",
+        "tts": "对，两个人配合着唱和说，才是一唱一贺。"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "一唱一和",
+      {
+       "py": "yī chàng yī hè",
+       "tts": "一唱一贺"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么两个人一起唱，更好玩？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 500,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 750,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1180,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "notes",
+      "id": "nt",
+      "x": 630,
+      "y": 360,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "一个唱的时候，另一个认真听。"
+    ],
+    [
+     "乌龟爷爷",
+     "听完了，马上接上去。"
+    ],
+    [
+     "乌龟爷爷",
+     "你听我、我听你，就配合好啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "这个“和”，还有别的读音吗？",
+    {
+     "py": "zhè ge hè hái yǒu bié de dú yīn ma",
+     "tts": "这个“贺”，还有别的读音吗？"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 450,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "art": "slips",
+      "id": "s",
+      "x": 780,
+      "y": 620,
+      "s": 1.4
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "我和你，这里读合。"
+    ],
+    [
+     "乌龟爷爷",
+     "一唱一和，这里读贺。",
+     {
+      "py": "yī chàng yī hè zhè lǐ dú hè",
+      "tts": "一唱一贺，这里读贺。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "一个字，有时有好几个读音。"
+    ],
+    [
+     "乌龟爷爷",
+     "跟着别人唱，叫和，读贺。",
+     {
+      "py": "gēn zhe bié rén chàng jiào hè dú hè",
+      "tts": "跟着别人唱，叫贺，读贺。"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我唱一句，你和一句，来试试！",
+   {
+    "py": "wǒ chàng yī jù nǐ hè yī jù lái shì shì",
+    "tts": "我唱一句，你贺一句，来试试！"
+   }
+  ],
+  "text": "大人唱一句儿歌，让孩子接下一句；也可以大人学小猫叫，孩子学小狗应。轮流先开头，玩一会儿就说“我们一唱一和”。",
+  "safety": ""
+ },
+ "stamp": "唱和"
+}

@@ -1,0 +1,648 @@
+{
+ "id": "idiom-xixiaoyankai",
+ "module": "idiom",
+ "title": "喜笑颜开",
+ "group": "心情",
+ "season": "秋",
+ "cover": {
+  "art": "orange",
+  "bg": "#fde7c9"
+ },
+ "links": [
+  "idiom-meikaiyanxiao",
+  "idiom-xiaozhuyankai",
+  "idiom-wugufengdeng"
+ ],
+ "titleLine": [
+  "旁白",
+  "喜笑颜开"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": "autumn",
+    "items": [
+     {
+      "art": "orangetree",
+      "x": 500,
+      "y": 620,
+      "s": 1.3,
+      "id": "o1"
+     },
+     {
+      "art": "orangetree",
+      "x": 1150,
+      "y": 620,
+      "s": 1.1,
+      "id": "o2"
+     },
+     {
+      "art": "farmer",
+      "x": 800,
+      "y": 655,
+      "s": 1.35,
+      "id": "fm"
+     },
+     {
+      "art": "basket",
+      "x": 980,
+      "y": 665,
+      "s": 0.9,
+      "id": "bk",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1370,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "秋天到了，橘子树挂满橘子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "o1",
+        "act": "shake"
+       },
+       {
+        "id": "o2",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "果农摘下一大筐，丰收啦！",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "show"
+       },
+       {
+        "id": "fm",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "大家喜笑颜开，满脸都是笑。",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "o1",
+     "line": [
+      "旁白",
+      "橘子黄澄澄。"
+     ],
+     "do": [
+      {
+       "id": "o1",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "fm",
+     "line": [
+      "旁白",
+      "果农笑哈哈。"
+     ],
+     "do": [
+      {
+       "id": "fm",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "好多橘子呀！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "tb"
+     },
+     {
+      "art": "orange",
+      "x": 700,
+      "y": 532,
+      "s": 0.9,
+      "id": "r1",
+      "hidden": true
+     },
+     {
+      "art": "orange",
+      "x": 800,
+      "y": 532,
+      "s": 0.9,
+      "id": "r2",
+      "hidden": true
+     },
+     {
+      "art": "orange",
+      "x": 900,
+      "y": 532,
+      "s": 0.9,
+      "id": "r3",
+      "hidden": true
+     },
+     {
+      "art": "oldwoman",
+      "x": 1150,
+      "y": 655,
+      "s": 1.35,
+      "id": "nn"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 420,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 200,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "甜甜的橘子，分给全家人尝一尝。",
+     {
+      "do": [
+       {
+        "id": "r1",
+        "act": "show"
+       },
+       {
+        "id": "r2",
+        "act": "show"
+       },
+       {
+        "id": "r3",
+        "act": "show"
+       }
+      ],
+      "py": "tián tián de jú zi fēn gěi quán jiā rén cháng yi cháng"
+     }
+    ],
+    [
+     "旁白",
+     "奶奶尝一口，喜笑颜开。",
+     {
+      "do": [
+       {
+        "id": "nn",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "高兴的笑挂满脸，就是喜笑颜开。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“喜笑颜开”。"
+    ],
+    [
+     "乌龟爷爷",
+     "高兴得满脸是笑。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "形容特别高兴，比如收到礼物，大家喜笑颜开。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "r2",
+     "line": [
+      "旁白",
+      "橘子甜甜的。"
+     ],
+     "do": [
+      {
+       "id": "r2",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "nn",
+     "line": [
+      "旁白",
+      "奶奶说：真甜！"
+     ],
+     "do": [
+      {
+       "id": "nn",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我给大家分橘子。"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "团团",
+    "丰收啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": "autumn",
+    "items": [
+     {
+      "art": "orangetree",
+      "x": 600,
+      "y": 620,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "basket",
+      "x": 900,
+      "y": 660,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "farmer",
+      "x": 1180,
+      "y": 655,
+      "s": 1.35,
+      "id": "c"
+     },
+     {
+      "char": "tuantuan",
+      "x": 300,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "橘子树。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "大箩筐。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "果农笑啦。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "丰收啦！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "把橘子放进箩筐里。"
+    ],
+    "targets": [
+     {
+      "id": "bk",
+      "art": "basket",
+      "x": 800,
+      "y": 560,
+      "s": 1.8
+     }
+    ],
+    "pieces": [
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "一个橘子进筐啦。"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "又一个，真多呀。"
+      ]
+     },
+     {
+      "art": "orange",
+      "to": "bk",
+      "line": [
+       "旁白",
+       "装好啦，丰收了！"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "大丰收，大家喜笑颜开！"
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "喜笑颜开"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "喜笑颜开，是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "满脸笑",
+        "ok": true
+       },
+       {
+        "text": "很生气"
+       },
+       {
+        "text": "想睡觉"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "心里高兴，满脸笑容。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "用喜笑颜开说一句话，哪个合适？"
+      ],
+      "opts": [
+       {
+        "art": "orangetree",
+        "label": "橘子大丰收",
+        "ok": true
+       },
+       {
+        "art": "jarbroken",
+        "label": "坛子摔破了"
+       },
+       {
+        "art": "lightning",
+        "label": "半夜打大雷"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对。橘子丰收，果农喜笑颜开。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "橘子为什么常在秋冬成熟？"
+   ],
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": "autumn",
+    "items": [
+     {
+      "art": "orangetree",
+      "x": 800,
+      "y": 620,
+      "s": 1.4
+     },
+     {
+      "char": "tuantuan",
+      "x": 450,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "橘子树春天开小白花，花落了结出小果子。",
+     {
+      "py": "jú zi shù chūn tiān kāi xiǎo bái huā huā luò le jiē chū xiǎo guǒ zi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "小果子长过一个夏天，秋天慢慢变黄变甜。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "我们江西什么橘子很有名？"
+   ],
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": "autumn",
+    "items": [
+     {
+      "art": "orangetree",
+      "x": 800,
+      "y": 620,
+      "s": 1.4
+     },
+     {
+      "char": "yuanyuan",
+      "x": 450,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "赣州的脐橙，南丰的蜜橘，都很有名。"
+    ],
+    [
+     "乌龟爷爷",
+     "秋冬时节，果园里一片金黄。"
+    ],
+    [
+     "乌龟爷爷",
+     "果农辛苦一年，丰收时喜笑颜开。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "一起剥橘子、分橘子吧！",
+   {
+    "py": "yì qǐ bāo jú zi fēn jú zi ba"
+   }
+  ],
+  "text": "和孩子洗手后一起剥橘子，数一数有几瓣，分给家里每个人，看看谁吃到后笑得最开心，说一句“喜笑颜开”。",
+  "safety": "两岁的弟弟吃橘子要去掉籽和白筋、撕成小块，大人看着。"
+ },
+ "stamp": "丰收"
+}

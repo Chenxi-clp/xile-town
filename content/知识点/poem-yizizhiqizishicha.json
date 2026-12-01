@@ -1,0 +1,1760 @@
+{
+ "id": "poem-yizizhiqizishicha",
+ "module": "poem",
+ "title": "一字至七字诗·茶",
+ "group": "趣味",
+ "season": "春",
+ "cover": {
+  "art": "teapot",
+  "bg": "#dcead2"
+ },
+ "links": [
+  "jieqi-guyu"
+ ],
+ "titleLine": [
+  "旁白",
+  "一字至七字诗·茶"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "teabush",
+      "x": 500,
+      "y": 640,
+      "s": 1.4,
+      "id": "bush"
+     },
+     {
+      "art": "teabush",
+      "x": 950,
+      "y": 630,
+      "s": 1.1,
+      "id": "bush2"
+     },
+     {
+      "art": "leaf",
+      "x": 720,
+      "y": 450,
+      "s": 1,
+      "arg": "#8ac45a",
+      "id": "bud",
+      "hidden": true
+     },
+     {
+      "art": "scholar",
+      "x": 1250,
+      "y": 645,
+      "s": 1,
+      "id": "yuan",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 650,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "唐朝诗人元稹，写过一首很特别的诗。",
+     {
+      "do": [
+       {
+        "id": "yuan",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "相传朋友白居易要出远门，大家写诗送他。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yuan",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "元稹分到的题目是：茶！",
+     {
+      "do": [
+       {
+        "id": "bush",
+        "act": "swing"
+       },
+       {
+        "id": "bud",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "茶叶香香的，小芽嫩嫩的。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bud",
+        "act": "glow"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bush",
+     "line": [
+      "旁白",
+      "绿绿的茶树。"
+     ],
+     "do": [
+      {
+       "id": "bush",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "bud",
+     "line": [
+      "圆圆",
+      "嫩嫩的芽。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "millstone",
+      "x": 350,
+      "y": 645,
+      "s": 0.9,
+      "id": "mill"
+     },
+     {
+      "art": "fire",
+      "x": 650,
+      "y": 650,
+      "s": 0.8,
+      "id": "fire"
+     },
+     {
+      "art": "teapot",
+      "x": 650,
+      "y": 560,
+      "s": 1,
+      "id": "pot",
+      "hidden": true
+     },
+     {
+      "art": "table",
+      "x": 1000,
+      "y": 650,
+      "s": 1.1,
+      "id": "table"
+     },
+     {
+      "art": "bowl",
+      "x": 1000,
+      "y": 550,
+      "s": 0.8,
+      "id": "bowl",
+      "hidden": true
+     },
+     {
+      "art": "monk",
+      "x": 1250,
+      "y": 645,
+      "s": 1,
+      "arg": "#8a8478",
+      "id": "monk"
+     },
+     {
+      "char": "tuantuan",
+      "x": 150,
+      "y": 650,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "写诗的人和寺里的和尚，都很爱喝茶。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "monk",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "古人先把茶碾碎，用细纱筛一筛。",
+     {
+      "do": [
+       {
+        "id": "mill",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "再煮一煮，倒进碗里，浮起淡黄的茶沫。",
+     {
+      "do": [
+       {
+        "id": "pot",
+        "act": "show"
+       },
+       {
+        "id": "fire",
+        "act": "glow"
+       },
+       {
+        "id": "bowl",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "晚上喝茶看明月，早上喝茶看朝霞。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bowl",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pot",
+     "line": [
+      "旁白",
+      "咕嘟咕嘟煮茶。"
+     ],
+     "do": [
+      {
+       "id": "pot",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "mill",
+     "line": [
+      "旁白",
+      "碾呀碾。"
+     ],
+     "do": [
+      {
+       "id": "mill",
+       "act": "spin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 160,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r1k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 755,
+      "y": 230,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r2k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 845,
+      "y": 230,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r2k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 710,
+      "y": 300,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r3k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 300,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r3k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 890,
+      "y": 300,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r3k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 665,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 755,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 845,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 935,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 620,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 710,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 890,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 980,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k4",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 575,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 665,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 755,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 845,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 935,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k4",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 1025,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k5",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 530,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 620,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 710,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 890,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k4",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 980,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k5",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 1070,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k6",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 650,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1350,
+      "y": 650,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "看，这首诗像一座宝塔：上面尖，下面宽。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "r1k0",
+        "act": "show"
+       },
+       {
+        "id": "r2k0",
+        "act": "show"
+       },
+       {
+        "id": "r2k1",
+        "act": "show"
+       },
+       {
+        "id": "r3k0",
+        "act": "show"
+       },
+       {
+        "id": "r3k1",
+        "act": "show"
+       },
+       {
+        "id": "r3k2",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "第一行一个字，后面每行两句。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       },
+       {
+        "id": "r4k0",
+        "act": "show"
+       },
+       {
+        "id": "r4k1",
+        "act": "show"
+       },
+       {
+        "id": "r4k2",
+        "act": "show"
+       },
+       {
+        "id": "r4k3",
+        "act": "show"
+       },
+       {
+        "id": "r5k0",
+        "act": "show"
+       },
+       {
+        "id": "r5k1",
+        "act": "show"
+       },
+       {
+        "id": "r5k2",
+        "act": "show"
+       },
+       {
+        "id": "r5k3",
+        "act": "show"
+       },
+       {
+        "id": "r5k4",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "每句从两个字、三个字，一直长到七个字。",
+     {
+      "do": [
+       {
+        "id": "r6k0",
+        "act": "show"
+       },
+       {
+        "id": "r6k1",
+        "act": "show"
+       },
+       {
+        "id": "r6k2",
+        "act": "show"
+       },
+       {
+        "id": "r6k3",
+        "act": "show"
+       },
+       {
+        "id": "r6k4",
+        "act": "show"
+       },
+       {
+        "id": "r6k5",
+        "act": "show"
+       },
+       {
+        "id": "r7k0",
+        "act": "show"
+       },
+       {
+        "id": "r7k1",
+        "act": "show"
+       },
+       {
+        "id": "r7k2",
+        "act": "show"
+       },
+       {
+        "id": "r7k3",
+        "act": "show"
+       },
+       {
+        "id": "r7k4",
+        "act": "show"
+       },
+       {
+        "id": "r7k5",
+        "act": "show"
+       },
+       {
+        "id": "r7k6",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "r1k0",
+     "line": [
+      "圆圆",
+      "塔尖：一个字。"
+     ],
+     "do": [
+      {
+       "id": "r1k0",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "r7k3",
+     "line": [
+      "团团",
+      "塔底最宽！"
+     ],
+     "do": [
+      {
+       "id": "r7k3",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 160,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r1k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 755,
+      "y": 230,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r2k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 845,
+      "y": 230,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r2k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 710,
+      "y": 300,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r3k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 300,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r3k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 890,
+      "y": 300,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r3k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 665,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 755,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 845,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 935,
+      "y": 370,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r4k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 620,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 710,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 890,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 980,
+      "y": 440,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r5k4",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 575,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 665,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 755,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 845,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 935,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k4",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 1025,
+      "y": 510,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r6k5",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 530,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k0",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 620,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k1",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 710,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k2",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k3",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 890,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k4",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 980,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k5",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "leaf",
+      "x": 1070,
+      "y": 580,
+      "s": 0.8,
+      "arg": "#4f9a4a",
+      "id": "r7k6",
+      "hidden": true,
+      "noShadow": true
+     },
+     {
+      "art": "teapot",
+      "x": 220,
+      "y": 640,
+      "s": 1.1,
+      "id": "pot"
+     },
+     {
+      "art": "moon",
+      "x": 200,
+      "y": 250,
+      "s": 0.7,
+      "id": "moon",
+      "hidden": true
+     },
+     {
+      "art": "sunset",
+      "x": 1400,
+      "y": 330,
+      "s": 0.7,
+      "id": "sun",
+      "hidden": true
+     },
+     {
+      "art": "bowl",
+      "x": 1380,
+      "y": 645,
+      "s": 0.9,
+      "id": "bowl"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "茶，",
+     {
+      "do": [
+       {
+        "id": "r1k0",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "香叶，嫩芽。",
+     {
+      "do": [
+       {
+        "id": "r2k0",
+        "act": "show"
+       },
+       {
+        "id": "r2k1",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "慕诗客，爱僧家。",
+     {
+      "do": [
+       {
+        "id": "r3k0",
+        "act": "show"
+       },
+       {
+        "id": "r3k1",
+        "act": "show"
+       },
+       {
+        "id": "r3k2",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "碾雕白玉，罗织红纱。",
+     {
+      "do": [
+       {
+        "id": "r4k0",
+        "act": "show"
+       },
+       {
+        "id": "r4k1",
+        "act": "show"
+       },
+       {
+        "id": "r4k2",
+        "act": "show"
+       },
+       {
+        "id": "r4k3",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "铫煎黄蕊色，碗转曲尘花。",
+     {
+      "tts": "吊煎黄蕊色，碗转屈尘花。",
+      "do": [
+       {
+        "id": "r5k0",
+        "act": "show"
+       },
+       {
+        "id": "r5k1",
+        "act": "show"
+       },
+       {
+        "id": "r5k2",
+        "act": "show"
+       },
+       {
+        "id": "r5k3",
+        "act": "show"
+       },
+       {
+        "id": "r5k4",
+        "act": "show"
+       },
+       {
+        "id": "pot",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "夜后邀陪明月，晨前命对朝霞。",
+     {
+      "do": [
+       {
+        "id": "r6k0",
+        "act": "show"
+       },
+       {
+        "id": "r6k1",
+        "act": "show"
+       },
+       {
+        "id": "r6k2",
+        "act": "show"
+       },
+       {
+        "id": "r6k3",
+        "act": "show"
+       },
+       {
+        "id": "r6k4",
+        "act": "show"
+       },
+       {
+        "id": "r6k5",
+        "act": "show"
+       },
+       {
+        "id": "moon",
+        "act": "show"
+       },
+       {
+        "id": "sun",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "洗尽古今人不倦，将知醉后岂堪夸。",
+     {
+      "do": [
+       {
+        "id": "r7k0",
+        "act": "show"
+       },
+       {
+        "id": "r7k1",
+        "act": "show"
+       },
+       {
+        "id": "r7k2",
+        "act": "show"
+       },
+       {
+        "id": "r7k3",
+        "act": "show"
+       },
+       {
+        "id": "r7k4",
+        "act": "show"
+       },
+       {
+        "id": "r7k5",
+        "act": "show"
+       },
+       {
+        "id": "r7k6",
+        "act": "show"
+       },
+       {
+        "id": "bowl",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pot",
+     "line": [
+      "旁白",
+      "一把茶壶。"
+     ],
+     "do": [
+      {
+       "id": "pot",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "r1k0",
+     "line": [
+      "圆圆",
+      "一个字：茶。"
+     ],
+     "do": [
+      {
+       "id": "r1k0",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "茶是怎么来的？点一点！"
+   ],
+   "need": 4,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "teabush",
+      "x": 300,
+      "y": 640,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "basket",
+      "x": 550,
+      "y": 645,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "millstone",
+      "x": 780,
+      "y": 645,
+      "s": 0.8,
+      "id": "c"
+     },
+     {
+      "art": "teapot",
+      "x": 1050,
+      "y": 640,
+      "s": 1,
+      "id": "d"
+     },
+     {
+      "art": "bowl",
+      "x": 1300,
+      "y": 645,
+      "s": 1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "茶树。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "装茶叶的篮子。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "碾茶的石磨。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "茶壶。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "团团",
+      "小碗。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "茶，"
+     ],
+     [
+      "旁白读诗",
+      "香叶，嫩芽。"
+     ],
+     [
+      "旁白读诗",
+      "慕诗客，爱僧家。"
+     ],
+     [
+      "旁白读诗",
+      "碾雕白玉，罗织红纱。"
+     ],
+     [
+      "旁白读诗",
+      "铫煎黄蕊色，碗转曲尘花。",
+      {
+       "tts": "吊煎黄蕊色，碗转屈尘花。"
+      }
+     ],
+     [
+      "旁白读诗",
+      "夜后邀陪明月，晨前命对朝霞。"
+     ],
+     [
+      "旁白读诗",
+      "洗尽古今人不倦，将知醉后岂堪夸。"
+     ]
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "茶是怎么做出来的？排一排！"
+    ],
+    "cards": [
+     {
+      "art": "teabush",
+      "line": [
+       "旁白",
+       "先从茶树上采嫩叶。"
+      ]
+     },
+     {
+      "art": "millstone",
+      "line": [
+       "旁白",
+       "古时候把茶碾碎。"
+      ]
+     },
+     {
+      "art": "teapot",
+      "line": [
+       "旁白",
+       "再煮一煮。"
+      ]
+     },
+     {
+      "art": "bowl",
+      "line": [
+       "旁白",
+       "倒进碗里喝。"
+      ]
+     }
+    ],
+    "done": [
+     "团团",
+     "一碗茶做好啦！"
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "茶，"
+     ],
+     [
+      "旁白读诗",
+      "香叶，嫩芽。"
+     ],
+     [
+      "旁白读诗",
+      "慕诗客，爱僧家。"
+     ],
+     [
+      "旁白读诗",
+      "碾雕白玉，罗织红纱。"
+     ],
+     [
+      "旁白读诗",
+      "铫煎黄蕊色，碗转曲尘花。",
+      {
+       "tts": "吊煎黄蕊色，碗转屈尘花。"
+      }
+     ],
+     [
+      "旁白读诗",
+      "夜后邀陪明月，晨前命对朝霞。"
+     ],
+     [
+      "旁白读诗",
+      "洗尽古今人不倦，将知醉后岂堪夸。"
+     ]
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "这首诗的形状像什么？"
+      ],
+      "opts": [
+       {
+        "text": "宝塔",
+        "ok": true
+       },
+       {
+        "text": "圆球"
+       },
+       {
+        "text": "小船"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "上面尖下面宽，叫宝塔诗。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "这首诗是谁写的？"
+      ],
+      "opts": [
+       {
+        "text": "元稹",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "苏轼"
+       },
+       {
+        "text": "陆游"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是唐朝的元稹。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "最后一行，每句有几个字？"
+      ],
+      "opts": [
+       {
+        "text": "七个",
+        "ok": true
+       },
+       {
+        "text": "一个"
+       },
+       {
+        "text": "三个"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "从一个字一直长到七个字。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "元稹的好朋友是哪位诗人？"
+      ],
+      "opts": [
+       {
+        "text": "白居易",
+        "ok": true
+       },
+       {
+        "text": "陶渊明"
+       },
+       {
+        "text": "王绩"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "元稹和白居易是很要好的朋友。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "宝塔从上到下，排一排！"
+    ],
+    "cards": [
+     {
+      "art": "leaf",
+      "line": [
+       "旁白",
+       "塔尖：茶。"
+      ],
+      "arg": "#8ac45a"
+     },
+     {
+      "art": "teabush",
+      "line": [
+       "旁白",
+       "第二层：香叶，嫩芽。"
+      ]
+     },
+     {
+      "art": "pagoda",
+      "line": [
+       "旁白",
+       "一层比一层宽，像宝塔。"
+      ]
+     }
+    ],
+    "done": [
+     "团团",
+     "宝塔搭好啦！"
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "茶叶是从哪里来的？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "teabush",
+      "x": 550,
+      "y": 640,
+      "s": 1.8
+     },
+     {
+      "art": "basket",
+      "x": 950,
+      "y": 645,
+      "s": 1.3
+     },
+     {
+      "char": "turtle",
+      "x": 1330,
+      "y": 660,
+      "id": "tu",
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "茶叶长在茶树上。"
+    ],
+    [
+     "乌龟爷爷",
+     "春天，人们采下嫩嫩的小芽叶。"
+    ],
+    [
+     "乌龟爷爷",
+     "做干以后，用热水一泡，香味就出来啦。我们江西的庐山、婺源都产好茶。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "团团",
+    "为什么春天的嫩茶受欢迎？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "teabush",
+      "x": 550,
+      "y": 640,
+      "s": 1.8
+     },
+     {
+      "art": "teapot",
+      "x": 950,
+      "y": 640,
+      "s": 1.3
+     },
+     {
+      "char": "turtle",
+      "x": 1330,
+      "y": 660,
+      "id": "tu",
+      "s": 0.9
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "冬天里，茶树长得慢，攒了好多养分。"
+    ],
+    [
+     "乌龟爷爷",
+     "春天发出的第一批嫩芽，又鲜又香。"
+    ],
+    [
+     "乌龟爷爷",
+     "很多好茶要在清明、谷雨前后采。"
+    ],
+    [
+     "乌龟爷爷",
+     "我们江西婺源的绿茶、庐山的云雾茶都很有名。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来搭一首宝塔诗吧！"
+  ],
+  "text": "用积木或纸片从上到下摆一、二、三层，再和孩子编一首小宝塔诗，如“猫，小猫，花小猫”。大人泡茶时让孩子闻一闻茶叶香。",
+  "safety": "热水、热茶壶一定放远，只由大人倒；小孩子喝白开水或菊花茶，不喝浓茶。"
+ },
+ "stamp": "茶"
+}

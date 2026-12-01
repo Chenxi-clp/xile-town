@@ -1,0 +1,966 @@
+{
+ "id": "story-fubanchuan",
+ "module": "story",
+ "title": "蝜蝂传",
+ "group": "寓言",
+ "season": "夏",
+ "cover": {
+  "art": "ladybug",
+  "bg": "#ecebd2"
+ },
+ "links": [
+  "story-bamiaozhuzhang"
+ ],
+ "titleLine": [
+  "旁白",
+  "蝜蝂传",
+  {
+   "py": "fù bǎn zhuàn"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "ladybug",
+      "x": 450,
+      "y": 650,
+      "s": 1.6,
+      "id": "bg"
+     },
+     {
+      "art": "leaf",
+      "x": 900,
+      "y": 640,
+      "s": 1.0,
+      "id": "lf",
+      "arg": "#4f9a4f",
+      "hidden": true
+     },
+     {
+      "art": "stone",
+      "x": 1100,
+      "y": 640,
+      "s": 0.9,
+      "id": "st",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "古时候，有一只小虫子，爱捡东西。",
+     {
+      "do": [
+       {
+        "id": "bg",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "看见一片叶子，它就背上。",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "show"
+       },
+       {
+        "id": "lf",
+        "act": "move",
+        "dx": -440,
+        "dy": -30
+       },
+       {
+        "id": "bg",
+        "act": "shake"
+       }
+      ],
+      "py": "kàn jiàn yī piàn yè zi tā jiù bēi shàng"
+     }
+    ],
+    [
+     "旁白",
+     "看见一块小石头，它也背上。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "show"
+       },
+       {
+        "id": "st",
+        "act": "move",
+        "dx": -640,
+        "dy": -60
+       }
+      ],
+      "py": "kàn jiàn yī kuài xiǎo shí tou tā yě bēi shàng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bg",
+     "line": [
+      "旁白",
+      "小虫子，慢慢地爬。"
+     ],
+     "do": [
+      {
+       "id": "bg",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "lf",
+     "line": [
+      "旁白",
+      "一片绿叶子。"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "它背得动吗？",
+      {
+       "py": "tā bēi de dòng ma"
+      }
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "ladybug",
+      "x": 600,
+      "y": 650,
+      "s": 1.6,
+      "id": "bg"
+     },
+     {
+      "art": "leaf",
+      "x": 600,
+      "y": 600,
+      "s": 0.9,
+      "id": "lf",
+      "arg": "#4f9a4f"
+     },
+     {
+      "art": "stone",
+      "x": 610,
+      "y": 570,
+      "s": 0.7,
+      "id": "st"
+     },
+     {
+      "art": "peanut",
+      "x": 620,
+      "y": 545,
+      "s": 0.8,
+      "id": "pn",
+      "hidden": true
+     },
+     {
+      "art": "jujube",
+      "x": 1000,
+      "y": 650,
+      "s": 1.0,
+      "id": "jj",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "它越背越多，背上堆得高高的。",
+     {
+      "do": [
+       {
+        "id": "pn",
+        "act": "show"
+       },
+       {
+        "id": "bg",
+        "act": "swing"
+       }
+      ],
+      "py": "tā yuè bēi yuè duō bèi shàng duī de gāo gāo de"
+     }
+    ],
+    [
+     "旁白",
+     "东西越来越重，它爬得越来越慢。",
+     {
+      "do": [
+       {
+        "id": "bg",
+        "act": "shake"
+       }
+      ],
+      "py": "dōng xī yuè lái yuè zhòng tā pá de yuè lái yuè màn"
+     }
+    ],
+    [
+     "团团",
+     "好重呀，快放下吧！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "可它还是，看见什么就背什么。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "jj",
+        "act": "show"
+       },
+       {
+        "id": "jj",
+        "act": "move",
+        "dx": -380,
+        "dy": -30
+       }
+      ],
+      "py": "kě tā hái shì kàn jiàn shén me jiù bēi shén me"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bg",
+     "line": [
+      "旁白",
+      "它背得歪歪的。",
+      {
+       "py": "tā bēi de wāi wāi de"
+      }
+     ],
+     "do": [
+      {
+       "id": "bg",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "石头，重重的。",
+      {
+       "py": "shí tou zhòng zhòng de"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "放下一点吧！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "ladybug",
+      "x": 600,
+      "y": 650,
+      "s": 1.6,
+      "id": "bg"
+     },
+     {
+      "art": "leaf",
+      "x": 600,
+      "y": 600,
+      "s": 0.9,
+      "id": "lf",
+      "arg": "#4f9a4f"
+     },
+     {
+      "art": "stone",
+      "x": 610,
+      "y": 570,
+      "s": 0.7,
+      "id": "st"
+     },
+     {
+      "art": "peanut",
+      "x": 620,
+      "y": 545,
+      "s": 0.8,
+      "id": "pn"
+     },
+     {
+      "art": "man",
+      "x": 1000,
+      "y": 650,
+      "s": 1.1,
+      "id": "mn",
+      "arg": "#3d6fa5",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "扑通，它摔倒了，怎么也爬不起来。",
+     {
+      "do": [
+       {
+        "id": "bg",
+        "act": "spin"
+       },
+       {
+        "id": "bg",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "有个好心人，帮它拿掉了背上的东西。",
+     {
+      "do": [
+       {
+        "id": "mn",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "lf",
+        "act": "hide"
+       },
+       {
+        "id": "st",
+        "act": "hide"
+       },
+       {
+        "id": "pn",
+        "act": "hide"
+       }
+      ],
+      "py": "yǒu gè hǎo xīn rén bāng tā ná diào le bēi shàng de dōng xī"
+     }
+    ],
+    [
+     "旁白",
+     "它爬起来，又去捡东西了。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bg",
+        "act": "walk",
+        "dx": 200
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bg",
+     "line": [
+      "旁白",
+      "小虫子，摔倒了。"
+     ],
+     "do": [
+      {
+       "id": "bg",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "mn",
+     "line": [
+      "旁白",
+      "好心人来帮忙。"
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "它还要捡呀！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 900,
+      "y": 660,
+      "s": 1.0,
+      "id": "tu"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 500,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1300,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     },
+     {
+      "art": "ladybug",
+      "x": 250,
+      "y": 650,
+      "s": 1.3,
+      "id": "bg"
+     },
+     {
+      "art": "leaf",
+      "x": 500,
+      "y": 650,
+      "s": 0.7,
+      "id": "lf",
+      "arg": "#4f9a4f"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "东西不是越多越好。",
+     {
+      "do": [
+       {
+        "id": "tu",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "背得太多，会走不动，还会摔倒。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bg",
+        "act": "shake"
+       }
+      ],
+      "py": "bēi de tài duō huì zǒu bù dòng hái huì shuāi dǎo"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "孩子们，你有没有拿得太多的时候？",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "hái zi men nǐ yǒu méi yǒu ná de tài duō de shí hòu"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tu",
+     "line": [
+      "乌龟爷爷",
+      "拿刚刚好，就够啦。"
+     ]
+    },
+    {
+     "id": "bg",
+     "line": [
+      "旁白",
+      "小虫子，慢点走。"
+     ]
+    },
+    {
+     "id": "lf",
+     "line": [
+      "旁白",
+      "一片叶子，刚刚好。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "草地上有什么？点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "ladybug",
+      "x": 500,
+      "y": 650,
+      "s": 1.6,
+      "id": "a"
+     },
+     {
+      "art": "leaf",
+      "x": 800,
+      "y": 640,
+      "s": 1.0,
+      "id": "b",
+      "arg": "#4f9a4f"
+     },
+     {
+      "art": "stone",
+      "x": 1050,
+      "y": 640,
+      "s": 0.9,
+      "id": "c"
+     },
+     {
+      "art": "peanut",
+      "x": 1250,
+      "y": 640,
+      "s": 1.0,
+      "id": "d"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "一只小虫子。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "绿叶子。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "小石头。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "花生。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "小虫子背了什么？排一排！",
+     {
+      "py": "xiǎo chóng zi bēi le shén me pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "leaf",
+      "arg": "#4f9a4f",
+      "line": [
+       "旁白",
+       "先背了叶子。",
+       {
+        "py": "xiān bēi le yè zi"
+       }
+      ]
+     },
+     {
+      "art": "stone",
+      "line": [
+       "旁白",
+       "又背了石头。",
+       {
+        "py": "yòu bēi le shí tou"
+       }
+      ]
+     },
+     {
+      "art": "peanut",
+      "line": [
+       "旁白",
+       "再背了花生，背得太重了。",
+       {
+        "py": "zài bēi le huā shēng bēi de tài zhòng le"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "小虫子背太多东西，会怎么样？",
+       {
+        "py": "xiǎo chóng zi bēi tài duō dōng xī huì zěn me yàng"
+       }
+      ],
+      "opts": [
+       {
+        "text": "走不动，会摔倒",
+        "ok": true
+       },
+       {
+        "text": "跑得更快"
+       }
+      ],
+      "after": [
+       "旁白",
+       "背太多，走不动，还摔倒了。",
+       {
+        "py": "bēi tài duō zǒu bù dòng hái shuāi dǎo le"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "好心人帮它拿掉东西，它做了什么？"
+      ],
+      "opts": [
+       {
+        "text": "又去捡东西",
+        "ok": true
+       },
+       {
+        "text": "回家睡觉"
+       }
+      ],
+      "after": [
+       "旁白",
+       "它爬起来，又去捡东西了。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "《蝜蝂传》的作者是谁？",
+       {
+        "py": "fù bǎn zhuàn de zuò zhě shì shuí"
+       }
+      ],
+      "opts": [
+       {
+        "text": "柳宗元",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "杜甫"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是柳宗元，唐朝的大文人。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "这个故事，是讲什么的？"
+      ],
+      "opts": [
+       {
+        "text": "东西不要拿得太多",
+        "ok": true
+       },
+       {
+        "text": "小虫跑得快"
+       },
+       {
+        "text": "石头很重"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "讲的是：不要什么都想拿，要懂得放下。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "背东西越多、堆得越高，为什么越容易摔倒？",
+       {
+        "py": "bēi dōng xī yuè duō duī de yuè gāo wèi shén me yuè róng yì shuāi dǎo"
+       }
+      ],
+      "opts": [
+       {
+        "text": "重心变高了",
+        "ok": true
+       },
+       {
+        "text": "风太大"
+       },
+       {
+        "text": "地太滑"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "东西堆得越高，重心越高，就越容易摔。",
+       {
+        "py": "dōng xī duī de yuè gāo zhòng xīn yuè gāo jiù yuè róng yì shuāi"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "小虫子背着重东西，为什么走不动？",
+    {
+     "py": "xiǎo chóng zi bēi zhe zhòng dōng xī wèi shén me zǒu bù dòng"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "ladybug",
+      "x": 650,
+      "y": 650,
+      "s": 1.6
+     },
+     {
+      "art": "stone",
+      "x": 950,
+      "y": 640,
+      "s": 0.9
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "东西很重，小虫子的腿，要使更大的力气。"
+    ],
+    [
+     "乌龟爷爷",
+     "它的身体很小，力气也有限。"
+    ],
+    [
+     "乌龟爷爷",
+     "背得太多，腿就撑不住了。",
+     {
+      "py": "bēi de tài duō tuǐ jiù chēng bú zhù le"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "东西堆得越高，为什么越容易倒？",
+    {
+     "py": "dōng xī duī de yuè gāo wèi shén me yuè róng yì dǎo"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "ladybug",
+      "x": 650,
+      "y": 650,
+      "s": 1.6
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "每样东西，都有一个“重心”，就是它最重的那个点。"
+    ],
+    [
+     "乌龟爷爷",
+     "东西堆得越高，重心就越高，就越晃。",
+     {
+      "py": "dōng xī duī de yuè gāo zhòng xīn jiù yuè gāo jiù yuè huǎng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "重心一歪出去，东西就倒了。",
+     {
+      "py": "zhòng xīn yī wāi chū qù dōng xī jiù dǎo le"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以搭积木，要把重的放在下面。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来玩“背背包”游戏！",
+   {
+    "py": "wǒ men lái wán bēi bèi bāo yóu xì"
+   }
+  ],
+  "text": "给孩子一个小背包，先放一个玩偶，让他走一走；再多放几个，让他再走走。问问他：“哪一次走得最舒服？”再说：“东西，拿刚刚好就好。”",
+  "safety": "背包里只放轻的东西（玩偶、软积木），不放尖的、硬的；走路时别上高处，防摔倒。"
+ },
+ "stamp": "放下"
+}

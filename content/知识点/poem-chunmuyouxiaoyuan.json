@@ -1,0 +1,866 @@
+{
+ "id": "poem-chunmuyouxiaoyuan",
+ "module": "poem",
+ "title": "春暮游小园",
+ "group": "四季",
+ "date": {
+  "type": "jieqi",
+  "name": "谷雨"
+ },
+ "season": "春",
+ "cover": {
+  "art": "haitang",
+  "bg": "#f1e3e0"
+ },
+ "links": [
+  "jieqi-guyu",
+  "poem-wanchun",
+  "poem-juejumanxingx",
+  "poem-chunxiao"
+ ],
+ "titleLine": [
+  "旁白",
+  "春暮游小园"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "plum",
+      "x": 600,
+      "y": 620,
+      "s": 1.1,
+      "id": "pm",
+      "arg": "#ffffff"
+     },
+     {
+      "art": "leaf",
+      "x": 600,
+      "y": 300,
+      "s": 0.7,
+      "id": "lf",
+      "arg": "#ffffff",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 950,
+      "y": 650,
+      "s": 1,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "冬末春初，梅花开过了，慢慢谢了。",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "show"
+       },
+       {
+        "id": "lf",
+        "act": "fall"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "梅花像卸下了淡淡的妆。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "pm",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "梅花，明年再见！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pm",
+     "line": [
+      "旁白",
+      "梅花谢了。"
+     ],
+     "do": [
+      {
+       "id": "pm",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "lf",
+     "line": [
+      "旁白",
+      "花瓣落下来。"
+     ],
+     "do": [
+      {
+       "id": "lf",
+       "act": "fall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "haitang",
+      "x": 800,
+      "y": 620,
+      "s": 1.3,
+      "id": "ht",
+      "hidden": true
+     },
+     {
+      "art": "grass",
+      "x": 450,
+      "y": 640,
+      "s": 1.2,
+      "id": "gr"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1200,
+      "y": 650,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "接着，海棠花开了，像被涂上了新新的红色。",
+     {
+      "do": [
+       {
+        "id": "ht",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "一种花谢了，另一种花接着开。",
+     "苗树"
+    ],
+    [
+     "团团",
+     "红红的，真漂亮！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ht",
+     "line": [
+      "旁白",
+      "红红的海棠花。"
+     ],
+     "do": [
+      {
+       "id": "ht",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "gr",
+     "line": [
+      "旁白",
+      "小草绿绿的。"
+     ],
+     "do": [
+      {
+       "id": "gr",
+       "act": "sway"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "brickwall",
+      "x": 700,
+      "y": 620,
+      "s": 1.2,
+      "id": "bw"
+     },
+     {
+      "art": "leaf",
+      "x": 900,
+      "y": 300,
+      "s": 0.7,
+      "id": "lf",
+      "arg": "#f6e8e8",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1100,
+      "y": 650,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 400,
+      "y": 650,
+      "s": 1,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "开到最后一种花，春天的花事就快结束了。",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "show"
+       },
+       {
+        "id": "lf",
+        "act": "fall"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "墙边，细细的小藤，一丝一丝爬出了墙头。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bw",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "春天要走了，夏天快来啦。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bw",
+     "line": [
+      "旁白",
+      "长满青苔的老墙。"
+     ],
+     "do": [
+      {
+       "id": "bw",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "春天，慢慢走。"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "plum",
+      "x": 350,
+      "y": 620,
+      "s": 1,
+      "id": "pm",
+      "arg": "#ffffff"
+     },
+     {
+      "art": "haitang",
+      "x": 700,
+      "y": 620,
+      "s": 1.2,
+      "id": "ht"
+     },
+     {
+      "art": "leaf",
+      "x": 950,
+      "y": 300,
+      "s": 0.7,
+      "id": "lf",
+      "arg": "#f6e8e8"
+     },
+     {
+      "art": "brickwall",
+      "x": 1150,
+      "y": 620,
+      "s": 1.1,
+      "id": "bw"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白读诗",
+     "一从梅粉褪残妆，",
+     {
+      "do": [
+       {
+        "id": "pm",
+        "act": "glow"
+       },
+       {
+        "id": "lf",
+        "act": "fall"
+       }
+      ],
+      "py": "yī cóng méi fěn tuì cán zhuāng"
+     }
+    ],
+    [
+     "旁白读诗",
+     "涂抹新红上海棠。",
+     {
+      "do": [
+       {
+        "id": "ht",
+        "act": "glow"
+       }
+      ],
+      "py": "tú mǒ xīn hóng shàng hǎi táng"
+     }
+    ],
+    [
+     "旁白读诗",
+     "开到荼蘼花事了，",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "fall"
+       }
+      ],
+      "py": "kāi dào tú mí huā shì liǎo"
+     }
+    ],
+    [
+     "旁白读诗",
+     "丝丝天棘出莓墙。",
+     {
+      "do": [
+       {
+        "id": "bw",
+        "act": "glow"
+       }
+      ],
+      "py": "sī sī tiān jí chū méi qiáng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ht",
+     "line": [
+      "旁白",
+      "红红的海棠。"
+     ]
+    },
+    {
+     "id": "bw",
+     "line": [
+      "旁白",
+      "长着青苔的墙。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "春天的小园里有什么？点一点！"
+   ],
+   "need": 4,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "weather": "petals",
+    "items": [
+     {
+      "art": "plum",
+      "x": 350,
+      "y": 620,
+      "s": 1,
+      "id": "a",
+      "arg": "#ffffff"
+     },
+     {
+      "art": "haitang",
+      "x": 700,
+      "y": 620,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "brickwall",
+      "x": 1050,
+      "y": 620,
+      "s": 1.1,
+      "id": "c"
+     },
+     {
+      "art": "butterfly",
+      "x": 900,
+      "y": 380,
+      "s": 0.8,
+      "id": "d",
+      "anim": "float"
+     },
+     {
+      "art": "grass",
+      "x": 1350,
+      "y": 640,
+      "s": 1.2,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "梅花谢了。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "红红的海棠。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "团团",
+      "老墙静静的。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "蝴蝶飞飞。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "小草绿绿的。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "sway"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "一从梅粉褪残妆，",
+      {
+       "py": "yī cóng méi fěn tuì cán zhuāng"
+      }
+     ],
+     [
+      "旁白读诗",
+      "涂抹新红上海棠。",
+      {
+       "py": "tú mǒ xīn hóng shàng hǎi táng"
+      }
+     ],
+     [
+      "旁白读诗",
+      "开到荼蘼花事了，",
+      {
+       "py": "kāi dào tú mí huā shì liǎo"
+      }
+     ],
+     [
+      "旁白读诗",
+      "丝丝天棘出莓墙。",
+      {
+       "py": "sī sī tiān jí chū méi qiáng"
+      }
+     ]
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "梅花谢了以后，谁涂上了新的红色？"
+      ],
+      "opts": [
+       {
+        "art": "haitang",
+        "label": "海棠",
+        "ok": true
+       },
+       {
+        "art": "lotus",
+        "label": "荷花"
+       },
+       {
+        "art": "chrysanthemum",
+        "label": "菊花"
+       }
+      ],
+      "after": [
+       "旁白",
+       "涂抹新红上海棠，是海棠花。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "诗里最先谢的花是什么？"
+      ],
+      "opts": [
+       {
+        "art": "plum",
+        "label": "梅花",
+        "arg": "#ffffff",
+        "ok": true
+       },
+       {
+        "art": "peachblossom",
+        "label": "桃花"
+       },
+       {
+        "art": "sunflower",
+        "label": "向日葵"
+       }
+      ],
+      "after": [
+       "旁白",
+       "一从梅粉褪残妆，是梅花先谢了。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "我们一起来读诗吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "一从梅粉褪残妆，",
+      {
+       "py": "yī cóng méi fěn tuì cán zhuāng"
+      }
+     ],
+     [
+      "旁白读诗",
+      "涂抹新红上海棠。",
+      {
+       "py": "tú mǒ xīn hóng shàng hǎi táng"
+      }
+     ],
+     [
+      "旁白读诗",
+      "开到荼蘼花事了，",
+      {
+       "py": "kāi dào tú mí huā shì liǎo"
+      }
+     ],
+     [
+      "旁白读诗",
+      "丝丝天棘出莓墙。",
+      {
+       "py": "sī sī tiān jí chū méi qiáng"
+      }
+     ]
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "《春暮游小园》是谁写的？"
+      ],
+      "opts": [
+       {
+        "text": "王淇",
+        "ok": true
+       },
+       {
+        "text": "李白"
+       },
+       {
+        "text": "王维"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是宋朝的王淇。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“花事了”是什么意思？"
+      ],
+      "opts": [
+       {
+        "text": "春天的花都开完了",
+        "ok": true
+       },
+       {
+        "text": "花要开了"
+       },
+       {
+        "text": "花被摘了"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "花事了，是这个春天的花都开完了。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "这首诗对应哪个节气？"
+      ],
+      "opts": [
+       {
+        "text": "谷雨",
+        "ok": true
+       },
+       {
+        "text": "冬至"
+       },
+       {
+        "text": "白露"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "谷雨，是春天最后一个节气，快要立夏了。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "花谢了以后，会变成什么？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "haitang",
+      "x": 650,
+      "y": 620,
+      "s": 1.2,
+      "id": "ht"
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "tur"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "花谢了，花的中间，会慢慢长出小小的果子。"
+    ],
+    [
+     "乌龟爷爷",
+     "果子里藏着种子，种子又能长出新的树。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "“谷雨”是什么意思？"
+   ],
+   "scene": {
+    "sky": "rain",
+    "mountains": "green",
+    "ground": "spring",
+    "weather": "rain",
+    "items": [
+     {
+      "art": "paddy",
+      "x": 650,
+      "y": 630,
+      "s": 1.2,
+      "id": "pd"
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "tur"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "谷雨，是说春雨让谷物都长起来。"
+    ],
+    [
+     "乌龟爷爷",
+     "这时候的雨水特别多，田里的庄稼最需要它。"
+    ],
+    [
+     "乌龟爷爷",
+     "过了谷雨，就快到夏天了。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们去捡落花吧！"
+  ],
+  "text": "春末，带孩子去公园找找落在地上的花瓣，捡几片，说说是什么花。可以把花瓣放在白纸上，用胶水贴出一幅花瓣画。",
+  "safety": "不要采摘园里的花；不要让孩子把花瓣、小物件放进嘴里。"
+ },
+ "stamp": "春暮"
+}

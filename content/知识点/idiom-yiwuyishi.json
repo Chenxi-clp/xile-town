@@ -1,0 +1,860 @@
+{
+ "id": "idiom-yiwuyishi",
+ "module": "idiom",
+ "title": "一五一十",
+ "group": "数字",
+ "cover": {
+  "art": "abacus",
+  "bg": "#f7ecd2"
+ },
+ "links": [
+  "idiom-shiquanshimei",
+  "idiom-qizuibashe"
+ ],
+ "titleLine": [
+  "旁白",
+  "一五一十",
+  {
+   "py": "yī wǔ yī shí"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "shop",
+      "x": 1330,
+      "y": 600,
+      "s": 1.1,
+      "id": "dian"
+     },
+     {
+      "art": "oldwoman",
+      "x": 1120,
+      "y": 650,
+      "s": 1.2,
+      "arg": "#8a5f7a",
+      "id": "nn"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 180,
+      "y": 640,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "art": "coin",
+      "x": 300,
+      "y": 640,
+      "s": 0.75,
+      "id": "q0",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 370,
+      "y": 640,
+      "s": 0.75,
+      "id": "q1",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 440,
+      "y": 640,
+      "s": 0.75,
+      "id": "q2",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 510,
+      "y": 640,
+      "s": 0.75,
+      "id": "q3",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 580,
+      "y": 640,
+      "s": 0.75,
+      "id": "q4",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 710,
+      "y": 640,
+      "s": 0.75,
+      "id": "q5",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 780,
+      "y": 640,
+      "s": 0.75,
+      "id": "q6",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 850,
+      "y": 640,
+      "s": 0.75,
+      "id": "q7",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 920,
+      "y": 640,
+      "s": 0.75,
+      "id": "q8",
+      "hidden": true
+     },
+     {
+      "art": "coin",
+      "x": 990,
+      "y": 640,
+      "s": 0.75,
+      "id": "q9",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "圆圆",
+     "我帮奶奶数铜钱：先数五个。",
+     {
+      "do": [
+       {
+        "id": "q0",
+        "act": "show"
+       },
+       {
+        "id": "q1",
+        "act": "show"
+       },
+       {
+        "id": "q2",
+        "act": "show"
+       },
+       {
+        "id": "q3",
+        "act": "show"
+       },
+       {
+        "id": "q4",
+        "act": "show"
+       }
+      ],
+      "py": "wǒ bāng nǎi nǎi shǔ tóng qián xiān shǔ wǔ gè"
+     }
+    ],
+    [
+     "圆圆",
+     "再数五个，一共十个！",
+     {
+      "do": [
+       {
+        "id": "q5",
+        "act": "show"
+       },
+       {
+        "id": "q6",
+        "act": "show"
+       },
+       {
+        "id": "q7",
+        "act": "show"
+       },
+       {
+        "id": "q8",
+        "act": "show"
+       },
+       {
+        "id": "q9",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "zài shǔ wǔ gè yī gòng shí gè"
+     }
+    ],
+    [
+     "旁白",
+     "五个、十个地数，数得清清楚楚。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "q0",
+        "act": "bounce"
+       },
+       {
+        "id": "q1",
+        "act": "bounce"
+       },
+       {
+        "id": "q2",
+        "act": "bounce"
+       },
+       {
+        "id": "q3",
+        "act": "bounce"
+       },
+       {
+        "id": "q4",
+        "act": "bounce"
+       }
+      ],
+      "py": "wǔ gè shí gè de shǔ shǔ de qīng qīng chǔ chǔ"
+     }
+    ],
+    [
+     "旁白",
+     "奶奶笑了：一五一十，一个不少。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "nn",
+        "act": "bounce"
+       },
+       {
+        "id": "q5",
+        "act": "glow"
+       },
+       {
+        "id": "q6",
+        "act": "glow"
+       },
+       {
+        "id": "q7",
+        "act": "glow"
+       },
+       {
+        "id": "q8",
+        "act": "glow"
+       },
+       {
+        "id": "q9",
+        "act": "glow"
+       }
+      ],
+      "py": "nǎi nǎi xiào le yī wǔ yī shí yí gè bù shǎo"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "q0",
+     "line": [
+      "旁白",
+      "一个圆圆的铜钱。"
+     ],
+     "do": [
+      {
+       "id": "q0",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "nn",
+     "line": [
+      "旁白",
+      "奶奶看得笑眯眯。",
+      {
+       "py": "nǎi nǎi kàn de xiào mī mī"
+      }
+     ]
+    },
+    {
+     "id": "dian",
+     "line": [
+      "圆圆",
+      "这是小卖部。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "woman",
+      "x": 520,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#c4605a",
+      "id": "ma"
+     },
+     {
+      "char": "tuantuan",
+      "x": 900,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "art": "book",
+      "x": 1180,
+      "y": 560,
+      "s": 1,
+      "id": "shu",
+      "hidden": true
+     },
+     {
+      "art": "orange",
+      "x": 1300,
+      "y": 650,
+      "s": 1,
+      "id": "ju",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "团团",
+     "妈妈，今天幼儿园的事我告诉你！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我先听故事，后来吃了橘子。",
+     {
+      "do": [
+       {
+        "id": "shu",
+        "act": "show"
+       },
+       {
+        "id": "ju",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "从头到尾说清楚，一点不漏。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ma",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "这样讲事情，叫一五一十地说。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ],
+      "py": "zhè yàng jiǎng shì qíng jiào yī wǔ yī shí de shuō"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“一五一十”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是一点不漏，从头到尾说清楚。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "常用来说清清楚楚地讲，比如把事情都告诉妈妈。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "shu",
+     "line": [
+      "旁白",
+      "听过的故事书。"
+     ]
+    },
+    {
+     "id": "ju",
+     "line": [
+      "团团",
+      "甜甜的橘子。"
+     ]
+    },
+    {
+     "id": "ma",
+     "line": [
+      "旁白",
+      "妈妈认真地听。",
+      {
+       "py": "mā mā rèn zhēn de tīng"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "小卖部里点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "shop",
+      "x": 1280,
+      "y": 600,
+      "s": 1.2,
+      "id": "dian"
+     },
+     {
+      "art": "oldwoman",
+      "x": 900,
+      "y": 650,
+      "s": 1.3,
+      "arg": "#8a5f7a",
+      "id": "nn"
+     },
+     {
+      "art": "coin",
+      "x": 450,
+      "y": 640,
+      "s": 1.2,
+      "id": "qian"
+     },
+     {
+      "art": "abacus",
+      "x": 660,
+      "y": 640,
+      "s": 1,
+      "id": "sp"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "qian",
+     "line": [
+      "旁白",
+      "铜钱。"
+     ],
+     "do": [
+      {
+       "id": "qian",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "sp",
+     "line": [
+      "旁白",
+      "算盘，噼里啪啦。"
+     ],
+     "do": [
+      {
+       "id": "sp",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "nn",
+     "line": [
+      "圆圆",
+      "奶奶！"
+     ]
+    },
+    {
+     "id": "dian",
+     "line": [
+      "团团",
+      "小卖部！"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "把五个铜钱放进筐里，数一数！",
+     {
+      "py": "bǎ wǔ gè tóng qián fàng jìn kuāng lǐ shǔ yī shǔ"
+     }
+    ],
+    "targets": [
+     {
+      "id": "k",
+      "art": "basket",
+      "x": 800,
+      "y": 620,
+      "s": 2
+     }
+    ],
+    "pieces": [
+     {
+      "art": "coin",
+      "to": "k",
+      "line": [
+       "旁白",
+       "放好一个。"
+      ]
+     },
+     {
+      "art": "coin",
+      "to": "k",
+      "line": [
+       "旁白",
+       "又放一个。"
+      ]
+     },
+     {
+      "art": "coin",
+      "to": "k",
+      "line": [
+       "旁白",
+       "再放一个。"
+      ]
+     },
+     {
+      "art": "coin",
+      "to": "k",
+      "line": [
+       "旁白",
+       "继续放一个。"
+      ]
+     },
+     {
+      "art": "coin",
+      "to": "k",
+      "line": [
+       "旁白",
+       "放进一个。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "一共五个，数对啦！",
+     {
+      "py": "yī gòng wǔ gè shǔ duì la"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "回家怎样讲事情，是一五一十？",
+       {
+        "py": "huí jiā zěn yàng jiǎng shì qíng shì yī wǔ yī shí"
+       }
+      ],
+      "opts": [
+       {
+        "art": "woman",
+        "arg": "#c4605a",
+        "label": "从头到尾讲清楚",
+        "ok": true
+       },
+       {
+        "art": "pillow",
+        "label": "蒙头不说"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，从头到尾说清楚。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "一五一十。",
+      {
+       "py": "yī wǔ yī shí"
+      }
+     ],
+     [
+      "旁白读诗",
+      "我一五一十地告诉妈妈。",
+      {
+       "py": "wǒ yī wǔ yī shí de gào sù mā mā"
+      }
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "五个，再加五个，是几个？"
+     ],
+     "opts": [
+      {
+       "text": "十个",
+       "ok": true
+      },
+      {
+       "text": "七个"
+      },
+      {
+       "text": "五个"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "五加五，等于十。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "“一五一十地说”是什么意思？",
+      {
+       "py": "yī wǔ yī shí de shuō shì shén me yì si"
+      }
+     ],
+     "opts": [
+      {
+       "text": "从头到尾说清",
+       "ok": true
+      },
+      {
+       "text": "只说两个字"
+      },
+      {
+       "text": "大声乱喊"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "原原本本，一点不漏。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "哪一句用对了“一五一十”？",
+      {
+       "py": "nǎ yī jù yòng duì le yī wǔ yī shí"
+      }
+     ],
+     "opts": [
+      {
+       "text": "一五一十告诉你",
+       "ok": true
+      },
+      {
+       "text": "花开得一五一十"
+      },
+      {
+       "text": "天蓝得一五一十"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "说事情、数东西时才用。",
+      {
+       "py": "shuō shì qíng shǔ dōng xī shí cái yòng"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么常常五个五个地数？",
+    {
+     "py": "wèi shén me cháng cháng wǔ gè wǔ gè de shǔ"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "coin",
+      "x": 400,
+      "y": 640,
+      "s": 1
+     },
+     {
+      "art": "coin",
+      "x": 500,
+      "y": 640,
+      "s": 1
+     },
+     {
+      "art": "coin",
+      "x": 600,
+      "y": 640,
+      "s": 1
+     },
+     {
+      "art": "coin",
+      "x": 700,
+      "y": 640,
+      "s": 1
+     },
+     {
+      "art": "coin",
+      "x": 800,
+      "y": 640,
+      "s": 1
+     },
+     {
+      "char": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "一只手，正好有五个手指。"
+    ],
+    [
+     "乌龟爷爷",
+     "两只手加起来，是十个。",
+     {
+      "py": "liǎng zhī shǒu jiā qǐ lái shì shí gè"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "五个一堆、十个一堆，数得快又不乱。",
+     {
+      "py": "wǔ gè yī duī shí gè yī duī shǔ de kuài yòu bù luàn"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "算盘上的珠子代表几？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "abacus",
+      "x": 600,
+      "y": 600,
+      "s": 2.2
+     },
+     {
+      "char": "turtle",
+      "x": 1200,
+      "y": 660,
+      "s": 1,
+      "id": "gy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "算盘中间有一根横梁。"
+    ],
+    [
+     "乌龟爷爷",
+     "梁下面的珠子，一个当一。"
+    ],
+    [
+     "乌龟爷爷",
+     "梁上面的珠子，一个当五。"
+    ],
+    [
+     "乌龟爷爷",
+     "数到十，就向左边进一位。",
+     {
+      "py": "shǔ dào shí jiù xiàng zuǒ biān jìn yī wèi"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来数一数吧！",
+   {
+    "py": "wǒ men lái shǔ yī shǔ ba"
+   }
+  ],
+  "text": "准备一些大纽扣或积木，让孩子五个摆一堆，再数一共几个。睡前请他把今天的一件事从头到尾讲给你听，不打断，听完夸他讲得清楚。",
+  "safety": "两岁的孩子不玩硬币、纽扣这类小东西，容易吞下噎住，换成大积木。"
+ },
+ "stamp": "清楚"
+}

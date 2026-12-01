@@ -1,0 +1,855 @@
+{
+ "id": "idiom-buyilehu",
+ "module": "idiom",
+ "title": "不亦乐乎",
+ "group": "故事",
+ "cover": {
+  "art": "pear",
+  "bg": "#e4f0d6"
+ },
+ "links": [
+  "idiom-lezaiqizhong",
+  "idiom-yumintongle"
+ ],
+ "titleLine": [
+  "旁白",
+  "不亦乐乎",
+  {
+   "py": "bù yì lè hū"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "house",
+      "x": 1150,
+      "y": 610,
+      "s": 1,
+      "id": "hs"
+     },
+     {
+      "art": "scholar",
+      "x": 750,
+      "y": 650,
+      "s": 1.2,
+      "id": "kong"
+     },
+     {
+      "art": "mountain",
+      "x": 350,
+      "y": 600,
+      "s": 1.0,
+      "id": "mt"
+     },
+     {
+      "art": "tree",
+      "x": 1380,
+      "y": 640,
+      "s": 0.9,
+      "arg": "spring"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "孔子在家里，盼着一位远方的朋友。",
+     {
+      "do": [
+       {
+        "id": "kong",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "朋友住得很远，要走好多天。",
+     {
+      "do": [
+       {
+        "id": "mt",
+        "act": "glow"
+       }
+      ],
+      "py": "péng yǒu zhù de hěn yuǎn yào zǒu hǎo duō tiān"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "孔子说：“有朋自远方来，不亦乐乎？”",
+     "苗树",
+     {
+      "py": "kǒng zi shuō yǒu péng zì yuǎn fāng lái bù yì lè hū"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这句话，出自《论语》的第一篇。",
+     "树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "kong",
+     "line": [
+      "旁白",
+      "孔子，望呀望。"
+     ]
+    },
+    {
+     "id": "mt",
+     "line": [
+      "旁白",
+      "山那边，是朋友的家。"
+     ]
+    },
+    {
+     "id": "hs",
+     "line": [
+      "旁白",
+      "孔子的家。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "house",
+      "x": 1200,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "art": "scholar",
+      "x": 900,
+      "y": 650,
+      "s": 1.2,
+      "id": "kong"
+     },
+     {
+      "art": "man",
+      "x": 300,
+      "y": 650,
+      "s": 1.1,
+      "id": "fr",
+      "hidden": true
+     },
+     {
+      "art": "sun",
+      "x": 1350,
+      "y": 150,
+      "s": 0.7
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "朋友终于来啦！",
+     {
+      "do": [
+       {
+        "id": "fr",
+        "act": "enter",
+        "from": "left"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "孔子笑得合不拢嘴，赶紧迎上去。",
+     {
+      "do": [
+       {
+        "id": "kong",
+        "act": "walk",
+        "dx": -250
+       }
+      ],
+      "py": "kǒng zi xiào de hé bù lǒng zuǐ gǎn jǐn yíng shàng qù"
+     }
+    ],
+    [
+     "旁白",
+     "他们说呀说，笑呀笑，说不完的话。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "fr",
+        "act": "bounce"
+       },
+       {
+        "id": "kong",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "fr",
+     "line": [
+      "旁白",
+      "远方的朋友，一路辛苦。"
+     ],
+     "do": [
+      {
+       "id": "fr",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "kong",
+     "line": [
+      "旁白",
+      "快请进，快请进！"
+     ],
+     "do": [
+      {
+       "id": "kong",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "floor",
+    "items": [
+     {
+      "char": "yuanyuan",
+      "x": 600,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1150,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "art": "girl",
+      "x": 250,
+      "y": 650,
+      "s": 1,
+      "id": "fr2",
+      "hidden": true
+     },
+     {
+      "art": "table",
+      "x": 880,
+      "y": 620,
+      "s": 1,
+      "id": "tb"
+     },
+     {
+      "art": "pear",
+      "x": 880,
+      "y": 540,
+      "s": 0.7,
+      "id": "pe",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "圆圆家里，也来了一位小朋友。",
+     {
+      "do": [
+       {
+        "id": "fr2",
+        "act": "enter",
+        "from": "left"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "快进来，我请你吃梨！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "pear"
+       },
+       {
+        "id": "pe",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我们一起玩，一起笑，真快乐！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "fr2",
+        "act": "bounce"
+       }
+      ],
+      "py": "wǒ men yì qǐ wán yì qǐ xiào zhēn kuài lè"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这个“乐”，是高兴的意思。",
+     "树",
+     {
+      "py": "zhè ge lè shì gāo xìng de yì si"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "fr2",
+     "line": [
+      "旁白",
+      "小客人，笑哈哈。"
+     ],
+     "do": [
+      {
+       "id": "fr2",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tb",
+     "line": [
+      "旁白",
+      "桌子上，摆着梨。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "快乐，快乐！",
+      {
+       "py": "kuài lè kuài lè"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 700,
+      "y": 650,
+      "s": 1.1,
+      "id": "tg"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1050,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1300,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "art": "tree",
+      "x": 350,
+      "y": 640,
+      "s": 1,
+      "arg": "spring"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "孩子们，你最想请谁来家里玩呢？",
+     {
+      "do": [
+       {
+        "id": "tg",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我想请好朋友！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "现在人们说“忙得不亦乐乎”，就是又忙又高兴。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "tg",
+        "act": "nod"
+       }
+      ],
+      "py": "xiàn zài rén men shuō máng de bú yì lè hū jiù shì yòu máng yòu gāo xìng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我要请好多好多朋友！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我也是！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "朋友来了！点一点，看看谁在这里？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "house",
+      "x": 500,
+      "y": 610,
+      "s": 0.9,
+      "id": "a"
+     },
+     {
+      "art": "scholar",
+      "x": 800,
+      "y": 650,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "man",
+      "x": 1100,
+      "y": 650,
+      "s": 1.1,
+      "id": "c"
+     },
+     {
+      "art": "pear",
+      "x": 1380,
+      "y": 640,
+      "s": 1,
+      "id": "d"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "孔子的家。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "孔子笑哈哈。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "远方来的朋友。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "梨，甜甜的。"
+     ]
+    }
+   ],
+   "need": 3
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "孔子的朋友，是从哪里来的？"
+      ],
+      "opts": [
+       {
+        "art": "mountain",
+        "label": "很远的地方",
+        "ok": true
+       },
+       {
+        "art": "house",
+        "label": "隔壁"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是从远方来的，所以见了面，特别快乐。",
+       {
+        "py": "shì cóng yuǎn fāng lái de suǒ yǐ jiàn le miàn tè bié kuài lè"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "朋友来了，圆圆请他吃什么？"
+      ],
+      "opts": [
+       {
+        "art": "pear",
+        "label": "梨",
+        "ok": true
+       },
+       {
+        "art": "watermelon",
+        "label": "西瓜"
+       },
+       {
+        "art": "cake",
+        "label": "蛋糕"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "我请他吃又脆又甜的梨！"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "scene": {
+     "sky": "day",
+     "mountains": "ink",
+     "ground": "floor",
+     "items": [
+      {
+       "art": "table",
+       "x": 800,
+       "y": 620,
+       "s": 1.3,
+       "id": "tb"
+      }
+     ]
+    },
+    "targets": [
+     {
+      "id": "tb",
+      "art": "table",
+      "x": 800,
+      "y": 600,
+      "s": 1.4
+     }
+    ],
+    "pieces": [
+     {
+      "art": "pear",
+      "to": "tb",
+      "line": [
+       "圆圆",
+       "请吃梨，甜甜的！"
+      ]
+     },
+     {
+      "art": "flowers",
+      "to": "tb",
+      "line": [
+       "旁白",
+       "摆上小花，真香。"
+      ]
+     }
+    ],
+    "intro": [
+     "圆圆",
+     "朋友要来啦！把东西摆到桌子上吧。"
+    ],
+    "done": [
+     "旁白",
+     "摆好啦，欢迎欢迎！"
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "“不亦乐乎”出自哪本书？",
+      {
+       "py": "bù yì lè hū chū zì nǎ běn shū"
+      }
+     ],
+     "opts": [
+      {
+       "text": "论语",
+       "ok": true
+      },
+      {
+       "text": "孟子"
+      },
+      {
+       "text": "千字文"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "出自《论语·学而》，是《论语》的第一篇。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "孔子的话里，这个“乐”是哪个意思？",
+      {
+       "py": "kǒng zi de huà lǐ zhè ge lè shì nǎ ge yì si"
+      }
+     ],
+     "opts": [
+      {
+       "text": "快乐的乐",
+       "ok": true
+      },
+      {
+       "text": "音乐的乐"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是快乐的乐，不是音乐的乐。",
+      {
+       "py": "shì kuài lè de lè bú shì yīn yuè de yuè"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "孔子是哪个国家的人？"
+     ],
+     "opts": [
+      {
+       "text": "鲁国",
+       "ok": true
+      },
+      {
+       "text": "齐国"
+      },
+      {
+       "text": "宋国"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "孔子是鲁国人。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "和好朋友在一起，为什么特别开心？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "tuantuan",
+      "x": 600,
+      "y": 660,
+      "s": 1,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 900,
+      "y": 660,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1300,
+      "y": 660,
+      "s": 0.9,
+      "id": "tg"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "好朋友在一起，可以说话，可以一起玩。"
+    ],
+    [
+     "乌龟爷爷",
+     "你笑，他也笑，笑声就变得更大。",
+     {
+      "py": "nǐ xiào tā yě xiào xiào shēng jiù biàn de gèng dà"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "有人陪着你，心里暖暖的，就特别开心。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "团团",
+    "孔子说“不亦乐乎”，是在问问题吗？",
+    {
+     "py": "kǒng zi shuō bù yì lè hū shì zài wèn wèn tí ma"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "scholar",
+      "x": 600,
+      "y": 650,
+      "s": 1.2
+     },
+     {
+      "char": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 0.9,
+      "id": "tg"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "“乎”，是古时候说话的语气字，像“吗”。"
+    ],
+    [
+     "乌龟爷爷",
+     "“不亦乐乎”，原来是问：不是很快乐吗？",
+     {
+      "py": "bù yì lè hū yuán lái shì wèn bú shì hěn kuài lè ma"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这是一句反问，其实是在说：真快乐呀！",
+     {
+      "py": "zhè shì yī jù fǎn wèn qí shí shì zài shuō zhēn kuài lè ya"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "后来，人们用它形容高兴极了、忙极了。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "请一位朋友来家里玩吧！"
+  ],
+  "text": "约一位小朋友来家里玩，或者和远方的亲戚朋友视频，让孩子说一句：“有你真好！”再一起想想，下次想请谁来。",
+  "safety": "请客的梨、水果要切成小块，两岁的孩子要大人看着吃。"
+ },
+ "stamp": "朋来"
+}

@@ -1,0 +1,1424 @@
+{
+ "id": "story-yixingceliangziwuxian",
+ "module": "story",
+ "title": "一行测量子午线",
+ "group": "科学和发明",
+ "season": "夏",
+ "cover": {
+  "art": "star",
+  "bg": "#dde2f0"
+ },
+ "links": [
+  "story-zhougongceying",
+  "story-guoshoujingxiuli",
+  "story-zhanghengshuxingxing",
+  "jieqi-xiazhi"
+ ],
+ "titleLine": [
+  "旁白",
+  "一行测量子午线",
+  {
+   "py": "yī xíng cè liáng zǐ wǔ xiàn",
+   "tts": "一形测量子午线"
+  }
+ ],
+ "stamp": "子午线",
+ "story": [
+  {
+   "scene": {
+    "sky": "night",
+    "mountains": "ink",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "monk",
+      "x": 780,
+      "y": 650,
+      "s": 1.2,
+      "arg": "#8a6a3c",
+      "id": "yx",
+      "hidden": true
+     },
+     {
+      "art": "book",
+      "x": 500,
+      "y": 640,
+      "s": 1,
+      "id": "bk"
+     },
+     {
+      "art": "star",
+      "x": 1000,
+      "y": 170,
+      "s": 1.5,
+      "id": "s1",
+      "hidden": true
+     },
+     {
+      "art": "star",
+      "x": 460,
+      "y": 230,
+      "s": 1,
+      "id": "s2",
+      "hidden": true
+     },
+     {
+      "art": "moon",
+      "x": 1250,
+      "y": 180,
+      "s": 0.6,
+      "id": "moon"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "唐朝有一位和尚，名叫一行。",
+     {
+      "do": [
+       {
+        "id": "yx",
+        "act": "show"
+       }
+      ],
+      "py": "táng cháo yǒu yí wèi hé shang míng jiào yī xíng",
+      "tts": "唐朝有一位和尚，名叫一形。"
+     }
+    ],
+    [
+     "旁白",
+     "他爱看星星，也爱算数。",
+     {
+      "do": [
+       {
+        "id": "s1",
+        "act": "show"
+       },
+       {
+        "id": "s2",
+        "act": "show"
+       },
+       {
+        "id": "s1",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他读了好多书，成了很有名的天文学家。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "glow"
+       },
+       {
+        "id": "yx",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "皇帝请他编一本新的历法。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "yx",
+     "line": [
+      "旁白",
+      "这位是一行。",
+      {
+       "py": "zhè wèi shì yī xíng",
+       "tts": "这位是一形。"
+      }
+     ],
+     "do": [
+      {
+       "id": "yx",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "line": [
+      "旁白",
+      "星星一闪一闪。"
+     ],
+     "do": [
+      {
+       "id": "s1",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也喜欢看星星！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "monk",
+      "x": 560,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#8a6a3c",
+      "id": "yx"
+     },
+     {
+      "art": "pole",
+      "x": 900,
+      "y": 640,
+      "s": 1.2,
+      "id": "po",
+      "hidden": true
+     },
+     {
+      "art": "shadow",
+      "x": 900,
+      "y": 642,
+      "s": 0.7,
+      "id": "sh",
+      "hidden": true
+     },
+     {
+      "art": "book",
+      "x": 360,
+      "y": 640,
+      "s": 1,
+      "id": "bk"
+     },
+     {
+      "art": "sun",
+      "x": 1000,
+      "y": 170,
+      "s": 0.9,
+      "id": "sun"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1150,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "老书上说：南北隔一千里，影子差一寸。",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "shake"
+       },
+       {
+        "id": "po",
+        "act": "show"
+       },
+       {
+        "id": "sh",
+        "act": "show"
+       }
+      ],
+      "py": "lǎo shū shàng shuō nán běi gé yì qiān lǐ yǐng zi chà yí cùn"
+     }
+    ],
+    [
+     "旁白",
+     "一行想：这话对不对？要量一量才知道！",
+     {
+      "do": [
+       {
+        "id": "yx",
+        "act": "nod"
+       }
+      ],
+      "py": "yī xíng xiǎng zhè huà duì bú duì yào liáng yì liáng cái zhī dào",
+      "tts": "一形想：这话对不对？要量一量才知道！"
+     }
+    ],
+    [
+     "圆圆",
+     "不能光听说，要亲自量！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "walk",
+        "dx": -120
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ],
+      "py": "bù néng guāng tīng shuō yào qīn zì liáng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "po",
+     "line": [
+      "旁白",
+      "量影子的杆子。",
+      {
+       "py": "liáng yǐng zi de gān zi"
+      }
+     ],
+     "do": [
+      {
+       "id": "po",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "sh",
+     "line": [
+      "旁白",
+      "长长的影子。"
+     ],
+     "do": [
+      {
+       "id": "sh",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "老书上的话，也可以查一查。"
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "man",
+      "x": 560,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#4a6a8a",
+      "id": "ng"
+     },
+     {
+      "art": "pole",
+      "x": 320,
+      "y": 640,
+      "s": 1.2,
+      "id": "p1"
+     },
+     {
+      "art": "shadow",
+      "x": 320,
+      "y": 642,
+      "s": 0.5,
+      "id": "s1",
+      "hidden": true
+     },
+     {
+      "art": "pole",
+      "x": 980,
+      "y": 640,
+      "s": 1.2,
+      "id": "p2",
+      "hidden": true
+     },
+     {
+      "art": "shadow",
+      "x": 980,
+      "y": 642,
+      "s": 0.8,
+      "id": "s2",
+      "hidden": true
+     },
+     {
+      "art": "rope",
+      "x": 760,
+      "y": 650,
+      "s": 1.1,
+      "id": "rp",
+      "hidden": true
+     },
+     {
+      "art": "sun",
+      "x": 700,
+      "y": 160,
+      "s": 0.9,
+      "id": "sun"
+     },
+     {
+      "art": "horse",
+      "x": 1280,
+      "y": 645,
+      "s": 0.9,
+      "id": "ho"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 160,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1460,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "公元七百二十四年起，好多人分头出发。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "ho",
+        "act": "move",
+        "dx": -100
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "大家到南北很多地方，立起一样高的杆子。",
+     {
+      "do": [
+       {
+        "id": "p2",
+        "act": "show"
+       },
+       {
+        "id": "p1",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "夏至的正午，各地一起量影子。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sun",
+        "act": "glow"
+       },
+       {
+        "id": "s1",
+        "act": "show"
+       },
+       {
+        "id": "s2",
+        "act": "show"
+       }
+      ],
+      "py": "xià zhì de zhèng wǔ gè dì yì qǐ liáng yǐng zi"
+     }
+    ],
+    [
+     "旁白",
+     "在河南，南宫说带人用绳子量地上的路。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "rp",
+        "act": "show"
+       },
+       {
+        "id": "ng",
+        "act": "walk",
+        "dx": 120
+       }
+      ],
+      "py": "zài hé nán nán gōng yuè dài rén yòng shéng zi liáng dì shàng de lù",
+      "tts": "在河南，南宫月带人用绳子量地上的路。"
+     }
+    ],
+    [
+     "旁白",
+     "他们还看北边的星星有多高。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "ng",
+        "act": "nod"
+       },
+       {
+        "id": "sun",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "rp",
+     "line": [
+      "旁白",
+      "绳子拉直，一段一段量。",
+      {
+       "py": "shéng zi lā zhí yī duàn yī duàn liáng"
+      }
+     ],
+     "do": [
+      {
+       "id": "rp",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "line": [
+      "旁白",
+      "南边的杆子。"
+     ],
+     "do": [
+      {
+       "id": "p1",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ho",
+     "line": [
+      "团团",
+      "马儿驮东西，出远路！"
+     ],
+     "do": [
+      {
+       "id": "ho",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "night",
+    "mountains": "ink",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "monk",
+      "x": 620,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#8a6a3c",
+      "id": "yx"
+     },
+     {
+      "art": "scroll",
+      "x": 880,
+      "y": 640,
+      "s": 1.2,
+      "id": "map",
+      "hidden": true
+     },
+     {
+      "art": "suanchou",
+      "x": 1100,
+      "y": 640,
+      "s": 1,
+      "id": "sc",
+      "hidden": true
+     },
+     {
+      "art": "star",
+      "x": 900,
+      "y": 150,
+      "s": 1.6,
+      "id": "ns",
+      "hidden": true
+     },
+     {
+      "art": "oillamp",
+      "x": 380,
+      "y": 640,
+      "s": 1,
+      "id": "lamp"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 180,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "数字送回来了，一行仔细地算。",
+     {
+      "do": [
+       {
+        "id": "map",
+        "act": "show"
+       },
+       {
+        "id": "sc",
+        "act": "show"
+       },
+       {
+        "id": "yx",
+        "act": "nod"
+       }
+      ],
+      "py": "shù zì sòng huí lái le yī xíng zǐ xì de suàn",
+      "tts": "数字送回来了，一形仔细地算。"
+     }
+    ],
+    [
+     "旁白",
+     "算出来啦：老书上的话，是错的！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yx",
+        "act": "wave"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "往北走大约三百五十一里，北极星就高一度。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "ns",
+        "act": "show"
+       },
+       {
+        "id": "ns",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就量出了子午线上一度有多长。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "map",
+        "act": "glow"
+       }
+      ],
+      "py": "zhè jiù liáng chū le zǐ wǔ xiàn shàng yí dù yǒu duō cháng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sc",
+     "line": [
+      "旁白",
+      "算筹，古人用小棍子算数。"
+     ],
+     "do": [
+      {
+       "id": "sc",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "map",
+     "line": [
+      "旁白",
+      "把各地量的数合起来。",
+      {
+       "py": "bǎ gè dì liáng de shù hé qǐ lái"
+      }
+     ],
+     "do": [
+      {
+       "id": "map",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "lamp",
+     "line": [
+      "旁白",
+      "灯下算呀算。"
+     ],
+     "do": [
+      {
+       "id": "lamp",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "monk",
+      "x": 640,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#8a6a3c",
+      "id": "yx"
+     },
+     {
+      "art": "pole",
+      "x": 950,
+      "y": 640,
+      "s": 1.2,
+      "id": "po"
+     },
+     {
+      "art": "star",
+      "x": 800,
+      "y": 160,
+      "s": 1.4,
+      "id": "ns"
+     },
+     {
+      "char": "turtle",
+      "x": 1220,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 300,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "子午线，是地面上正南正北的线。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       },
+       {
+        "id": "po",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "很多人认为，这是世界上第一次实地测量它。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "ns",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "听到一句话，先量一量、想一想，真了不起。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yx",
+        "act": "nod"
+       },
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ],
+      "py": "tīng dào yī jù huà xiān liáng yī liáng xiǎng yī xiǎng zhēn liǎo bù qǐ"
+     }
+    ],
+    [
+     "团团",
+     "我也要用尺子量一量！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "wǒ yě yào yòng chǐ zi liáng yī liáng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "这件事记在《旧唐书》里。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "ns",
+     "line": [
+      "旁白",
+      "亮亮的北极星。"
+     ],
+     "do": [
+      {
+       "id": "ns",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "星星和杆子，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "dusk",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "monk",
+      "x": 420,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#8a6a3c",
+      "id": "a"
+     },
+     {
+      "art": "pole",
+      "x": 750,
+      "y": 640,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "star",
+      "x": 900,
+      "y": 180,
+      "s": 1.6,
+      "id": "c"
+     },
+     {
+      "art": "horse",
+      "x": 1100,
+      "y": 645,
+      "s": 1,
+      "id": "d"
+     },
+     {
+      "art": "rope",
+      "x": 1380,
+      "y": 650,
+      "s": 1,
+      "id": "e"
+     },
+     {
+      "char": "tuantuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "和尚伯伯在想办法。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "高高的杆子！"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "亮亮的星星。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "马儿跑起来。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "move",
+       "dx": -120
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "长长的绳子。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "他们是怎么做的？排一排！"
+    ],
+    "cards": [
+     {
+      "art": "book",
+      "line": [
+       "旁白",
+       "看到老书上的话，想查一查。"
+      ]
+     },
+     {
+      "art": "pole",
+      "line": [
+       "旁白",
+       "到各地立杆子，量影子。",
+       {
+        "py": "dào gè dì lì gān zi liáng yǐng zi"
+       }
+      ]
+     },
+     {
+      "art": "suanchou",
+      "line": [
+       "旁白",
+       "把数合起来算一算。"
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "先提问，再去量，最后算。",
+     {
+      "py": "xiān tí wèn zài qù liáng zuì hòu suàn"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "量地上的路，用到了什么？",
+       {
+        "py": "liáng dì shàng de lù yòng dào le shén me"
+       }
+      ],
+      "opts": [
+       {
+        "art": "rope",
+        "label": "绳子",
+        "ok": true
+       },
+       {
+        "art": "flute",
+        "label": "笛子"
+       },
+       {
+        "art": "bowl",
+        "label": "碗"
+       }
+      ],
+      "after": [
+       "旁白",
+       "用绳子拉直了量。",
+       {
+        "py": "yòng shéng zi lā zhí le liáng"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "一行是哪个朝代的人？",
+      {
+       "py": "yī xíng shì nǎ ge cháo dài de rén",
+       "tts": "一形是哪个朝代的人？"
+      }
+     ],
+     "opts": [
+      {
+       "text": "唐朝",
+       "ok": true
+      },
+      {
+       "text": "宋朝"
+      },
+      {
+       "text": "清朝"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "他是唐朝人。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "老书上哪句话被查出是错的？"
+     ],
+     "opts": [
+      {
+       "text": "千里影差一寸",
+       "ok": true
+      },
+      {
+       "text": "一天有一百刻"
+      },
+      {
+       "text": "月亮会发光"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "量过才知道，千里差一寸是不对的。",
+      {
+       "py": "liáng guò cái zhī dào qiān lǐ chà yī cùn shì bú duì de"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "往北走，北极星看起来会怎样？"
+     ],
+     "opts": [
+      {
+       "text": "越来越高",
+       "ok": true
+      },
+      {
+       "text": "越来越低"
+      },
+      {
+       "text": "掉下来"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "越往北走，北极星看起来越高。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "子午线是哪个方向的线？"
+     ],
+     "opts": [
+      {
+       "text": "南北方向",
+       "ok": true
+      },
+      {
+       "text": "东西方向"
+      },
+      {
+       "text": "绕着圆桌"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "子午线连着正南和正北。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "中午的影子，各地都一样长吗？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "sun",
+      "x": 700,
+      "y": 170,
+      "s": 0.9,
+      "id": "sun"
+     },
+     {
+      "art": "pole",
+      "x": 450,
+      "y": 640,
+      "s": 1.2,
+      "id": "p1"
+     },
+     {
+      "art": "shadow",
+      "x": 450,
+      "y": 642,
+      "s": 0.4,
+      "id": "s1"
+     },
+     {
+      "art": "pole",
+      "x": 950,
+      "y": 640,
+      "s": 1.2,
+      "id": "p2"
+     },
+     {
+      "art": "shadow",
+      "x": 950,
+      "y": 642,
+      "s": 1,
+      "id": "s2"
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "同一天中午，在两个地方立一样高的杆子。",
+     {
+      "do": [
+       {
+        "id": "p1",
+        "act": "glow"
+       },
+       {
+        "id": "p2",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "越靠北边，影子一般越长。",
+     {
+      "do": [
+       {
+        "id": "s2",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "因为在北边看，太阳没有那么高。",
+     {
+      "do": [
+       {
+        "id": "sun",
+        "act": "glow"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么往北走，北极星会变高？"
+   ],
+   "scene": {
+    "sky": "night",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "star",
+      "x": 800,
+      "y": 160,
+      "s": 1.8,
+      "id": "ns"
+     },
+     {
+      "art": "man",
+      "x": 600,
+      "y": 650,
+      "s": 1,
+      "arg": "#4a6a8a",
+      "id": "ng"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 950,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1280,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "我们住的大地，其实是一个大圆球。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "北极星差不多正对着地球的北极。",
+     {
+      "do": [
+       {
+        "id": "ns",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "越往北走，它就越靠近头顶。",
+     {
+      "do": [
+       {
+        "id": "ng",
+        "act": "walk",
+        "dx": 150
+       },
+       {
+        "id": "ns",
+        "act": "move",
+        "dx": 0,
+        "dy": -40
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "看它高了多少，就知道往北走了多远。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "一行那时用这个办法，量得很认真，只是还有些误差。",
+     {
+      "py": "yī xíng nà shí yòng zhè ge bàn fǎ liáng de hěn rèn zhēn zhǐ shì hái yǒu xiē wù chā",
+      "tts": "一形那时用这个办法，量得很认真，只是还有些误差。"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们也去量影子！",
+   {
+    "py": "wǒ men yě qù liáng yǐng zi"
+   }
+  ],
+  "text": "晴天在地上立一根小棍或让孩子站直，上午、中午、下午各量一次影子，用绳子比出长短，再放到尺子上看。聊一聊：哪次最短？小一点的孩子只要踩一踩影子、比一比长短。",
+  "safety": "不要直视太阳；中午天热时快量快回，戴帽子多喝水；棍子别拿着跑。"
+ }
+}

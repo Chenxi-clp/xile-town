@@ -1,0 +1,2328 @@
+{
+ "groups": [
+  {
+   "name": "开心的字",
+   "cards": [
+    {
+     "ch": "欢",
+     "word": "欢喜",
+     "py": "huān",
+     "art": "rabbit"
+    },
+    {
+     "ch": "喜",
+     "word": "欢喜",
+     "py": "xǐ",
+     "art": "rabbit"
+    },
+    {
+     "ch": "乐",
+     "word": "欢乐",
+     "py": "lè",
+     "art": "dragon"
+    }
+   ]
+  },
+  {
+   "name": "家里的人",
+   "cards": [
+    {
+     "ch": "爷",
+     "word": "爷爷",
+     "py": "yé",
+     "art": "oldman"
+    },
+    {
+     "ch": "奶",
+     "word": "奶奶",
+     "py": "nǎi",
+     "art": "oldwoman"
+    },
+    {
+     "ch": "爸",
+     "word": "爸爸",
+     "py": "bà",
+     "art": "man"
+    },
+    {
+     "ch": "妈",
+     "word": "妈妈",
+     "py": "mā",
+     "art": "woman"
+    },
+    {
+     "ch": "姐",
+     "word": "姐姐",
+     "py": "jiě",
+     "art": "girl"
+    },
+    {
+     "ch": "弟",
+     "word": "弟弟",
+     "py": "dì",
+     "art": "boy"
+    }
+   ]
+  },
+  {
+   "name": "团团圆圆",
+   "cards": [
+    {
+     "ch": "团",
+     "word": "团圆",
+     "py": "tuán",
+     "art": "tangyuan"
+    },
+    {
+     "ch": "圆",
+     "word": "圆圆的月亮",
+     "py": "yuán",
+     "art": "moon"
+    }
+   ]
+  },
+  {
+   "name": "象形字",
+   "cards": [
+    {
+     "ch": "日",
+     "word": "日出",
+     "py": "rì",
+     "art": "sun"
+    },
+    {
+     "ch": "月",
+     "word": "月亮",
+     "py": "yuè",
+     "art": "moon"
+    },
+    {
+     "ch": "山",
+     "word": "大山",
+     "py": "shān",
+     "art": "mountain"
+    },
+    {
+     "ch": "水",
+     "word": "河水",
+     "py": "shuǐ",
+     "art": "fish"
+    },
+    {
+     "ch": "火",
+     "word": "火苗",
+     "py": "huǒ",
+     "art": "fire"
+    },
+    {
+     "ch": "木",
+     "word": "树木",
+     "py": "mù",
+     "art": "tree"
+    },
+    {
+     "ch": "人",
+     "word": "大人",
+     "py": "rén",
+     "art": "kid"
+    },
+    {
+     "ch": "口",
+     "word": "张口",
+     "py": "kǒu",
+     "art": null
+    },
+    {
+     "ch": "目",
+     "word": "目光",
+     "py": "mù",
+     "art": null
+    },
+    {
+     "ch": "耳",
+     "word": "耳朵",
+     "py": "ěr",
+     "art": null
+    },
+    {
+     "ch": "手",
+     "word": "小手",
+     "py": "shǒu",
+     "art": null
+    },
+    {
+     "ch": "足",
+     "word": "足球",
+     "py": "zú",
+     "art": null
+    },
+    {
+     "ch": "田",
+     "word": "田地",
+     "py": "tián",
+     "art": "rice"
+    },
+    {
+     "ch": "雨",
+     "word": "下雨",
+     "py": "yǔ",
+     "art": "umbrella"
+    },
+    {
+     "ch": "云",
+     "word": "白云",
+     "py": "yún",
+     "art": "cloud"
+    },
+    {
+     "ch": "石",
+     "word": "石头",
+     "py": "shí",
+     "art": null
+    },
+    {
+     "ch": "土",
+     "word": "泥土",
+     "py": "tǔ",
+     "art": "seedling"
+    },
+    {
+     "ch": "禾",
+     "word": "禾苗",
+     "py": "hé",
+     "art": "rice"
+    },
+    {
+     "ch": "米",
+     "word": "大米",
+     "py": "mǐ",
+     "art": "rice"
+    },
+    {
+     "ch": "竹",
+     "word": "竹子",
+     "py": "zhú",
+     "art": "bamboo"
+    },
+    {
+     "ch": "羊",
+     "word": "小羊",
+     "py": "yáng",
+     "art": "sheep"
+    },
+    {
+     "ch": "牛",
+     "word": "水牛",
+     "py": "niú",
+     "art": "cow"
+    },
+    {
+     "ch": "马",
+     "word": "小马",
+     "py": "mǎ",
+     "art": "horse"
+    },
+    {
+     "ch": "鸟",
+     "word": "小鸟",
+     "py": "niǎo",
+     "art": "bird"
+    },
+    {
+     "ch": "鱼",
+     "word": "小鱼",
+     "py": "yú",
+     "art": "fish"
+    },
+    {
+     "ch": "虫",
+     "word": "小虫",
+     "py": "chóng",
+     "art": "butterfly"
+    },
+    {
+     "ch": "门",
+     "word": "大门",
+     "py": "mén",
+     "art": "house"
+    },
+    {
+     "ch": "车",
+     "word": "汽车",
+     "py": "chē",
+     "art": null
+    },
+    {
+     "ch": "舟",
+     "word": "小舟",
+     "py": "zhōu",
+     "art": "boat"
+    },
+    {
+     "ch": "女",
+     "word": "女孩",
+     "py": "nǚ",
+     "art": "girl"
+    }
+   ]
+  },
+  {
+   "name": "数字",
+   "cards": [
+    {
+     "ch": "一",
+     "word": "第一",
+     "py": "yī",
+     "art": null
+    },
+    {
+     "ch": "二",
+     "word": "二十",
+     "py": "èr",
+     "art": null
+    },
+    {
+     "ch": "三",
+     "word": "三个",
+     "py": "sān",
+     "art": null
+    },
+    {
+     "ch": "四",
+     "word": "四个",
+     "py": "sì",
+     "art": null
+    },
+    {
+     "ch": "五",
+     "word": "五个",
+     "py": "wǔ",
+     "art": null
+    },
+    {
+     "ch": "六",
+     "word": "六个",
+     "py": "liù",
+     "art": null
+    },
+    {
+     "ch": "七",
+     "word": "七个",
+     "py": "qī",
+     "art": null
+    },
+    {
+     "ch": "八",
+     "word": "八个",
+     "py": "bā",
+     "art": null
+    },
+    {
+     "ch": "九",
+     "word": "九个",
+     "py": "jiǔ",
+     "art": null
+    },
+    {
+     "ch": "十",
+     "word": "十个",
+     "py": "shí",
+     "art": null
+    },
+    {
+     "ch": "百",
+     "word": "一百",
+     "py": "bǎi",
+     "art": null
+    },
+    {
+     "ch": "千",
+     "word": "一千",
+     "py": "qiān",
+     "art": null
+    }
+   ]
+  },
+  {
+   "name": "大小和方向",
+   "cards": [
+    {
+     "ch": "大",
+     "word": "大象",
+     "py": "dà",
+     "art": "elephant"
+    },
+    {
+     "ch": "小",
+     "word": "小猫",
+     "py": "xiǎo",
+     "art": "kitten"
+    },
+    {
+     "ch": "多",
+     "word": "很多",
+     "py": "duō",
+     "art": null
+    },
+    {
+     "ch": "少",
+     "word": "很少",
+     "py": "shǎo",
+     "art": null
+    },
+    {
+     "ch": "长",
+     "word": "长江",
+     "py": "cháng",
+     "art": "river"
+    },
+    {
+     "ch": "短",
+     "word": "长短",
+     "py": "duǎn",
+     "art": null
+    },
+    {
+     "ch": "高",
+     "word": "高山",
+     "py": "gāo",
+     "art": "mountain"
+    },
+    {
+     "ch": "低",
+     "word": "低头",
+     "py": "dī",
+     "art": null
+    },
+    {
+     "ch": "上",
+     "word": "上山",
+     "py": "shàng",
+     "art": "mountain"
+    },
+    {
+     "ch": "下",
+     "word": "下雨",
+     "py": "xià",
+     "art": "rain"
+    },
+    {
+     "ch": "左",
+     "word": "左手",
+     "py": "zuǒ",
+     "art": "hand"
+    },
+    {
+     "ch": "右",
+     "word": "右手",
+     "py": "yòu",
+     "art": "hand"
+    },
+    {
+     "ch": "中",
+     "word": "中间",
+     "py": "zhōng",
+     "art": null
+    },
+    {
+     "ch": "里",
+     "word": "里面",
+     "py": "lǐ",
+     "art": null
+    },
+    {
+     "ch": "外",
+     "word": "外面",
+     "py": "wài",
+     "art": null
+    },
+    {
+     "ch": "前",
+     "word": "前面",
+     "py": "qián",
+     "art": null
+    },
+    {
+     "ch": "后",
+     "word": "后面",
+     "py": "hòu",
+     "art": null
+    },
+    {
+     "ch": "东",
+     "word": "东方",
+     "py": "dōng",
+     "art": null
+    },
+    {
+     "ch": "南",
+     "word": "南方",
+     "py": "nán",
+     "art": null
+    },
+    {
+     "ch": "西",
+     "word": "西方",
+     "py": "xī",
+     "art": null
+    },
+    {
+     "ch": "北",
+     "word": "北方",
+     "py": "běi",
+     "art": null
+    },
+    {
+     "ch": "远",
+     "word": "远方",
+     "py": "yuǎn",
+     "art": null
+    },
+    {
+     "ch": "近",
+     "word": "近处",
+     "py": "jìn",
+     "art": null
+    }
+   ]
+  },
+  {
+   "name": "天和地",
+   "cards": [
+    {
+     "ch": "天",
+     "word": "天空",
+     "py": "tiān",
+     "art": null
+    },
+    {
+     "ch": "地",
+     "word": "大地",
+     "py": "dì",
+     "art": null
+    },
+    {
+     "ch": "空",
+     "word": "天空",
+     "py": "kōng",
+     "art": null
+    },
+    {
+     "ch": "风",
+     "word": "大风",
+     "py": "fēng",
+     "art": "wind"
+    },
+    {
+     "ch": "雪",
+     "word": "下雪",
+     "py": "xuě",
+     "art": "snowflake"
+    },
+    {
+     "ch": "星",
+     "word": "星星",
+     "py": "xīng",
+     "art": "star"
+    },
+    {
+     "ch": "阳",
+     "word": "太阳",
+     "py": "yáng",
+     "art": "sun"
+    },
+    {
+     "ch": "光",
+     "word": "月光",
+     "py": "guāng",
+     "art": "moon"
+    },
+    {
+     "ch": "晴",
+     "word": "晴天",
+     "py": "qíng",
+     "art": "sun"
+    },
+    {
+     "ch": "阴",
+     "word": "阴天",
+     "py": "yīn",
+     "art": "darkcloud"
+    },
+    {
+     "ch": "电",
+     "word": "闪电",
+     "py": "diàn",
+     "art": "lightning"
+    },
+    {
+     "ch": "冰",
+     "word": "冰块",
+     "py": "bīng",
+     "art": null
+    },
+    {
+     "ch": "霜",
+     "word": "白霜",
+     "py": "shuāng",
+     "art": "frost"
+    },
+    {
+     "ch": "河",
+     "word": "小河",
+     "py": "hé",
+     "art": "stream"
+    },
+    {
+     "ch": "江",
+     "word": "长江",
+     "py": "jiāng",
+     "art": "river"
+    },
+    {
+     "ch": "湖",
+     "word": "湖水",
+     "py": "hú",
+     "art": "lake"
+    },
+    {
+     "ch": "海",
+     "word": "大海",
+     "py": "hǎi",
+     "art": "sea"
+    },
+    {
+     "ch": "沙",
+     "word": "沙子",
+     "py": "shā",
+     "art": "desert"
+    },
+    {
+     "ch": "泥",
+     "word": "泥土",
+     "py": "ní",
+     "art": null
+    },
+    {
+     "ch": "花",
+     "word": "花朵",
+     "py": "huā",
+     "art": "flowers"
+    },
+    {
+     "ch": "草",
+     "word": "小草",
+     "py": "cǎo",
+     "art": "grass"
+    },
+    {
+     "ch": "树",
+     "word": "大树",
+     "py": "shù",
+     "art": "tree"
+    },
+    {
+     "ch": "林",
+     "word": "树林",
+     "py": "lín",
+     "art": "bamboogrove"
+    },
+    {
+     "ch": "叶",
+     "word": "树叶",
+     "py": "yè",
+     "art": "leaf"
+    },
+    {
+     "ch": "桥",
+     "word": "小桥",
+     "py": "qiáo",
+     "art": "bridge"
+    },
+    {
+     "ch": "路",
+     "word": "马路",
+     "py": "lù",
+     "art": null
+    },
+    {
+     "ch": "房",
+     "word": "房子",
+     "py": "fáng",
+     "art": "house"
+    },
+    {
+     "ch": "家",
+     "word": "回家",
+     "py": "jiā",
+     "art": "house"
+    }
+   ]
+  },
+  {
+   "name": "一年四季",
+   "cards": [
+    {
+     "ch": "春",
+     "word": "春天",
+     "py": "chūn",
+     "art": "spring"
+    },
+    {
+     "ch": "夏",
+     "word": "夏天",
+     "py": "xià",
+     "art": null
+    },
+    {
+     "ch": "秋",
+     "word": "秋天",
+     "py": "qiū",
+     "art": "maple"
+    },
+    {
+     "ch": "冬",
+     "word": "冬天",
+     "py": "dōng",
+     "art": "snowman"
+    },
+    {
+     "ch": "季",
+     "word": "四季",
+     "py": "jì",
+     "art": null
+    },
+    {
+     "ch": "早",
+     "word": "早上",
+     "py": "zǎo",
+     "art": "sun"
+    },
+    {
+     "ch": "午",
+     "word": "中午",
+     "py": "wǔ",
+     "art": null
+    },
+    {
+     "ch": "晚",
+     "word": "晚上",
+     "py": "wǎn",
+     "art": "sunset"
+    },
+    {
+     "ch": "夜",
+     "word": "夜晚",
+     "py": "yè",
+     "art": "moon"
+    },
+    {
+     "ch": "今",
+     "word": "今天",
+     "py": "jīn",
+     "art": null
+    },
+    {
+     "ch": "明",
+     "word": "明天",
+     "py": "míng",
+     "art": null
+    },
+    {
+     "ch": "时",
+     "word": "时间",
+     "py": "shí",
+     "art": "clock"
+    },
+    {
+     "ch": "每",
+     "word": "每天",
+     "py": "měi",
+     "art": null
+    },
+    {
+     "ch": "暖",
+     "word": "温暖",
+     "py": "nuǎn",
+     "art": null
+    },
+    {
+     "ch": "热",
+     "word": "天热",
+     "py": "rè",
+     "art": null
+    },
+    {
+     "ch": "冷",
+     "word": "天冷",
+     "py": "lěng",
+     "art": null
+    },
+    {
+     "ch": "凉",
+     "word": "凉快",
+     "py": "liáng",
+     "art": null
+    },
+    {
+     "ch": "寒",
+     "word": "寒冷",
+     "py": "hán",
+     "art": null
+    }
+   ]
+  },
+  {
+   "name": "颜色",
+   "cards": [
+    {
+     "ch": "红",
+     "word": "红色",
+     "py": "hóng",
+     "art": null
+    },
+    {
+     "ch": "黄",
+     "word": "黄色",
+     "py": "huáng",
+     "art": null
+    },
+    {
+     "ch": "蓝",
+     "word": "蓝天",
+     "py": "lán",
+     "art": null
+    },
+    {
+     "ch": "绿",
+     "word": "绿色",
+     "py": "lǜ",
+     "art": null
+    },
+    {
+     "ch": "白",
+     "word": "白云",
+     "py": "bái",
+     "art": "cloud"
+    },
+    {
+     "ch": "黑",
+     "word": "黑色",
+     "py": "hēi",
+     "art": null
+    },
+    {
+     "ch": "青",
+     "word": "青草",
+     "py": "qīng",
+     "art": "grass"
+    },
+    {
+     "ch": "紫",
+     "word": "紫色",
+     "py": "zǐ",
+     "art": null
+    },
+    {
+     "ch": "粉",
+     "word": "粉色",
+     "py": "fěn",
+     "art": null
+    },
+    {
+     "ch": "灰",
+     "word": "灰色",
+     "py": "huī",
+     "art": null
+    },
+    {
+     "ch": "金",
+     "word": "金子",
+     "py": "jīn",
+     "art": "gold"
+    },
+    {
+     "ch": "彩",
+     "word": "彩虹",
+     "py": "cǎi",
+     "art": "rainbow"
+    },
+    {
+     "ch": "色",
+     "word": "颜色",
+     "py": "sè",
+     "art": null
+    }
+   ]
+  },
+  {
+   "name": "小动物",
+   "cards": [
+    {
+     "ch": "猫",
+     "word": "小猫",
+     "py": "māo",
+     "art": "kitten"
+    },
+    {
+     "ch": "狗",
+     "word": "小狗",
+     "py": "gǒu",
+     "art": "puppy"
+    },
+    {
+     "ch": "鸡",
+     "word": "小鸡",
+     "py": "jī",
+     "art": "chick"
+    },
+    {
+     "ch": "鸭",
+     "word": "小鸭",
+     "py": "yā",
+     "art": "duckling"
+    },
+    {
+     "ch": "鹅",
+     "word": "大鹅",
+     "py": "é",
+     "art": "goose"
+    },
+    {
+     "ch": "猪",
+     "word": "小猪",
+     "py": "zhū",
+     "art": "piglet"
+    },
+    {
+     "ch": "兔",
+     "word": "小兔",
+     "py": "tù",
+     "art": "rabbit"
+    },
+    {
+     "ch": "虎",
+     "word": "老虎",
+     "py": "hǔ",
+     "art": "tiger"
+    },
+    {
+     "ch": "龙",
+     "word": "龙",
+     "py": "lóng",
+     "art": "dragon"
+    },
+    {
+     "ch": "鼠",
+     "word": "老鼠",
+     "py": "shǔ",
+     "art": "mouse"
+    },
+    {
+     "ch": "猴",
+     "word": "小猴",
+     "py": "hóu",
+     "art": "monkey"
+    },
+    {
+     "ch": "象",
+     "word": "大象",
+     "py": "xiàng",
+     "art": "elephant"
+    },
+    {
+     "ch": "蛙",
+     "word": "青蛙",
+     "py": "wā",
+     "art": "frog"
+    },
+    {
+     "ch": "蝶",
+     "word": "蝴蝶",
+     "py": "dié",
+     "art": "butterfly"
+    },
+    {
+     "ch": "蜂",
+     "word": "蜜蜂",
+     "py": "fēng",
+     "art": "bee"
+    },
+    {
+     "ch": "燕",
+     "word": "燕子",
+     "py": "yàn",
+     "art": "swallow"
+    },
+    {
+     "ch": "雀",
+     "word": "麻雀",
+     "py": "què",
+     "art": "sparrow"
+    },
+    {
+     "ch": "鹿",
+     "word": "小鹿",
+     "py": "lù",
+     "art": "deer"
+    },
+    {
+     "ch": "鹤",
+     "word": "白鹤",
+     "py": "hè",
+     "art": "crane"
+    },
+    {
+     "ch": "蛋",
+     "word": "鸡蛋",
+     "py": "dàn",
+     "art": "egg"
+    },
+    {
+     "ch": "毛",
+     "word": "羽毛",
+     "py": "máo",
+     "art": "feather"
+    }
+   ]
+  },
+  {
+   "name": "好吃的",
+   "cards": [
+    {
+     "ch": "饭",
+     "word": "吃饭",
+     "py": "fàn",
+     "art": "bowl"
+    },
+    {
+     "ch": "菜",
+     "word": "青菜",
+     "py": "cài",
+     "art": "cabbage"
+    },
+    {
+     "ch": "面",
+     "word": "面条",
+     "py": "miàn",
+     "art": "noodles"
+    },
+    {
+     "ch": "肉",
+     "word": "牛肉",
+     "py": "ròu",
+     "art": null
+    },
+    {
+     "ch": "豆",
+     "word": "豆子",
+     "py": "dòu",
+     "art": null
+    },
+    {
+     "ch": "瓜",
+     "word": "西瓜",
+     "py": "guā",
+     "art": "watermelon"
+    },
+    {
+     "ch": "果",
+     "word": "苹果",
+     "py": "guǒ",
+     "art": "apple"
+    },
+    {
+     "ch": "桃",
+     "word": "桃子",
+     "py": "táo",
+     "art": "peach"
+    },
+    {
+     "ch": "梨",
+     "word": "梨子",
+     "py": "lí",
+     "art": "pear"
+    },
+    {
+     "ch": "橘",
+     "word": "橘子",
+     "py": "jú",
+     "art": "orange"
+    },
+    {
+     "ch": "李",
+     "word": "李子",
+     "py": "lǐ",
+     "art": "lizi"
+    },
+    {
+     "ch": "糖",
+     "word": "糖果",
+     "py": "táng",
+     "art": "candy"
+    },
+    {
+     "ch": "茶",
+     "word": "喝茶",
+     "py": "chá",
+     "art": null
+    },
+    {
+     "ch": "蜜",
+     "word": "蜂蜜",
+     "py": "mì",
+     "art": null
+    },
+    {
+     "ch": "甜",
+     "word": "甜甜",
+     "py": "tián",
+     "art": null
+    },
+    {
+     "ch": "包",
+     "word": "包子",
+     "py": "bāo",
+     "art": "baozi"
+    },
+    {
+     "ch": "碗",
+     "word": "饭碗",
+     "py": "wǎn",
+     "art": "bowl"
+    },
+    {
+     "ch": "油",
+     "word": "油菜",
+     "py": "yóu",
+     "art": "rapeseed"
+    },
+    {
+     "ch": "饱",
+     "word": "吃饱",
+     "py": "bǎo",
+     "art": null
+    }
+   ]
+  },
+  {
+   "name": "身体和人",
+   "cards": [
+    {
+     "ch": "头",
+     "word": "头发",
+     "py": "tóu",
+     "art": null
+    },
+    {
+     "ch": "发",
+     "word": "头发",
+     "py": "fà",
+     "art": null
+    },
+    {
+     "ch": "眼",
+     "word": "眼睛",
+     "py": "yǎn",
+     "art": "eye"
+    },
+    {
+     "ch": "嘴",
+     "word": "嘴巴",
+     "py": "zuǐ",
+     "art": "mouth"
+    },
+    {
+     "ch": "脸",
+     "word": "小脸",
+     "py": "liǎn",
+     "art": null
+    },
+    {
+     "ch": "身",
+     "word": "身体",
+     "py": "shēn",
+     "art": null
+    },
+    {
+     "ch": "脚",
+     "word": "小脚",
+     "py": "jiǎo",
+     "art": "foot"
+    },
+    {
+     "ch": "指",
+     "word": "手指",
+     "py": "zhǐ",
+     "art": "hand"
+    },
+    {
+     "ch": "肚",
+     "word": "肚子",
+     "py": "dù",
+     "art": null
+    },
+    {
+     "ch": "心",
+     "word": "开心",
+     "py": "xīn",
+     "art": null
+    },
+    {
+     "ch": "牙",
+     "word": "牙齿",
+     "py": "yá",
+     "art": null
+    },
+    {
+     "ch": "我",
+     "word": "我们",
+     "py": "wǒ",
+     "art": null
+    },
+    {
+     "ch": "你",
+     "word": "你好",
+     "py": "nǐ",
+     "art": null
+    },
+    {
+     "ch": "他",
+     "word": "他们",
+     "py": "tā",
+     "art": null
+    },
+    {
+     "ch": "她",
+     "word": "她们",
+     "py": "tā",
+     "art": "girl"
+    },
+    {
+     "ch": "孩",
+     "word": "孩子",
+     "py": "hái",
+     "art": "kid"
+    },
+    {
+     "ch": "子",
+     "word": "种子",
+     "py": "zǐ",
+     "art": "seedpack"
+    },
+    {
+     "ch": "男",
+     "word": "男孩",
+     "py": "nán",
+     "art": "boy"
+    },
+    {
+     "ch": "哥",
+     "word": "哥哥",
+     "py": "gē",
+     "art": null
+    },
+    {
+     "ch": "妹",
+     "word": "妹妹",
+     "py": "mèi",
+     "art": null
+    },
+    {
+     "ch": "婆",
+     "word": "外婆",
+     "py": "pó",
+     "art": null
+    },
+    {
+     "ch": "儿",
+     "word": "儿歌",
+     "py": "ér",
+     "art": null
+    },
+    {
+     "ch": "友",
+     "word": "朋友",
+     "py": "yǒu",
+     "art": null
+    },
+    {
+     "ch": "朋",
+     "word": "朋友",
+     "py": "péng",
+     "art": null
+    },
+    {
+     "ch": "老",
+     "word": "老师",
+     "py": "lǎo",
+     "art": null
+    },
+    {
+     "ch": "师",
+     "word": "老师",
+     "py": "shī",
+     "art": null
+    },
+    {
+     "ch": "学",
+     "word": "学校",
+     "py": "xué",
+     "art": "academy"
+    },
+    {
+     "ch": "生",
+     "word": "学生",
+     "py": "shēng",
+     "art": "student"
+    }
+   ]
+  },
+  {
+   "name": "我会做",
+   "cards": [
+    {
+     "ch": "吃",
+     "word": "吃饭",
+     "py": "chī",
+     "art": null
+    },
+    {
+     "ch": "喝",
+     "word": "喝水",
+     "py": "hē",
+     "art": null
+    },
+    {
+     "ch": "看",
+     "word": "看见",
+     "py": "kàn",
+     "art": null
+    },
+    {
+     "ch": "听",
+     "word": "听见",
+     "py": "tīng",
+     "art": null
+    },
+    {
+     "ch": "说",
+     "word": "说话",
+     "py": "shuō",
+     "art": null
+    },
+    {
+     "ch": "走",
+     "word": "走路",
+     "py": "zǒu",
+     "art": null
+    },
+    {
+     "ch": "跑",
+     "word": "跑步",
+     "py": "pǎo",
+     "art": null
+    },
+    {
+     "ch": "跳",
+     "word": "跳绳",
+     "py": "tiào",
+     "art": null
+    },
+    {
+     "ch": "飞",
+     "word": "飞鸟",
+     "py": "fēi",
+     "art": "bird"
+    },
+    {
+     "ch": "坐",
+     "word": "坐下",
+     "py": "zuò",
+     "art": null
+    },
+    {
+     "ch": "站",
+     "word": "站住",
+     "py": "zhàn",
+     "art": null
+    },
+    {
+     "ch": "躺",
+     "word": "躺下",
+     "py": "tǎng",
+     "art": null
+    },
+    {
+     "ch": "打",
+     "word": "打球",
+     "py": "dǎ",
+     "art": null
+    },
+    {
+     "ch": "拉",
+     "word": "拉手",
+     "py": "lā",
+     "art": null
+    },
+    {
+     "ch": "推",
+     "word": "推门",
+     "py": "tuī",
+     "art": null
+    },
+    {
+     "ch": "拿",
+     "word": "拿走",
+     "py": "ná",
+     "art": null
+    },
+    {
+     "ch": "抱",
+     "word": "抱抱",
+     "py": "bào",
+     "art": null
+    },
+    {
+     "ch": "唱",
+     "word": "唱歌",
+     "py": "chàng",
+     "art": null
+    },
+    {
+     "ch": "笑",
+     "word": "笑脸",
+     "py": "xiào",
+     "art": null
+    },
+    {
+     "ch": "画",
+     "word": "画画",
+     "py": "huà",
+     "art": null
+    },
+    {
+     "ch": "写",
+     "word": "写字",
+     "py": "xiě",
+     "art": null
+    },
+    {
+     "ch": "读",
+     "word": "读书",
+     "py": "dú",
+     "art": "book"
+    },
+    {
+     "ch": "玩",
+     "word": "玩耍",
+     "py": "wán",
+     "art": null
+    },
+    {
+     "ch": "睡",
+     "word": "睡觉",
+     "py": "shuì",
+     "art": "bed"
+    },
+    {
+     "ch": "起",
+     "word": "起床",
+     "py": "qǐ",
+     "art": null
+    },
+    {
+     "ch": "来",
+     "word": "来去",
+     "py": "lái",
+     "art": null
+    },
+    {
+     "ch": "去",
+     "word": "去玩",
+     "py": "qù",
+     "art": null
+    },
+    {
+     "ch": "开",
+     "word": "开门",
+     "py": "kāi",
+     "art": null
+    },
+    {
+     "ch": "关",
+     "word": "关门",
+     "py": "guān",
+     "art": null
+    },
+    {
+     "ch": "洗",
+     "word": "洗手",
+     "py": "xǐ",
+     "art": null
+    },
+    {
+     "ch": "找",
+     "word": "找到",
+     "py": "zhǎo",
+     "art": null
+    },
+    {
+     "ch": "爬",
+     "word": "爬山",
+     "py": "pá",
+     "art": null
+    },
+    {
+     "ch": "游",
+     "word": "游泳",
+     "py": "yóu",
+     "art": null
+    },
+    {
+     "ch": "帮",
+     "word": "帮忙",
+     "py": "bāng",
+     "art": null
+    },
+    {
+     "ch": "送",
+     "word": "送给",
+     "py": "sòng",
+     "art": null
+    },
+    {
+     "ch": "给",
+     "word": "给你",
+     "py": "gěi",
+     "art": null
+    },
+    {
+     "ch": "带",
+     "word": "带着",
+     "py": "dài",
+     "art": null
+    },
+    {
+     "ch": "做",
+     "word": "做饭",
+     "py": "zuò",
+     "art": null
+    },
+    {
+     "ch": "叫",
+     "word": "鸟叫",
+     "py": "jiào",
+     "art": null
+    },
+    {
+     "ch": "问",
+     "word": "问好",
+     "py": "wèn",
+     "art": null
+    },
+    {
+     "ch": "想",
+     "word": "想一想",
+     "py": "xiǎng",
+     "art": null
+    },
+    {
+     "ch": "爱",
+     "word": "爱心",
+     "py": "ài",
+     "art": null
+    },
+    {
+     "ch": "回",
+     "word": "回家",
+     "py": "huí",
+     "art": null
+    },
+    {
+     "ch": "进",
+     "word": "进门",
+     "py": "jìn",
+     "art": null
+    },
+    {
+     "ch": "出",
+     "word": "出门",
+     "py": "chū",
+     "art": null
+    },
+    {
+     "ch": "种",
+     "word": "种花",
+     "py": "zhòng",
+     "art": null
+    },
+    {
+     "ch": "数",
+     "word": "数数",
+     "py": "shǔ",
+     "art": null
+    },
+    {
+     "ch": "比",
+     "word": "比一比",
+     "py": "bǐ",
+     "art": null
+    }
+   ]
+  },
+  {
+   "name": "过年过节",
+   "cards": [
+    {
+     "ch": "年",
+     "word": "过年",
+     "py": "nián",
+     "art": null
+    },
+    {
+     "ch": "过",
+     "word": "过年",
+     "py": "guò",
+     "art": null
+    },
+    {
+     "ch": "节",
+     "word": "春节",
+     "py": "jié",
+     "art": null
+    },
+    {
+     "ch": "新",
+     "word": "新年",
+     "py": "xīn",
+     "art": null
+    },
+    {
+     "ch": "福",
+     "word": "福气",
+     "py": "fú",
+     "art": "fu"
+    },
+    {
+     "ch": "灯",
+     "word": "灯笼",
+     "py": "dēng",
+     "art": "lantern"
+    },
+    {
+     "ch": "糕",
+     "word": "年糕",
+     "py": "gāo",
+     "art": "niangao"
+    },
+    {
+     "ch": "汤",
+     "word": "汤圆",
+     "py": "tāng",
+     "art": "tangyuanball"
+    },
+    {
+     "ch": "粽",
+     "word": "粽子",
+     "py": "zòng",
+     "art": "zongzi"
+    },
+    {
+     "ch": "联",
+     "word": "对联",
+     "py": "lián",
+     "art": "couplet"
+    },
+    {
+     "ch": "拜",
+     "word": "拜年",
+     "py": "bài",
+     "art": null
+    },
+    {
+     "ch": "礼",
+     "word": "礼物",
+     "py": "lǐ",
+     "art": null
+    },
+    {
+     "ch": "祝",
+     "word": "祝福",
+     "py": "zhù",
+     "art": null
+    },
+    {
+     "ch": "元",
+     "word": "元宵",
+     "py": "yuán",
+     "art": "paperlantern"
+    }
+   ]
+  },
+  {
+   "name": "诗里常见的字",
+   "cards": [
+    {
+     "ch": "古",
+     "word": "古诗",
+     "py": "gǔ",
+     "art": null
+    },
+    {
+     "ch": "诗",
+     "word": "古诗",
+     "py": "shī",
+     "art": null
+    },
+    {
+     "ch": "字",
+     "word": "写字",
+     "py": "zì",
+     "art": "glyph"
+    },
+    {
+     "ch": "书",
+     "word": "书本",
+     "py": "shū",
+     "art": "book"
+    },
+    {
+     "ch": "笔",
+     "word": "毛笔",
+     "py": "bǐ",
+     "art": "brush"
+    },
+    {
+     "ch": "纸",
+     "word": "白纸",
+     "py": "zhǐ",
+     "art": "paper"
+    },
+    {
+     "ch": "歌",
+     "word": "唱歌",
+     "py": "gē",
+     "art": "notes"
+    },
+    {
+     "ch": "声",
+     "word": "声音",
+     "py": "shēng",
+     "art": "notes"
+    },
+    {
+     "ch": "音",
+     "word": "声音",
+     "py": "yīn",
+     "art": "notes"
+    },
+    {
+     "ch": "船",
+     "word": "小船",
+     "py": "chuán",
+     "art": "boat"
+    },
+    {
+     "ch": "柳",
+     "word": "柳树",
+     "py": "liǔ",
+     "art": "willow"
+    },
+    {
+     "ch": "梅",
+     "word": "梅花",
+     "py": "méi",
+     "art": "plum"
+    },
+    {
+     "ch": "松",
+     "word": "松树",
+     "py": "sōng",
+     "art": "pine"
+    },
+    {
+     "ch": "荷",
+     "word": "荷花",
+     "py": "hé",
+     "art": "lotus"
+    },
+    {
+     "ch": "菊",
+     "word": "菊花",
+     "py": "jú",
+     "art": "chrysanthemum"
+    },
+    {
+     "ch": "莲",
+     "word": "莲花",
+     "py": "lián",
+     "art": "lotus"
+    },
+    {
+     "ch": "杏",
+     "word": "杏花",
+     "py": "xìng",
+     "art": "apricot"
+    },
+    {
+     "ch": "稻",
+     "word": "稻子",
+     "py": "dào",
+     "art": "rice"
+    },
+    {
+     "ch": "苗",
+     "word": "禾苗",
+     "py": "miáo",
+     "art": "seedling"
+    },
+    {
+     "ch": "楼",
+     "word": "高楼",
+     "py": "lóu",
+     "art": "tower"
+    },
+    {
+     "ch": "城",
+     "word": "城门",
+     "py": "chéng",
+     "art": "citywall"
+    },
+    {
+     "ch": "村",
+     "word": "村子",
+     "py": "cūn",
+     "art": "thatchhut"
+    },
+    {
+     "ch": "院",
+     "word": "院子",
+     "py": "yuàn",
+     "art": null
+    },
+    {
+     "ch": "塘",
+     "word": "池塘",
+     "py": "táng",
+     "art": "pond"
+    },
+    {
+     "ch": "溪",
+     "word": "小溪",
+     "py": "xī",
+     "art": "stream"
+    },
+    {
+     "ch": "泉",
+     "word": "泉水",
+     "py": "quán",
+     "art": null
+    },
+    {
+     "ch": "洞",
+     "word": "山洞",
+     "py": "dòng",
+     "art": "cave"
+    },
+    {
+     "ch": "井",
+     "word": "水井",
+     "py": "jǐng",
+     "art": "well"
+    },
+    {
+     "ch": "钟",
+     "word": "时钟",
+     "py": "zhōng",
+     "art": "clock"
+    },
+    {
+     "ch": "鼓",
+     "word": "大鼓",
+     "py": "gǔ",
+     "art": "drum"
+    },
+    {
+     "ch": "琴",
+     "word": "古琴",
+     "py": "qín",
+     "art": "qin"
+    },
+    {
+     "ch": "伞",
+     "word": "雨伞",
+     "py": "sǎn",
+     "art": "umbrella"
+    },
+    {
+     "ch": "衣",
+     "word": "衣服",
+     "py": "yī",
+     "art": "coat"
+    },
+    {
+     "ch": "鞋",
+     "word": "鞋子",
+     "py": "xié",
+     "art": "shoe"
+    },
+    {
+     "ch": "窗",
+     "word": "窗户",
+     "py": "chuāng",
+     "art": "window"
+    },
+    {
+     "ch": "屋",
+     "word": "小屋",
+     "py": "wū",
+     "art": "house"
+    },
+    {
+     "ch": "影",
+     "word": "影子",
+     "py": "yǐng",
+     "art": "shadow"
+    },
+    {
+     "ch": "烟",
+     "word": "炊烟",
+     "py": "yān",
+     "art": "smoke"
+    },
+    {
+     "ch": "柴",
+     "word": "柴火",
+     "py": "chái",
+     "art": "firewood"
+    },
+    {
+     "ch": "珠",
+     "word": "珍珠",
+     "py": "zhū",
+     "art": "pearl"
+    },
+    {
+     "ch": "宝",
+     "word": "宝贝",
+     "py": "bǎo",
+     "art": null
+    },
+    {
+     "ch": "钱",
+     "word": "铜钱",
+     "py": "qián",
+     "art": "coin"
+    },
+    {
+     "ch": "角",
+     "word": "牛角",
+     "py": "jiǎo",
+     "art": null
+    },
+    {
+     "ch": "枝",
+     "word": "树枝",
+     "py": "zhī",
+     "art": null
+    },
+    {
+     "ch": "根",
+     "word": "树根",
+     "py": "gēn",
+     "art": null
+    },
+    {
+     "ch": "朵",
+     "word": "花朵",
+     "py": "duǒ",
+     "art": "flowers"
+    },
+    {
+     "ch": "桌",
+     "word": "桌子",
+     "py": "zhuō",
+     "art": "table"
+    },
+    {
+     "ch": "力",
+     "word": "用力",
+     "py": "lì",
+     "art": null
+    },
+    {
+     "ch": "王",
+     "word": "大王",
+     "py": "wáng",
+     "art": null
+    },
+    {
+     "ch": "乡",
+     "word": "家乡",
+     "py": "xiāng",
+     "art": null
+    },
+    {
+     "ch": "国",
+     "word": "中国",
+     "py": "guó",
+     "art": "chinamap"
+    },
+    {
+     "ch": "静",
+     "word": "安静",
+     "py": "jìng",
+     "art": null
+    },
+    {
+     "ch": "清",
+     "word": "清水",
+     "py": "qīng",
+     "art": null
+    },
+    {
+     "ch": "亮",
+     "word": "月亮",
+     "py": "liàng",
+     "art": null
+    },
+    {
+     "ch": "轻",
+     "word": "轻轻",
+     "py": "qīng",
+     "art": null
+    },
+    {
+     "ch": "慢",
+     "word": "慢慢",
+     "py": "màn",
+     "art": null
+    },
+    {
+     "ch": "快",
+     "word": "快乐",
+     "py": "kuài",
+     "art": null
+    },
+    {
+     "ch": "美",
+     "word": "美丽",
+     "py": "měi",
+     "art": null
+    },
+    {
+     "ch": "真",
+     "word": "真好",
+     "py": "zhēn",
+     "art": null
+    },
+    {
+     "ch": "安",
+     "word": "平安",
+     "py": "ān",
+     "art": null
+    },
+    {
+     "ch": "间",
+     "word": "中间",
+     "py": "jiān",
+     "art": null
+    },
+    {
+     "ch": "样",
+     "word": "一样",
+     "py": "yàng",
+     "art": null
+    },
+    {
+     "ch": "像",
+     "word": "好像",
+     "py": "xiàng",
+     "art": null
+    },
+    {
+     "ch": "变",
+     "word": "变成",
+     "py": "biàn",
+     "art": null
+    },
+    {
+     "ch": "道",
+     "word": "知道",
+     "py": "dào",
+     "art": null
+    },
+    {
+     "ch": "知",
+     "word": "知道",
+     "py": "zhī",
+     "art": null
+    },
+    {
+     "ch": "文",
+     "word": "文字",
+     "py": "wén",
+     "art": null
+    },
+    {
+     "ch": "事",
+     "word": "故事",
+     "py": "shì",
+     "art": null
+    },
+    {
+     "ch": "故",
+     "word": "故事",
+     "py": "gù",
+     "art": null
+    }
+   ]
+  },
+  {
+   "name": "常用的小字",
+   "cards": [
+    {
+     "ch": "好",
+     "word": "你好",
+     "py": "hǎo",
+     "art": null
+    },
+    {
+     "ch": "的",
+     "word": "我的",
+     "py": "de",
+     "art": null
+    },
+    {
+     "ch": "是",
+     "word": "是不是",
+     "py": "shì",
+     "art": null
+    },
+    {
+     "ch": "了",
+     "word": "好了",
+     "py": "le",
+     "art": null
+    },
+    {
+     "ch": "不",
+     "word": "不好",
+     "py": "bù",
+     "art": null
+    },
+    {
+     "ch": "在",
+     "word": "在家",
+     "py": "zài",
+     "art": null
+    },
+    {
+     "ch": "有",
+     "word": "有人",
+     "py": "yǒu",
+     "art": null
+    },
+    {
+     "ch": "和",
+     "word": "你和我",
+     "py": "hé",
+     "art": null
+    },
+    {
+     "ch": "也",
+     "word": "也是",
+     "py": "yě",
+     "art": null
+    },
+    {
+     "ch": "都",
+     "word": "都是",
+     "py": "dōu",
+     "art": null
+    },
+    {
+     "ch": "就",
+     "word": "就是",
+     "py": "jiù",
+     "art": null
+    },
+    {
+     "ch": "很",
+     "word": "很好",
+     "py": "hěn",
+     "art": null
+    },
+    {
+     "ch": "又",
+     "word": "又来",
+     "py": "yòu",
+     "art": null
+    },
+    {
+     "ch": "还",
+     "word": "还有",
+     "py": "hái",
+     "art": null
+    },
+    {
+     "ch": "这",
+     "word": "这里",
+     "py": "zhè",
+     "art": null
+    },
+    {
+     "ch": "那",
+     "word": "那里",
+     "py": "nà",
+     "art": null
+    },
+    {
+     "ch": "哪",
+     "word": "哪里",
+     "py": "nǎ",
+     "art": null
+    },
+    {
+     "ch": "什",
+     "word": "什么",
+     "py": "shén",
+     "art": null
+    },
+    {
+     "ch": "么",
+     "word": "什么",
+     "py": "me",
+     "art": null
+    },
+    {
+     "ch": "吗",
+     "word": "好吗",
+     "py": "ma",
+     "art": null
+    },
+    {
+     "ch": "呢",
+     "word": "你呢",
+     "py": "ne",
+     "art": null
+    },
+    {
+     "ch": "吧",
+     "word": "好吧",
+     "py": "ba",
+     "art": null
+    },
+    {
+     "ch": "呀",
+     "word": "好呀",
+     "py": "ya",
+     "art": null
+    },
+    {
+     "ch": "着",
+     "word": "看着",
+     "py": "zhe",
+     "art": null
+    },
+    {
+     "ch": "以",
+     "word": "可以",
+     "py": "yǐ",
+     "art": null
+    },
+    {
+     "ch": "可",
+     "word": "可以",
+     "py": "kě",
+     "art": null
+    },
+    {
+     "ch": "到",
+     "word": "看到",
+     "py": "dào",
+     "art": null
+    },
+    {
+     "ch": "从",
+     "word": "从前",
+     "py": "cóng",
+     "art": null
+    },
+    {
+     "ch": "能",
+     "word": "能干",
+     "py": "néng",
+     "art": null
+    },
+    {
+     "ch": "会",
+     "word": "我会",
+     "py": "huì",
+     "art": null
+    },
+    {
+     "ch": "没",
+     "word": "没有",
+     "py": "méi",
+     "art": null
+    },
+    {
+     "ch": "们",
+     "word": "我们",
+     "py": "men",
+     "art": null
+    },
+    {
+     "ch": "它",
+     "word": "它们",
+     "py": "tā",
+     "art": null
+    },
+    {
+     "ch": "个",
+     "word": "一个",
+     "py": "gè",
+     "art": null
+    },
+    {
+     "ch": "最",
+     "word": "最好",
+     "py": "zuì",
+     "art": null
+    },
+    {
+     "ch": "再",
+     "word": "再见",
+     "py": "zài",
+     "art": null
+    },
+    {
+     "ch": "只",
+     "word": "只有",
+     "py": "zhǐ",
+     "art": null
+    },
+    {
+     "ch": "对",
+     "word": "对不对",
+     "py": "duì",
+     "art": null
+    },
+    {
+     "ch": "要",
+     "word": "想要",
+     "py": "yào",
+     "art": null
+    },
+    {
+     "ch": "点",
+     "word": "一点",
+     "py": "diǎn",
+     "art": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1209 @@
+{
+ "id": "story-gehongyuzhuqingting",
+ "module": "story",
+ "title": "葛洪与竹蜻蜓",
+ "group": "科学和发明",
+ "season": "春",
+ "cover": {
+  "art": "bamboocopter",
+  "bg": "#e0efe0"
+ },
+ "links": [
+  "story-mozizuomuyuan",
+  "story-kongmingdeng",
+  "story-lubanzaoju"
+ ],
+ "titleLine": [
+  "旁白",
+  "葛洪与竹蜻蜓",
+  {
+   "tts": "舸洪与竹蜻蜓"
+  }
+ ],
+ "stamp": "竹蜻蜓",
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "bamboocopter",
+      "x": 800,
+      "y": 640,
+      "s": 1.1,
+      "id": "zq",
+      "hidden": true
+     },
+     {
+      "art": "bamboogrove",
+      "x": 1130,
+      "y": 620,
+      "s": 0.9,
+      "id": "zl"
+     },
+     {
+      "art": "kid",
+      "x": 470,
+      "y": 650,
+      "s": 1,
+      "id": "kid"
+     },
+     {
+      "char": "tuantuan",
+      "x": 660,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一根小竹棍，顶着一片薄薄的翅膀。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "两手一搓，一松手，呼——飞起来啦！",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "move",
+        "dx": 0,
+        "dy": -320
+       },
+       {
+        "id": "zq",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "哇，竹蜻蜓飞得好高！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "kid",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "很早以前，中国的小朋友就玩它。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "move",
+        "dx": 0,
+        "dy": 320
+       },
+       {
+        "id": "zl",
+        "act": "swing"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zq",
+     "line": [
+      "旁白",
+      "竹蜻蜓转呀转。",
+      {
+       "py": "zhú qīng tíng zhuàn ya zhuàn"
+      }
+     ],
+     "do": [
+      {
+       "id": "zq",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "zl",
+     "line": [
+      "旁白",
+      "竹子可以做玩具。"
+     ],
+     "do": [
+      {
+       "id": "zl",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也想飞！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "firewood",
+      "x": 420,
+      "y": 650,
+      "s": 1,
+      "id": "chai",
+      "hidden": true
+     },
+     {
+      "art": "student",
+      "x": 680,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#5a7a5a",
+      "id": "gh",
+      "hidden": true
+     },
+     {
+      "art": "paper",
+      "x": 900,
+      "y": 650,
+      "s": 0.9,
+      "id": "pp",
+      "hidden": true
+     },
+     {
+      "art": "brush",
+      "x": 1010,
+      "y": 650,
+      "s": 0.9,
+      "id": "br",
+      "hidden": true
+     },
+     {
+      "art": "oillamp",
+      "x": 1150,
+      "y": 640,
+      "s": 1,
+      "id": "lamp",
+      "hidden": true
+     },
+     {
+      "art": "thatchhut",
+      "x": 1350,
+      "y": 610,
+      "s": 0.7,
+      "arg": false,
+      "id": "hut"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 180,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1480,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一千七百年前，有个人叫葛洪。",
+     {
+      "do": [
+       {
+        "id": "gh",
+        "act": "show"
+       },
+       {
+        "id": "gh",
+        "act": "wave"
+       }
+      ],
+      "py": "yì qiān qī bǎi nián qián yǒu gè rén jiào gě hóng",
+      "tts": "一千七百年前，有个人叫舸洪。"
+     }
+    ],
+    [
+     "旁白",
+     "他家里穷，就上山砍柴，换纸和笔。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "chai",
+        "act": "show"
+       },
+       {
+        "id": "pp",
+        "act": "show"
+       },
+       {
+        "id": "br",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "到了夜里，他点着灯抄书、读书。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lamp",
+        "act": "show"
+       },
+       {
+        "id": "lamp",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "葛洪好爱学习呀！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       },
+       {
+        "id": "pp",
+        "act": "show"
+       },
+       {
+        "id": "br",
+        "act": "show"
+       }
+      ],
+      "py": "gě hóng hào ài xué xí ya",
+      "tts": "舸洪好爱学习呀！"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "chai",
+     "line": [
+      "旁白",
+      "砍来的柴。"
+     ],
+     "do": [
+      {
+       "id": "chai",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "lamp",
+     "line": [
+      "旁白",
+      "小油灯，亮亮的。"
+     ],
+     "do": [
+      {
+       "id": "lamp",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "gh",
+     "line": [
+      "旁白",
+      "葛洪在读书。",
+      {
+       "py": "gě hóng zài dú shū",
+       "tts": "舸洪在读书。"
+      }
+     ],
+     "do": [
+      {
+       "id": "gh",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 620,
+      "y": 650,
+      "s": 1.15,
+      "arg": "#5a7a5a",
+      "id": "gh"
+     },
+     {
+      "art": "book",
+      "x": 860,
+      "y": 640,
+      "s": 1.2,
+      "id": "bk",
+      "hidden": true
+     },
+     {
+      "art": "slips",
+      "x": 380,
+      "y": 650,
+      "s": 0.9,
+      "id": "sl"
+     },
+     {
+      "art": "bamboocopter",
+      "x": 1100,
+      "y": 560,
+      "s": 0.9,
+      "id": "zq",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 180,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1380,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "长大以后，他写了一本书，叫《抱朴子》。",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "show"
+       },
+       {
+        "id": "gh",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "书里说到一种会飞的车，叫“飞车”。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bk",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "书上说，用枣树心的木头来做它。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "sl",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "还要用牛皮绳，让叶片转起来。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "show"
+       },
+       {
+        "id": "zq",
+        "act": "spin"
+       }
+      ],
+      "py": "hái yào yòng niú pí shéng ràng yè piàn zhuàn qǐ lái"
+     }
+    ],
+    [
+     "旁白",
+     "书里想象，坐着它能飞得很高。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "show"
+       },
+       {
+        "id": "zq",
+        "act": "move",
+        "dx": 0,
+        "dy": -220
+       },
+       {
+        "id": "zq",
+        "act": "spin"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bk",
+     "line": [
+      "旁白",
+      "《抱朴子》是一本古书。"
+     ],
+     "do": [
+      {
+       "id": "bk",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "gh",
+     "line": [
+      "旁白",
+      "葛洪把想法写下来。",
+      {
+       "py": "gě hóng bǎ xiǎng fǎ xiě xià lái",
+       "tts": "舸洪把想法写下来。"
+      }
+     ],
+     "do": [
+      {
+       "id": "gh",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "bamboocopter",
+      "x": 760,
+      "y": 520,
+      "s": 1.2,
+      "id": "zq"
+     },
+     {
+      "art": "man",
+      "x": 460,
+      "y": 650,
+      "s": 1.05,
+      "arg": "#5a7a5a",
+      "id": "gh"
+     },
+     {
+      "char": "turtle",
+      "x": 1230,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 230,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "很多人认为，飞车和竹蜻蜓的道理很像。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       },
+       {
+        "id": "zq",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "转起来，就能往上飞。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "spin"
+       },
+       {
+        "id": "zq",
+        "act": "move",
+        "dx": 0,
+        "dy": -200
+       }
+      ],
+      "py": "zhuàn qǐ lái jiù néng wǎng shàng fēi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "书里可没有说，竹蜻蜓是葛洪发明的。",
+     "树",
+     {
+      "do": [
+       {
+        "id": "gh",
+        "act": "nod"
+       }
+      ],
+      "py": "shū lǐ kě méi yǒu shuō zhú qīng tíng shì gě hóng fā míng de",
+      "tts": "书里可没有说，竹蜻蜓是舸洪发明的。"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "今天的直升机，头顶的大叶片也在转呢。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "spin"
+       }
+      ],
+      "py": "jīn tiān de zhí shēng jī tóu dǐng de dà yè piàn yě zài zhuàn ne"
+     }
+    ],
+    [
+     "圆圆",
+     "小玩具里，藏着大本领！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       },
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zq",
+     "line": [
+      "旁白",
+      "呼，又飞起来啦！"
+     ],
+     "do": [
+      {
+       "id": "zq",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我们也来做一个吧。"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "多看多想，玩也能长知识。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "转一转，点一点！",
+    {
+     "py": "zhuàn yī zhuàn diǎn yì diǎn"
+    }
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "bamboocopter",
+      "x": 600,
+      "y": 640,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "bamboogrove",
+      "x": 1000,
+      "y": 620,
+      "s": 0.9,
+      "id": "b"
+     },
+     {
+      "art": "kite",
+      "x": 1280,
+      "y": 330,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "dragonfly",
+      "x": 350,
+      "y": 330,
+      "s": 1,
+      "arg": "#d9382c",
+      "id": "d",
+      "anim": "float"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "竹蜻蜓转呀转！",
+      {
+       "py": "zhú qīng tíng zhuàn ya zhuàn"
+      }
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "spin"
+      },
+      {
+       "id": "a",
+       "act": "move",
+       "dx": 0,
+       "dy": -80
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "绿绿的竹子。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "风筝飞得高。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "真的蜻蜓。"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "move",
+       "dx": 150
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "飞呀！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "竹蜻蜓怎么玩？排一排！"
+    ],
+    "cards": [
+     {
+      "art": "bamboocopter",
+      "line": [
+       "旁白",
+       "两只手夹住小竹棍。"
+      ]
+     },
+     {
+      "art": "notes",
+      "line": [
+       "旁白",
+       "手掌一搓，呼的一声。"
+      ]
+     },
+     {
+      "art": "cloud",
+      "line": [
+       "旁白",
+       "松开手，它飞向天上。"
+      ]
+     }
+    ],
+    "done": [
+     "团团",
+     "飞起来啦！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "哪个转一转就能飞起来？",
+       {
+        "py": "nǎ ge zhuàn yī zhuàn jiù néng fēi qǐ lái"
+       }
+      ],
+      "opts": [
+       {
+        "art": "bamboocopter",
+        "label": "竹蜻蜓",
+        "ok": true
+       },
+       {
+        "art": "drum",
+        "label": "鼓"
+       },
+       {
+        "art": "millstone",
+        "label": "石磨"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是竹蜻蜓。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "葛洪写的书叫什么？",
+      {
+       "py": "gě hóng xiě de shū jiào shén me",
+       "tts": "舸洪写的书叫什么？"
+      }
+     ],
+     "opts": [
+      {
+       "text": "抱朴子",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "西游记"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "叫《抱朴子》。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "葛洪小时候怎么换纸笔？",
+      {
+       "py": "gě hóng xiǎo shí hòu zěn me huàn zhǐ bǐ",
+       "tts": "舸洪小时候怎么换纸笔？"
+      }
+     ],
+     "opts": [
+      {
+       "text": "砍柴去换",
+       "ok": true
+      },
+      {
+       "text": "天上掉下来"
+      },
+      {
+       "text": "钓鱼去换"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "他砍柴换来纸和笔。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "书里的“飞车”，用什么木头做？"
+     ],
+     "opts": [
+      {
+       "text": "枣树心的木头",
+       "ok": true
+      },
+      {
+       "text": "石头"
+      },
+      {
+       "text": "铁块"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "书里说，用枣心木。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "竹蜻蜓要怎样，才能往上飞？"
+     ],
+     "opts": [
+      {
+       "text": "快快地转",
+       "ok": true
+      },
+      {
+       "text": "静静地放着"
+      },
+      {
+       "text": "埋进土里"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "转起来，才能飞。",
+      {
+       "py": "zhuàn qǐ lái cái néng fēi"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "竹蜻蜓为什么能飞起来？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "bamboocopter",
+      "x": 700,
+      "y": 560,
+      "s": 1.5,
+      "id": "zq"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1000,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1280,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "它的两片小翅膀，是斜斜的。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "一转起来，翅膀就把空气往下推。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "spin"
+       }
+      ],
+      "py": "yī zhuàn qǐ lái chì bǎng jiù bǎ kōng qì wǎng xià tuī"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "空气也把它往上托，它就飞起来啦。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "move",
+        "dx": 0,
+        "dy": -200
+       },
+       {
+        "id": "zq",
+        "act": "spin"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么竹蜻蜓飞一会儿就落下来？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "bamboocopter",
+      "x": 700,
+      "y": 560,
+      "s": 1.5,
+      "id": "zq"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1000,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "turtle",
+      "x": 1280,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "转得快的时候，往上托的力气大。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "spin"
+       },
+       {
+        "id": "zq",
+        "act": "move",
+        "dx": 0,
+        "dy": -180
+       }
+      ],
+      "py": "zhuàn de kuài de shí hòu wǎng shàng tuō de lì qì dà"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "空气会拖住它，它越转越慢。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "kōng qì huì tuō zhù tā tā yuè zhuàn yuè màn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "托的力气比它的重量小了，它就落下来。",
+     {
+      "do": [
+       {
+        "id": "zq",
+        "act": "move",
+        "dx": 0,
+        "dy": 180
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "直升机有发动机一直带着转，所以能飞很久。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ],
+      "py": "zhí shēng jī yǒu fā dòng jī yì zhí dài zhe zhuàn suǒ yǐ néng fēi hěn jiǔ"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们和大人一起做竹蜻蜓！"
+  ],
+  "text": "剪一条长约16厘米、宽约3厘米的硬纸片；吸管一头压扁，用胶带把纸片中间牢牢粘在上面。大人把左右两片纸朝相反方向轻轻扭斜一点。双手夹住吸管一搓再松开；如果往下掉，就换个方向搓。",
+  "safety": "剪纸和固定由大人帮忙；到空地上玩，不朝人的脸和眼睛放飞；不用尖硬的竹签。"
+ }
+}

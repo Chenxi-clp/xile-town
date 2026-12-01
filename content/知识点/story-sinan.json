@@ -1,0 +1,953 @@
+{
+ "id": "story-sinan",
+ "title": "司南",
+ "season": "秋",
+ "cover": {
+  "art": "sinan",
+  "bg": "#e8e2d0"
+ },
+ "links": [
+  "story-shenkuoyumengxibitan",
+  "story-zhougongceying"
+ ],
+ "titleLine": [
+  "旁白",
+  "司南",
+  {
+   "py": "sī nán"
+  }
+ ],
+ "stamp": "司南",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "mountain",
+      "x": 500,
+      "y": 640,
+      "s": 1.3,
+      "id": "mt"
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "tv",
+      "arg": "#8a5a3a"
+     },
+     {
+      "art": "horse",
+      "x": 1250,
+      "y": 650,
+      "s": 0.9,
+      "id": "hs"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久很久以前，有些人要走很远很远的路。",
+     {
+      "do": [
+       {
+        "id": "tv",
+        "act": "walk",
+        "dx": 100
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "山很多，路很长，走着走着，就分不清东南西北了。",
+     {
+      "do": [
+       {
+        "id": "tv",
+        "act": "swing"
+       }
+      ],
+      "py": "shān hěn duō lù hěn cháng zǒu zhe zǒu zhe jiù fēn bù qīng dōng nán xī běi le"
+     }
+    ],
+    [
+     "旁白",
+     "他们想：要是有个东西，能告诉我们方向就好了。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tv",
+        "act": "nod"
+       }
+      ],
+      "py": "tā men xiǎng yào shì yǒu gè dōng xī néng gào sù wǒ men fāng xiàng jiù hǎo le"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tv",
+     "line": [
+      "旁白",
+      "赶路的人，迷路啦。"
+     ],
+     "do": [
+      {
+       "id": "tv",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "hs",
+     "line": [
+      "旁白",
+      "马儿也累了。"
+     ],
+     "do": [
+      {
+       "id": "hs",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我们往哪边走呀？"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "stone",
+      "x": 500,
+      "y": 640,
+      "s": 1,
+      "id": "st"
+     },
+     {
+      "art": "man",
+      "x": 1000,
+      "y": 650,
+      "s": 1,
+      "id": "pm",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "sinan",
+      "x": 800,
+      "y": 600,
+      "s": 1,
+      "id": "pl",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "后来，人们发现了一种神奇的石头，叫磁石。",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "glow"
+       }
+      ],
+      "py": "hòu lái rén men fā xiàn le yī zhǒng shén qí de shí tou jiào cí shí"
+     }
+    ],
+    [
+     "旁白",
+     "它能吸住铁，还能指着南北。",
+     {
+      "do": [
+       {
+        "id": "st",
+        "act": "bounce"
+       }
+      ],
+      "py": "tā néng xī zhù tiě hái néng zhǐ zhe nán běi"
+     }
+    ],
+    [
+     "旁白",
+     "人们把磁石，磨成了一把小勺。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "pl",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "st",
+     "line": [
+      "旁白",
+      "磁石，是一种神奇的石头。",
+      {
+       "py": "cí shí shì yī zhǒng shén qí de shí tou"
+      }
+     ],
+     "do": [
+      {
+       "id": "st",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "pm",
+     "line": [
+      "旁白",
+      "有人在磨石头。"
+     ],
+     "do": [
+      {
+       "id": "pm",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "石头也会指路？",
+      {
+       "py": "shí tou yě huì zhǐ lù"
+      }
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "plate",
+      "x": 800,
+      "y": 620,
+      "s": 1.5,
+      "id": "pl"
+     },
+     {
+      "art": "sinan",
+      "x": 800,
+      "y": 570,
+      "s": 1.2,
+      "id": "cp",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 1250,
+      "y": 650,
+      "s": 1,
+      "id": "pm",
+      "arg": "#3d6fa5"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "把小勺，放在光滑的铜盘上。",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "轻轻一拨，勺子转呀转。",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "停下来的时候，勺子的把，总是指着南。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "glow"
+       }
+      ],
+      "py": "tíng xià lái de shí hòu sháo zi de bǎ zǒng shì zhǐ zhe nán"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cp",
+     "line": [
+      "旁白",
+      "这就是司南。",
+      {
+       "py": "zhè jiù shì sī nán"
+      }
+     ],
+     "do": [
+      {
+       "id": "cp",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "pl",
+     "line": [
+      "旁白",
+      "铜盘，光溜溜的。"
+     ],
+     "do": [
+      {
+       "id": "pl",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "真的每次都指南！",
+      {
+       "py": "zhēn de měi cì dōu zhǐ nán"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "turtle"
+     },
+     {
+      "art": "sinan",
+      "x": 500,
+      "y": 610,
+      "s": 1.2,
+      "id": "cp"
+     },
+     {
+      "art": "boat",
+      "x": 1150,
+      "y": 640,
+      "s": 1,
+      "id": "bt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这就是最早的指南针，叫司南。",
+     {
+      "do": [
+       {
+        "id": "cp",
+        "act": "spin"
+       }
+      ],
+      "py": "zhè jiù shì zuì zǎo de zhǐ nán zhēn jiào sī nán"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "《韩非子》和《论衡》里，都写到了它。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "hán fēi zǐ hé lùn héng lǐ dōu xiě dào le tā"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "后来，人们把它改得更好，船也靠它找方向。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bt",
+        "act": "swing"
+       }
+      ],
+      "py": "hòu lái rén men bǎ tā gǎi de gèng hǎo chuán yě kào tā zhǎo fāng xiàng"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "cp",
+     "line": [
+      "乌龟爷爷",
+      "指南针，指着南北。",
+      {
+       "py": "zhǐ nán zhēn zhǐ zhe nán běi"
+      }
+     ],
+     "do": [
+      {
+       "id": "cp",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "bt",
+     "line": [
+      "旁白",
+      "船也靠它认方向。"
+     ],
+     "do": [
+      {
+       "id": "bt",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "你知道，哪边是南吗？"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "司南、铜盘，点一点！",
+    {
+     "py": "sī nán tóng pán diǎn yì diǎn"
+    }
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "sinan",
+      "x": 500,
+      "y": 610,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "plate",
+      "x": 850,
+      "y": 640,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "horse",
+      "x": 1200,
+      "y": 650,
+      "s": 0.9,
+      "id": "c"
+     },
+     {
+      "art": "boat",
+      "x": 1450,
+      "y": 640,
+      "s": 0.9,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "小勺转呀转。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "spin"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "光滑的铜盘。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "赶路的马。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "小船也靠它找方向。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "司南的勺把，停下来指着哪里？",
+       {
+        "py": "sī nán de sháo bǎ tíng xià lái zhǐ zhe nǎ lǐ"
+       }
+      ],
+      "opts": [
+       {
+        "text": "南边",
+        "ok": true
+       },
+       {
+        "text": "天上"
+       },
+       {
+        "text": "地下"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "指着南边。",
+       {
+        "py": "zhǐ zhe nán biān"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "司南是用什么石头做的？",
+       {
+        "py": "sī nán shì yòng shén me shí tou zuò de"
+       }
+      ],
+      "opts": [
+       {
+        "text": "磁石",
+        "ok": true
+       },
+       {
+        "text": "玉石"
+       },
+       {
+        "text": "冰"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "磁石，能吸铁、能指方向。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "司南是怎么用的？排一排！",
+     {
+      "py": "sī nán shì zěn me yòng de pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "stone",
+      "line": [
+       "旁白",
+       "找到磁石，磨成小勺。"
+      ]
+     },
+     {
+      "art": "plate",
+      "line": [
+       "旁白",
+       "把小勺，放在光滑的盘子上。"
+      ]
+     },
+     {
+      "art": "sinan",
+      "line": [
+       "旁白",
+       "勺子转，停下来指着南。",
+       {
+        "py": "sháo zi zhuǎn tíng xià lái zhǐ zhe nán"
+       }
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "司南真神奇！",
+     {
+      "py": "sī nán zhēn shén qí"
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "司南的名字，是什么意思？",
+      {
+       "py": "sī nán de míng zì shì shén me yì si"
+      }
+     ],
+     "opts": [
+      {
+       "text": "指南的东西",
+       "ok": true
+      },
+      {
+       "text": "南边的山"
+      },
+      {
+       "text": "一种米"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "“司”是掌管，“南”是南方，司南就是指南的东西。",
+      {
+       "py": "sī shì zhǎng guǎn nán shì nán fāng sī nán jiù shì zhǐ nán de dōng xī"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "最早写到司南的书，有哪一本？",
+      {
+       "py": "zuì zǎo xiě dào sī nán de shū yǒu nǎ yī běn"
+      }
+     ],
+     "opts": [
+      {
+       "text": "韩非子",
+       "ok": true
+      },
+      {
+       "text": "西游记"
+      },
+      {
+       "text": "三字经"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《韩非子》里就写到了司南。",
+      {
+       "py": "hán fēi zǐ lǐ jiù xiě dào le sī nán"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "后来，指南针传到了哪里？",
+      {
+       "py": "hòu lái zhǐ nán zhēn chuán dào le nǎ lǐ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "很多国家，船上也用",
+       "ok": true
+      },
+      {
+       "text": "只有一个村子"
+      },
+      {
+       "text": "没人用"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "后来传到了世界很多地方，帮船出海找方向。",
+      {
+       "py": "hòu lái chuán dào le shì jiè hěn duō dì fāng bāng chuán chū hǎi zhǎo fāng xiàng"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么磁石总是指着南北？",
+    {
+     "py": "wèi shén me cí shí zǒng shì zhǐ zhe nán běi"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "sinan",
+      "x": 800,
+      "y": 610,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "大地像一块大大的磁铁。",
+     {
+      "py": "dà dì xiàng yī kuài dà dà de cí tiě"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "小磁石被大地的磁力拉着，一头指南，一头指北。",
+     {
+      "py": "xiǎo cí shí bèi dà dì de cí lì lā zhe yī tóu zhǐ nán yī tóu zhǐ běi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以不管怎么转，它停下来，总是同一个方向。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么要放在光滑的盘子上？",
+    {
+     "py": "wèi shén me yào fàng zài guāng huá de pán zi shàng"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "sinan",
+      "x": 800,
+      "y": 610,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "盘子越光滑，勺子底下的摩擦越小。"
+    ],
+    [
+     "乌龟爷爷",
+     "摩擦小，勺子就能自由地转。",
+     {
+      "py": "mó cā xiǎo sháo zi jiù néng zì yóu de zhuǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "转到磁力拉着它的方向，才会停下来。",
+     {
+      "py": "zhuǎn dào cí lì lā zhe tā de fāng xiàng cái huì tíng xià lái"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "后来，人们改成了磁针，又轻又灵，就是今天的指南针。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来玩一个找方向的游戏！"
+  ],
+  "text": "白天和孩子一起看太阳：早上太阳在东边，中午在南边，傍晚在西边。再用手机里的指南针，或者一个玩具指南针，站在院子里，一起找出“南”在哪边。",
+  "safety": "不要直视太阳；不让孩子把磁石、小磁铁放进嘴里；在院子里玩要看着孩子。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

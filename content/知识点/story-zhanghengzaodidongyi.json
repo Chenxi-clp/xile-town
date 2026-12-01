@@ -1,0 +1,1181 @@
+{
+ "id": "story-zhanghengzaodidongyi",
+ "title": "张衡造地动仪",
+ "season": "夏",
+ "cover": {
+  "art": "seismograph",
+  "bg": "#e8e2d0"
+ },
+ "links": [
+  "story-zhanghengshuxingxing",
+  "story-cailunzaozhi"
+ ],
+ "titleLine": [
+  "旁白",
+  "张衡造地动仪",
+  {
+   "py": "zhāng héng zào dì dòng yí"
+  }
+ ],
+ "stamp": "地动仪",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "zh",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "hill",
+      "x": 420,
+      "y": 640,
+      "s": 1,
+      "id": "hl"
+     },
+     {
+      "art": "house",
+      "x": 1250,
+      "y": 610,
+      "s": 0.9,
+      "id": "hs"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，有位大科学家，叫张衡。",
+     {
+      "do": [
+       {
+        "id": "zh",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu wèi dà kē xué jiā jiào zhāng héng"
+     }
+    ],
+    [
+     "旁白",
+     "有一年，地震了，房子晃，地在抖。",
+     {
+      "do": [
+       {
+        "id": "hs",
+        "act": "shake"
+       }
+      ],
+      "py": "yǒu yī nián dì zhèn le fáng zi huǎng dì zài dǒu"
+     }
+    ],
+    [
+     "旁白",
+     "张衡想：能不能做个东西，知道哪里地震了？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zh",
+        "act": "nod"
+       }
+      ],
+      "py": "zhāng héng xiǎng néng bù néng zuò gè dōng xī zhī dào nǎ lǐ dì zhèn le"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "zh",
+     "line": [
+      "旁白",
+      "这位是张衡，爱想办法。",
+      {
+       "py": "zhè wèi shì zhāng héng ài xiǎng bàn fǎ"
+      }
+     ],
+     "do": [
+      {
+       "id": "zh",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "hs",
+     "line": [
+      "旁白",
+      "房子，晃啊晃。"
+     ],
+     "do": [
+      {
+       "id": "hs",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "地在抖，好吓人！",
+      {
+       "py": "dì zài dǒu hǎo xià rén"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "shiver"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "seismograph",
+      "x": 800,
+      "y": 640,
+      "s": 1.5,
+      "id": "sm",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 1180,
+      "y": 650,
+      "s": 1,
+      "id": "zh",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "dragon",
+      "x": 420,
+      "y": 640,
+      "s": 0.6,
+      "id": "dr",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "张衡做出了一个大铜器，叫地动仪。",
+     {
+      "do": [
+       {
+        "id": "sm",
+        "act": "show"
+       }
+      ],
+      "py": "zhāng héng zuò chū le yí gè dà tóng qì jiào dì dòng yí"
+     }
+    ],
+    [
+     "旁白",
+     "它像一个大酒樽，外面有八条龙。",
+     {
+      "do": [
+       {
+        "id": "dr",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "每条龙的嘴里，都含着一颗小铜球。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sm",
+        "act": "glow"
+       }
+      ],
+      "py": "měi tiáo lóng de zuǐ lǐ dōu hán zhe yī kē xiǎo tóng qiú"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sm",
+     "line": [
+      "旁白",
+      "这就是地动仪。",
+      {
+       "py": "zhè jiù shì dì dòng yí"
+      }
+     ],
+     "do": [
+      {
+       "id": "sm",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "zh",
+     "line": [
+      "旁白",
+      "张衡，亲手做的。",
+      {
+       "py": "zhāng héng qīn shǒu zuò de"
+      }
+     ],
+     "do": [
+      {
+       "id": "zh",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "八条龙，朝着八个方向！",
+      {
+       "py": "bā tiáo lóng cháo zhe bā gè fāng xiàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "seismograph",
+      "x": 800,
+      "y": 640,
+      "s": 1.5,
+      "id": "sm"
+     },
+     {
+      "art": "dragon",
+      "x": 470,
+      "y": 640,
+      "s": 0.6,
+      "id": "dr"
+     },
+     {
+      "art": "man",
+      "x": 1200,
+      "y": 650,
+      "s": 1,
+      "id": "zh",
+      "arg": "#3d6fa5"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "art": "bronzeball",
+      "x": 420,
+      "y": 400,
+      "s": 1.0,
+      "id": "bb",
+      "hidden": true
+     },
+     {
+      "art": "toad",
+      "x": 900,
+      "y": 650,
+      "s": 1.0,
+      "id": "td"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "哪个方向地震了，那边的龙，就张开嘴。",
+     {
+      "do": [
+       {
+        "id": "dr",
+        "act": "bounce"
+       }
+      ],
+      "py": "nǎ ge fāng xiàng dì zhèn le nà biān de lóng jiù zhāng kāi zuǐ"
+     }
+    ],
+    [
+     "旁白",
+     "铜球掉下来，当啷一声，掉进下面的铜蛤蟆嘴里。",
+     {
+      "do": [
+       {
+        "id": "sm",
+        "act": "shake"
+       },
+       {
+        "id": "bb",
+        "act": "show"
+       },
+       {
+        "id": "bb",
+        "act": "fall"
+       }
+      ],
+      "py": "tóng qiú diào xià lái dāng lāng yī shēng diào jìn xià miàn de tóng há ma zuǐ lǐ"
+     }
+    ],
+    [
+     "旁白",
+     "大家一听，就知道，是哪个方向在地震。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "zh",
+        "act": "nod"
+       }
+      ],
+      "py": "dà jiā yī tīng jiù zhī dào shì nǎ ge fāng xiàng zài dì zhèn"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dr",
+     "line": [
+      "旁白",
+      "龙一张嘴，铜球就掉下来。"
+     ],
+     "do": [
+      {
+       "id": "dr",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "sm",
+     "line": [
+      "旁白",
+      "当啷！",
+      {
+       "py": "dāng lāng"
+      }
+     ],
+     "do": [
+      {
+       "id": "sm",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "当啷一声，我听到啦！",
+      {
+       "py": "dāng lāng yī shēng wǒ tīng dào la"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "td",
+     "line": [
+      "旁白",
+      "铜蛤蟆，张着嘴等球。"
+     ],
+     "do": [
+      {
+       "id": "td",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "seismograph",
+      "x": 700,
+      "y": 640,
+      "s": 1.3,
+      "id": "sm"
+     },
+     {
+      "art": "man",
+      "x": 1100,
+      "y": 650,
+      "s": 1,
+      "id": "zh",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "man",
+      "x": 1300,
+      "y": 650,
+      "s": 1,
+      "id": "ms",
+      "arg": "#7a2f2f"
+     },
+     {
+      "art": "hill",
+      "x": 400,
+      "y": 640,
+      "s": 1.2,
+      "id": "hl"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "有一天，地动仪的一条龙，吐出了铜球。",
+     {
+      "do": [
+       {
+        "id": "sm",
+        "act": "glow"
+       }
+      ],
+      "py": "yǒu yī tiān dì dòng yí de yī tiáo lóng tǔ chū le tóng qiú"
+     }
+    ],
+    [
+     "旁白",
+     "可是，京城里的人，一点也没觉得晃。",
+     {
+      "do": [
+       {
+        "id": "ms",
+        "act": "swing"
+       }
+      ],
+      "py": "kě shì jīng chéng lǐ de rén yì diǎn yě méi jué de huǎng"
+     }
+    ],
+    [
+     "旁白",
+     "几天以后，远处的陇西，派人来报信：那里地震了！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ms",
+        "act": "walk",
+        "dx": -150
+       }
+      ],
+      "py": "jǐ tiān yǐ hòu yuǎn chù de lǒng xī pài rén lái bào xìn nà lǐ dì zhèn le"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ms",
+     "line": [
+      "旁白",
+      "骑马送信的人，说陇西地震了。",
+      {
+       "py": "qí mǎ sòng xìn de rén shuō lǒng xī dì zhèn le"
+      }
+     ],
+     "do": [
+      {
+       "id": "ms",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "sm",
+     "line": [
+      "旁白",
+      "地动仪，真的很准。",
+      {
+       "py": "dì dòng yí zhēn de hěn zhǔn"
+      }
+     ],
+     "do": [
+      {
+       "id": "sm",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "hl",
+     "line": [
+      "旁白",
+      "远远的山那边，就是陇西。",
+      {
+       "py": "yuǎn yuǎn de shān nà biān jiù shì lǒng xī"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "seismograph",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "sm"
+     },
+     {
+      "char": "turtle",
+      "x": 1150,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "大家这才服气，都夸张衡了不起。",
+     {
+      "do": [
+       {
+        "id": "sm",
+        "act": "glow"
+       }
+      ],
+      "py": "dà jiā zhè cái fú qì dōu kuā zhāng héng liǎo bù qǐ"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "小时候爱看星星的张衡，长大了做出了地动仪。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "xiǎo shí hòu ài kàn xīng xīng de zhāng héng zhǎng dà le zuò chū le dì dòng yí"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "爱看、爱想、爱动手，就能做出大本事。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sm",
+     "line": [
+      "旁白",
+      "地动仪，两千年前就有啦。",
+      {
+       "py": "dì dòng yí liǎng qiān nián qián jiù yǒu la"
+      }
+     ],
+     "do": [
+      {
+       "id": "sm",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "你还记得，爱数星星的张衡吗？",
+      {
+       "py": "nǐ hái jì de ài shǔ xīng xīng de zhāng héng ma"
+      }
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我也要多想多问！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "地动仪和龙，点一点！",
+    {
+     "py": "dì dòng yí hé lóng diǎn yì diǎn"
+    }
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "seismograph",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "a"
+     },
+     {
+      "art": "dragon",
+      "x": 380,
+      "y": 640,
+      "s": 0.6,
+      "id": "b"
+     },
+     {
+      "art": "house",
+      "x": 1250,
+      "y": 610,
+      "s": 0.9,
+      "id": "c"
+     },
+     {
+      "art": "hill",
+      "x": 1480,
+      "y": 640,
+      "s": 0.8,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "大大的地动仪。",
+      {
+       "py": "dà dà de dì dòng yí"
+      }
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "龙，张着嘴！",
+      {
+       "py": "lóng zhāng zhe zuǐ"
+      }
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "房子晃一晃。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "圆圆",
+      "远处的小山。",
+      {
+       "py": "yuǎn chù de xiǎo shān"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "地动仪是怎么报信的？排一排！",
+     {
+      "py": "dì dòng yí shì zěn me bào xìn de pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "house",
+      "line": [
+       "旁白",
+       "地震了，房子晃起来。",
+       {
+        "py": "dì zhèn le fáng zi huǎng qǐ lái"
+       }
+      ]
+     },
+     {
+      "art": "dragon",
+      "line": [
+       "旁白",
+       "龙张开嘴，铜球掉下来。"
+      ]
+     },
+     {
+      "art": "seismograph",
+      "line": [
+       "旁白",
+       "当啷一声，大家知道了。",
+       {
+        "py": "dāng lāng yī shēng dà jiā zhī dào le"
+       }
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "地动仪真厉害！",
+     {
+      "py": "dì dòng yí zhēn lì hài"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "地动仪外面，有几条龙？",
+       {
+        "py": "dì dòng yí wài miàn yǒu jǐ tiáo lóng"
+       }
+      ],
+      "opts": [
+       {
+        "text": "八条",
+        "ok": true
+       },
+       {
+        "text": "两条"
+       },
+       {
+        "text": "十条"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "八条，朝着八个方向。",
+       {
+        "py": "bā tiáo cháo zhe bā gè fāng xiàng"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "地震的时候，哪个东西会报信？",
+       {
+        "py": "dì zhèn de shí hòu nǎ ge dōng xī huì bào xìn"
+       }
+      ],
+      "opts": [
+       {
+        "art": "seismograph",
+        "ok": true
+       },
+       {
+        "art": "kite"
+       },
+       {
+        "art": "bell"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是地动仪。",
+       {
+        "py": "shì dì dòng yí"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "地动仪是谁造的？",
+      {
+       "py": "dì dòng yí shì shuí zào de"
+      }
+     ],
+     "opts": [
+      {
+       "text": "张衡",
+       "ok": true
+      },
+      {
+       "text": "蔡伦"
+      },
+      {
+       "text": "曹冲"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是张衡。蔡伦造的是纸。",
+      {
+       "py": "shì zhāng héng cài lún zào de shì zhǐ"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "地动仪测到了哪里的地震？",
+      {
+       "py": "dì dòng yí cè dào le nǎ lǐ de dì zhèn"
+      }
+     ],
+     "opts": [
+      {
+       "text": "陇西",
+       "ok": true
+      },
+      {
+       "text": "江西"
+      },
+      {
+       "text": "四川"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "是陇西，在很远的西边。",
+      {
+       "py": "shì lǒng xī zài hěn yuǎn de xī biān"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "张衡是哪个朝代的人？",
+      {
+       "py": "zhāng héng shì nǎ ge cháo dài de rén"
+      }
+     ],
+     "opts": [
+      {
+       "text": "东汉",
+       "ok": true
+      },
+      {
+       "text": "唐朝"
+      },
+      {
+       "text": "清朝"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "东汉，距今快两千年啦。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "故事记在哪本书里？"
+     ],
+     "opts": [
+      {
+       "text": "后汉书",
+       "ok": true
+      },
+      {
+       "text": "三字经"
+      },
+      {
+       "text": "西游记"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "《后汉书》，里面有张衡的传记。",
+      {
+       "py": "hòu hàn shū lǐ miàn yǒu zhāng héng de zhuàn jì"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "地动仪怎么知道地震了？",
+    {
+     "py": "dì dòng yí zěn me zhī dào dì zhèn le"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "seismograph",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "地震的时候，地会抖。",
+     {
+      "py": "dì zhèn de shí hòu dì huì dǒu"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "地动仪里面，立着一根重重的铜柱子。",
+     {
+      "py": "dì dòng yí lǐ miàn lì zhe yī gēn zhòng zhòng de tóng zhù zi"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "地一抖，柱子就倒向一边，推动龙张开嘴。",
+     {
+      "py": "dì yī dǒu zhù zi jiù dǎo xiàng yī biān tuī dòng lóng zhāng kāi zuǐ"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么只有一条龙会张嘴？",
+    {
+     "py": "wèi shén me zhǐ yǒu yī tiáo lóng huì zhāng zuǐ"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "seismograph",
+      "x": 800,
+      "y": 640,
+      "s": 1.4,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "地震是从远处传来的震动，有方向。",
+     {
+      "py": "dì zhèn shì cóng yuǎn chù chuán lái de zhèn dòng yǒu fāng xiàng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "里面的柱子又高又重，地一抖，它不容易跟着动，就朝震动传来的方向倒。",
+     {
+      "py": "lǐ miàn de zhù zi yòu gāo yòu zhòng dì yī dǒu tā bù róng yì gēn zhe dòng jiù cháo zhèn dòng chuán lái de fāng xiàng dǎo"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "柱子碰到那一边的机关，那个方向的龙就张嘴，铜球掉下来。"
+    ],
+    [
+     "乌龟爷爷",
+     "现在的地震仪，也是靠“重东西不爱动”这个道理做的。",
+     {
+      "py": "xiàn zài de dì zhèn yí yě shì kào zhòng dōng xī bù ài dòng zhè ge dào lǐ zuò de"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来做个小小的“地动仪”！",
+   {
+    "py": "wǒ men lái zuò gè xiǎo xiǎo de dì dòng yí"
+   }
+  ],
+  "text": "把几块积木在桌上高高叠成一座塔，大人轻轻拍一下桌子，让孩子看积木塔往哪边倒。再换个方向拍，看倒的方向变不变。这就是“重东西不爱动，会倒向一边”。",
+  "safety": "积木选软的、大的；两岁的孩子不要把小积木放进嘴里；拍桌子轻一点，别砸手。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

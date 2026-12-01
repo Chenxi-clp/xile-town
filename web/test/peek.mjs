@@ -1,0 +1,17 @@
+// 打开某个知识点的某一步，等一会儿截图。用法：node test/peek.mjs <id> <步骤序号> <输出.png> [kid=xi] [等待ms=2500] [style=simple|ink]
+import puppeteer from 'puppeteer-core'
+const [id, step = '0', out = '/tmp/peek.png', kid = 'xi', wait = '2500', style = ''] = process.argv.slice(2)
+const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] })
+const p = await b.newPage(); await p.setViewport({ width: 915, height: 412, deviceScaleFactor: 2, isMobile: true, hasTouch: true })
+p.on('pageerror', e => console.log('pageerror', e.message))
+const sleep = ms => new Promise(r => setTimeout(r, ms))
+await p.goto('http://localhost:' + (process.env.PORT || 5179) + '/', { waitUntil: 'networkidle0' }); await sleep(500)
+await p.evaluate(() => window.__xileDebug.noLimit())
+if (style) await p.evaluate(st => window.__xileDebug.style?.(st), style)
+if (process.env.BAND) await p.evaluate((k, b) => window.__xileDebug.band(k, b), kid, process.env.BAND)
+await p.click(kid === 'le' ? '.kid:nth-child(2)' : '.kid:nth-child(1)'); await p.waitForSelector('.town'); await sleep(600)
+await p.evaluate(() => document.querySelector('.surprise button')?.click())
+await p.evaluate(id => window.__xileDebug.item(id), id); await sleep(1500)
+await p.evaluate(k => document.querySelectorAll('#app > .item:last-child .step')[k]?.click(), +step)
+await sleep(+wait)
+await p.screenshot({ path: out }); await b.close()

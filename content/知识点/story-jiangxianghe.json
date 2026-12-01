@@ -1,0 +1,1104 @@
+{
+ "id": "story-jiangxianghe",
+ "title": "将相和",
+ "season": "秋",
+ "cover": {
+  "art": "bi",
+  "bg": "#e3dccb"
+ },
+ "links": [
+  "story-kongrongrangli",
+  "story-caochuanjiejian"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "palace",
+      "x": 1300,
+      "y": 600,
+      "s": 0.8,
+      "id": "pa"
+     },
+     {
+      "art": "oldman",
+      "x": 1000,
+      "y": 650,
+      "s": 1,
+      "id": "qin",
+      "arg": "#5a2a6a"
+     },
+     {
+      "art": "bi",
+      "x": 1000,
+      "y": 480,
+      "s": 0.7,
+      "id": "bi",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 500,
+      "y": 650,
+      "s": 1,
+      "id": "lin",
+      "arg": "#3d6fa5"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，赵国有一块宝玉，叫和氏璧，圆圆的，很美。",
+     {
+      "do": [
+       {
+        "id": "bi",
+        "act": "show"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián zhào guó yǒu yī kuài bǎo yù jiào hé shì bì yuán yuán de hěn měi"
+     }
+    ],
+    [
+     "旁白",
+     "秦王说，想用城，来换这块宝玉。",
+     {
+      "do": [
+       {
+        "id": "qin",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "赵国派了聪明又勇敢的蔺相如，带着宝玉去见秦王。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lin",
+        "act": "walk",
+        "dx": 250
+       }
+      ],
+      "py": "zhào guó pài le cōng míng yòu yǒng gǎn de lìn xiàng rú dài zhe bǎo yù qù jiàn qín wáng"
+     }
+    ],
+    [
+     "圆圆",
+     "宝玉可要拿好呀！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bi",
+     "line": [
+      "旁白",
+      "和氏璧，圆圆的宝玉。",
+      {
+       "py": "hé shì bì yuán yuán de bǎo yù"
+      }
+     ],
+     "do": [
+      {
+       "id": "bi",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "qin",
+     "line": [
+      "旁白",
+      "这位是秦王。"
+     ]
+    },
+    {
+     "id": "lin",
+     "line": [
+      "旁白",
+      "蔺相如，聪明又勇敢。",
+      {
+       "py": "lìn xiàng rú cōng míng yòu yǒng gǎn"
+      }
+     ],
+     "do": [
+      {
+       "id": "lin",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "palace",
+      "x": 1300,
+      "y": 600,
+      "s": 0.8,
+      "id": "pa"
+     },
+     {
+      "art": "oldman",
+      "x": 1050,
+      "y": 650,
+      "s": 1,
+      "id": "qin",
+      "arg": "#5a2a6a"
+     },
+     {
+      "art": "man",
+      "x": 550,
+      "y": 650,
+      "s": 1,
+      "id": "lin",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "bi",
+      "x": 700,
+      "y": 480,
+      "s": 0.6,
+      "id": "bi"
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "秦王拿着宝玉，只顾着看，一个字，也不提换城的事。",
+     {
+      "do": [
+       {
+        "id": "qin",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "蔺相如看出来了，就说：“这玉上，有个小毛病，让我指给您看。”",
+     {
+      "do": [
+       {
+        "id": "lin",
+        "act": "nod"
+       }
+      ],
+      "py": "lìn xiàng rú kàn chū lái le jiù shuō zhè yù shàng yǒu gè xiǎo máo bìng ràng wǒ zhǐ gěi nín kàn"
+     }
+    ],
+    [
+     "旁白",
+     "他把宝玉要了回来，对秦王说：“您要是不讲信用，我就带着宝玉，一起离开。”",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "bi",
+        "act": "move",
+        "dx": -250,
+        "dy": 0
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "蔺相如，真有办法！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "lìn xiàng rú zhēn yǒu bàn fǎ"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bi",
+     "line": [
+      "旁白",
+      "宝玉，回到了蔺相如手里。",
+      {
+       "py": "bǎo yù huí dào le lìn xiàng rú shǒu lǐ"
+      }
+     ],
+     "do": [
+      {
+       "id": "bi",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "qin",
+     "line": [
+      "旁白",
+      "秦王没办法了。"
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "他保护了宝玉！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "palace",
+      "x": 1350,
+      "y": 600,
+      "s": 0.8,
+      "id": "pa"
+     },
+     {
+      "art": "man",
+      "x": 500,
+      "y": 650,
+      "s": 1,
+      "id": "lin",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "lian",
+      "arg": "#7a3a2a"
+     },
+     {
+      "art": "bi",
+      "x": 500,
+      "y": 480,
+      "s": 0.6,
+      "id": "bi",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "后来，蔺相如立了大功，大王让他当了大官，官比廉颇还大。",
+     {
+      "do": [
+       {
+        "id": "bi",
+        "act": "show"
+       },
+       {
+        "id": "lin",
+        "act": "nod"
+       }
+      ],
+      "py": "hòu lái lìn xiàng rú lì le dà gōng dà wáng ràng tā dāng le dà guān guān bǐ lián pō hái dà"
+     }
+    ],
+    [
+     "旁白",
+     "廉颇心里不服气，说：“我打仗立了功，他只会说话！”",
+     {
+      "do": [
+       {
+        "id": "lian",
+        "act": "shake"
+       }
+      ],
+      "py": "lián pō xīn lǐ bù fú qì shuō wǒ dǎ zhàng lì le gōng tā zhǐ huì shuō huà"
+     }
+    ],
+    [
+     "旁白",
+     "蔺相如听说了，总是躲着他，不和他争。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lin",
+        "act": "walk",
+        "dx": -150
+       }
+      ],
+      "py": "lìn xiàng rú tīng shuō le zǒng shì duǒ zhe tā bù hé tā zhēng"
+     }
+    ],
+    [
+     "圆圆",
+     "为什么要躲着呀？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lian",
+     "line": [
+      "旁白",
+      "廉颇是个大将军，很勇敢。",
+      {
+       "py": "lián pō shì gè dà jiàng jūn hěn yǒng gǎn"
+      }
+     ],
+     "do": [
+      {
+       "id": "lian",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "lin",
+     "line": [
+      "旁白",
+      "蔺相如不想争吵。",
+      {
+       "py": "lìn xiàng rú bù xiǎng zhēng chǎo"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "他们要是吵起来就不好了。"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "shiver"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "house",
+      "x": 1250,
+      "y": 610,
+      "s": 1.1,
+      "id": "hs"
+     },
+     {
+      "art": "man",
+      "x": 500,
+      "y": 650,
+      "s": 1,
+      "id": "lin",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "lian",
+      "arg": "#7a3a2a"
+     },
+     {
+      "art": "stick",
+      "x": 860,
+      "y": 570,
+      "s": 0.9,
+      "id": "sti",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "蔺相如说：“秦国不敢打我们，因为有我和廉将军。我们要是吵起来，赵国就危险了。”",
+     {
+      "do": [
+       {
+        "id": "lin",
+        "act": "nod"
+       }
+      ],
+      "py": "lìn xiàng rú shuō qín guó bù gǎn dǎ wǒ men yīn wèi yǒu wǒ hé lián jiàng jūn wǒ men yào shì chǎo qǐ lái zhào guó jiù wēi xiǎn le"
+     }
+    ],
+    [
+     "旁白",
+     "廉颇听了，惭愧极了。他背上几根荆条，就是带刺的细树枝，来到蔺相如家门口请罪。",
+     {
+      "do": [
+       {
+        "id": "sti",
+        "act": "show"
+       },
+       {
+        "id": "lian",
+        "act": "walk",
+        "dx": -250
+       }
+      ],
+      "py": "lián pō tīng le cán kuì jí le tā bēi shàng jǐ gēn jīng tiáo jiù shì dài cì de xì shù zhī lái dào lìn xiàng rú jiā mén kǒu qǐng zuì"
+     }
+    ],
+    [
+     "旁白",
+     "廉颇说：“我错了，请您原谅。”蔺相如赶紧扶起他。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lin",
+        "act": "wave"
+       }
+      ],
+      "py": "lián pō shuō wǒ cuò le qǐng nín yuán liàng lìn xiàng rú gǎn jǐn fú qǐ tā"
+     }
+    ],
+    [
+     "旁白",
+     "两个人，成了最好的朋友，一起保护赵国。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sti",
+     "line": [
+      "旁白",
+      "荆条，是带刺的细树枝。",
+      {
+       "py": "jīng tiáo shì dài cì de xì shù zhī"
+      }
+     ],
+     "do": [
+      {
+       "id": "sti",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "lian",
+     "line": [
+      "旁白",
+      "廉颇认错了。",
+      {
+       "py": "lián pō rèn cuò le"
+      }
+     ],
+     "do": [
+      {
+       "id": "lian",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "lin",
+     "line": [
+      "旁白",
+      "蔺相如原谅了他。",
+      {
+       "py": "lìn xiàng rú yuán liàng le tā"
+      }
+     ],
+     "do": [
+      {
+       "id": "lin",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "man",
+      "x": 650,
+      "y": 650,
+      "s": 1,
+      "id": "lin",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "man",
+      "x": 950,
+      "y": 650,
+      "s": 1,
+      "id": "lian",
+      "arg": "#7a3a2a"
+     },
+     {
+      "char": "tuantuan",
+      "x": 350,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "art": "sun",
+      "x": 800,
+      "y": 140,
+      "s": 1,
+      "id": "sun"
+     },
+     {
+      "char": "turtle",
+      "x": 150,
+      "y": 660,
+      "s": 0.8,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "这个故事，叫做“将相和”。",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "zhè ge gù shì jiào zuò jiàng xiàng hé"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "廉颇主动认错，叫“负荆请罪”。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lian",
+        "act": "bounce"
+       }
+      ],
+      "py": "lián pō zhǔ dòng rèn cuò jiào fù jīng qǐng zuì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "孩子们，做错了事，我们该怎么说呢？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这个故事，就是成语“将相和”的来历。",
+     {
+      "py": "zhè ge gù shi jiù shì chéng yǔ jiàng xiàng hè de lái lì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "意思是将军和丞相，从不和变成和好。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "人们常用它来说人要团结，别吵架，比如吵架后，要和好。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lin",
+     "line": [
+      "旁白",
+      "蔺相如，胸怀宽广。",
+      {
+       "py": "lìn xiàng rú xiōng huái kuān guǎng"
+      }
+     ],
+     "do": [
+      {
+       "id": "lin",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "lian",
+     "line": [
+      "旁白",
+      "廉颇，敢认错的将军。",
+      {
+       "py": "lián pō gǎn rèn cuò de jiàng jūn"
+      }
+     ],
+     "do": [
+      {
+       "id": "lian",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "sun",
+     "line": [
+      "旁白",
+      "太阳照着他们。"
+     ],
+     "do": [
+      {
+       "id": "sun",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "宝玉和小树枝，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "bi",
+      "x": 500,
+      "y": 500,
+      "s": 0.9,
+      "id": "a"
+     },
+     {
+      "art": "stick",
+      "x": 850,
+      "y": 610,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "palace",
+      "x": 1200,
+      "y": 600,
+      "s": 0.8,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "圆圆的宝玉！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "带刺的树枝。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "大大的宫殿。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "廉颇背着荆条，来向蔺相如，做什么？",
+       {
+        "py": "lián pō bēi zhe jīng tiáo lái xiàng lìn xiàng rú zuò shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "认错道歉",
+        "ok": true
+       },
+       {
+        "text": "打架"
+       },
+       {
+        "text": "做游戏"
+       }
+      ],
+      "after": [
+       "旁白",
+       "廉颇是来认错的。",
+       {
+        "py": "lián pō shì lái rèn cuò de"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "蔺相如为什么，总是躲着廉颇？",
+       {
+        "py": "lìn xiàng rú wèi shén me zǒng shì duǒ zhe lián pō"
+       }
+      ],
+      "opts": [
+       {
+        "text": "为了国家平安",
+        "ok": true
+       },
+       {
+        "text": "怕廉颇"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他不想吵架，让赵国不平安。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "两个人，后来怎么样了？"
+      ],
+      "opts": [
+       {
+        "text": "成了好朋友",
+        "ok": true
+       },
+       {
+        "text": "再也不见面"
+       }
+      ],
+      "after": [
+       "旁白",
+       "成了好朋友，一起保护赵国。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "“负荆请罪”是什么意思？",
+       {
+        "py": "fù jīng qǐng zuì shì shén me yì si"
+       }
+      ],
+      "opts": [
+       {
+        "text": "主动认错、道歉",
+        "ok": true
+       },
+       {
+        "text": "背着树枝去玩"
+       },
+       {
+        "text": "去砍柴"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "荆条是带刺的，背着它，表示愿意接受责罚，诚心认错。",
+       {
+        "py": "jīng tiáo shì dài cì de bēi zhe tā biǎo shì yuàn yì jiē shòu zé fá chéng xīn rèn cuò"
+       }
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "这个故事，出自哪部书？"
+      ],
+      "opts": [
+       {
+        "text": "史记",
+        "ok": true
+       },
+       {
+        "text": "论语"
+       },
+       {
+        "text": "西游记"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "《史记》，作者是司马迁。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "“完璧归赵”里的“璧”，是什么？",
+       {
+        "py": "wán bì guī zhào lǐ de bì shì shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "圆圆的玉",
+        "ok": true
+       },
+       {
+        "text": "一把剑"
+       },
+       {
+        "text": "一本书"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "璧是中间有孔的圆形玉器，“完璧归赵”，是把完整的宝玉，送回赵国。",
+       {
+        "py": "bì shì zhōng jiān yǒu kǒng de yuán xíng yù qì wán bì guī zhào shì bǎ wán zhěng de bǎo yù sòng huí zhào guó"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么，做错了事，要说对不起？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "bi",
+      "x": 600,
+      "y": 560,
+      "s": 1,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "说对不起，是告诉别人：我知道错了。"
+    ],
+    [
+     "乌龟爷爷",
+     "别人听了，心里就舒服多了，也就能和好了。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么，蔺相如不跟廉颇吵架？",
+    {
+     "py": "wèi shén me lìn xiàng rú bù gēn lián pō chǎo jià"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "bi",
+      "x": 600,
+      "y": 560,
+      "s": 1,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "蔺相如知道，国家的事，比自己的面子重要。",
+     {
+      "py": "lìn xiàng rú zhī dào guó jiā de shì bǐ zì jǐ de miàn zi zhòng yào"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "两个人和好，才能齐心守护国家。"
+    ],
+    [
+     "乌龟爷爷",
+     "做错事，就勇敢认错；别人认错，就大方原谅。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来练一练，说“对不起”和“没关系”！"
+  ],
+  "text": "用小玩偶演一演：一个小熊不小心碰倒了另一个的积木，该说什么？再换角色，说“没关系”。让孩子体会认错和原谅。不逼孩子道歉，先让他说说自己的感觉。",
+  "safety": "不要真的拿带刺的树枝玩；演戏时用布条、玩具代替，不要打闹。"
+ },
+ "stamp": "将相和",
+ "module": "idiom",
+ "group": "故事",
+ "titleLine": [
+  "旁白",
+  "将相和",
+  {
+   "py": "jiàng xiàng hé"
+  }
+ ]
+}

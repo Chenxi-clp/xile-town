@@ -1,0 +1,3620 @@
+{
+ "id": "shop-jintian",
+ "module": "shop",
+ "title": "今天的小店",
+ "order": 0,
+ "bands": [
+  "sprout",
+  "seedling",
+  "tree"
+ ],
+ "lifeEducation": false,
+ "cover": {
+  "art": "coinjar",
+  "bg": "#f6e1c6"
+ },
+ "titleLine": [
+  "旁白",
+  "今天的小店"
+ ],
+ "links": [
+  "shop-kantian",
+  "shop-sijihuojia"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 520,
+      "y": 650,
+      "s": 1.2,
+      "id": "sh"
+     },
+     {
+      "art": "counter",
+      "x": 1000,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 1000,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "art": "oldwoman",
+      "x": 1250,
+      "y": 660,
+      "arg": "#a07fb0",
+      "id": "nn"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 780,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1400,
+      "y": 660,
+      "id": "tt",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "奶奶说：看看今天小店卖什么！",
+     {
+      "do": [
+       {
+        "id": "nn",
+        "act": "hop"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "今天是什么日子呢？",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "我来帮忙！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "enter",
+        "from": "right"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "nn",
+     "line": [
+      "旁白",
+      "奶奶笑眯眯地理货架。"
+     ],
+     "do": [
+      {
+       "id": "nn",
+       "act": "hop"
+      }
+     ]
+    },
+    {
+     "id": "jar",
+     "line": [
+      "旁白",
+      "卖了东西，钱罐叮当响。"
+     ],
+     "do": [
+      {
+       "id": "jar",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "shop",
+   "pools": {
+    "春": {
+     "intro": [
+      "旁白",
+      "春天到啦，小店进了种子和风筝！"
+     ],
+     "shelf": [
+      {
+       "id": "kite",
+       "art": "kite",
+       "say": [
+        "旁白",
+        "风筝"
+       ]
+      },
+      {
+       "id": "umbrella",
+       "art": "umbrella",
+       "say": [
+        "旁白",
+        "雨伞"
+       ]
+      },
+      {
+       "id": "rainboots",
+       "art": "rainboots",
+       "arg": "#e0a640",
+       "say": [
+        "旁白",
+        "雨靴"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "wind",
+       "want": "kite",
+       "line": [
+        "旁白",
+        "小朋友来了，刮春风啦，想放风筝！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "duck"
+       },
+       "weather": "rain",
+       "want": "umbrella",
+       "line": [
+        "旁白",
+        "春雨沙沙，小鸭子想要什么呢？"
+       ],
+       "thanks": [
+        "旁白",
+        "小鸭子说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "夏": {
+     "intro": [
+      "旁白",
+      "天好热，小店进了冰棍和草帽！"
+     ],
+     "shelf": [
+      {
+       "id": "popsicle",
+       "art": "popsicle",
+       "say": [
+        "旁白",
+        "冰棍"
+       ]
+      },
+      {
+       "id": "strawhat",
+       "art": "strawhat",
+       "say": [
+        "旁白",
+        "草帽"
+       ]
+      },
+      {
+       "id": "beansoup",
+       "art": "beansoup",
+       "say": [
+        "旁白",
+        "绿豆汤"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "puppy"
+       },
+       "weather": "sun",
+       "want": "popsicle",
+       "line": [
+        "旁白",
+        "小狗来了，热得吐舌头，想吃凉凉的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小狗说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "weather": "sun",
+       "want": "strawhat",
+       "line": [
+        "旁白",
+        "王伯伯来了，大太阳晒得睁不开眼。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "秋": {
+     "intro": [
+      "旁白",
+      "秋天到啦，小店进了水果和外套！"
+     ],
+     "shelf": [
+      {
+       "id": "carrot",
+       "art": "carrot",
+       "say": [
+        "旁白",
+        "胡萝卜"
+       ]
+      },
+      {
+       "id": "pear",
+       "art": "pear",
+       "say": [
+        "旁白",
+        "梨"
+       ]
+      },
+      {
+       "id": "chestnut",
+       "art": "chestnut",
+       "say": [
+        "旁白",
+        "栗子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "carrot",
+       "line": [
+        "旁白",
+        "秋天到了，小兔子想吃脆脆的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "pear",
+       "line": [
+        "旁白",
+        "小朋友来了，天干干的，想吃水多的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "冬": {
+     "intro": [
+      "旁白",
+      "天冷啦，小店进了围巾和手套！"
+     ],
+     "shelf": [
+      {
+       "id": "scarf",
+       "art": "scarf",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "围巾"
+       ]
+      },
+      {
+       "id": "mittens",
+       "art": "mittens",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "手套"
+       ]
+      },
+      {
+       "id": "hotwaterbag",
+       "art": "hotwaterbag",
+       "say": [
+        "旁白",
+        "热水袋"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kitten"
+       },
+       "weather": "snow",
+       "want": "scarf",
+       "line": [
+        "旁白",
+        "下雪啦，小猫冷得发抖。"
+       ],
+       "thanks": [
+        "旁白",
+        "小猫说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "weather": "snow",
+       "want": "mittens",
+       "line": [
+        "旁白",
+        "李阿姨来了，手冷冰冰的，想要暖手的。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "春节": {
+     "intro": [
+      "旁白",
+      "快过年啦，小店进了好多年货！"
+     ],
+     "shelf": [
+      {
+       "id": "couplet",
+       "art": "couplet",
+       "say": [
+        "旁白",
+        "春联"
+       ]
+      },
+      {
+       "id": "fu",
+       "art": "fu",
+       "say": [
+        "旁白",
+        "福字"
+       ]
+      },
+      {
+       "id": "lantern",
+       "art": "lantern",
+       "say": [
+        "旁白",
+        "红灯笼"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "couplet",
+       "line": [
+        "旁白",
+        "王伯伯来了，过年要贴春联！"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "fu",
+       "line": [
+        "旁白",
+        "李阿姨来了，想把福字贴在门上。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "元宵": {
+     "intro": [
+      "旁白",
+      "元宵节到啦，小店挂满了灯！"
+     ],
+     "shelf": [
+      {
+       "id": "paperlantern",
+       "art": "paperlantern",
+       "say": [
+        "旁白",
+        "兔子灯"
+       ]
+      },
+      {
+       "id": "lantern",
+       "art": "lantern",
+       "say": [
+        "旁白",
+        "红灯笼"
+       ]
+      },
+      {
+       "id": "peanut",
+       "art": "peanut",
+       "say": [
+        "旁白",
+        "花生"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "paperlantern",
+       "line": [
+        "旁白",
+        "元宵节，小兔子想提个兔子灯。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "lantern",
+       "line": [
+        "旁白",
+        "小朋友来了，想要一盏红灯笼！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "清明": {
+     "intro": [
+      "旁白",
+      "清明时节，小店进了青团、风筝和雨伞！"
+     ],
+     "shelf": [
+      {
+       "id": "kite",
+       "art": "kite",
+       "say": [
+        "旁白",
+        "风筝"
+       ]
+      },
+      {
+       "id": "umbrella",
+       "art": "umbrella",
+       "say": [
+        "旁白",
+        "雨伞"
+       ]
+      },
+      {
+       "id": "qingtuan",
+       "art": "qingtuan",
+       "say": [
+        "旁白",
+        "青团"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "wind",
+       "want": "kite",
+       "line": [
+        "旁白",
+        "小朋友来了，春风吹，想放风筝！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "duck"
+       },
+       "weather": "rain",
+       "want": "umbrella",
+       "line": [
+        "旁白",
+        "清明下小雨，小鸭子想要什么呢？"
+       ],
+       "thanks": [
+        "旁白",
+        "小鸭子说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "端午": {
+     "intro": [
+      "旁白",
+      "端午节到啦，小店进了粽子和香囊！"
+     ],
+     "shelf": [
+      {
+       "id": "sachet",
+       "art": "sachet",
+       "say": [
+        "旁白",
+        "香囊"
+       ]
+      },
+      {
+       "id": "zongzi",
+       "art": "zongzi",
+       "say": [
+        "旁白",
+        "粽子"
+       ]
+      },
+      {
+       "id": "fan",
+       "art": "fan",
+       "say": [
+        "旁白",
+        "扇子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "sachet",
+       "line": [
+        "旁白",
+        "小朋友来了，想要一个香香的香囊。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "zongzi",
+       "line": [
+        "旁白",
+        "张奶奶来了，要包粽子过端午。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "七夕": {
+     "intro": [
+      "旁白",
+      "七夕到啦，小店进了针线和小花！"
+     ],
+     "shelf": [
+      {
+       "id": "needle",
+       "art": "needle",
+       "say": [
+        "旁白",
+        "针线"
+       ]
+      },
+      {
+       "id": "rose",
+       "art": "rose",
+       "say": [
+        "旁白",
+        "月季花"
+       ]
+      },
+      {
+       "id": "candy",
+       "art": "candy",
+       "say": [
+        "旁白",
+        "糖果"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "girl"
+       },
+       "want": "needle",
+       "line": [
+        "旁白",
+        "小姑娘来了，七夕夜，想穿针玩。"
+       ],
+       "thanks": [
+        "旁白",
+        "小姑娘说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "man",
+        "arg": "#5a7fa6"
+       },
+       "want": "rose",
+       "line": [
+        "旁白",
+        "陈叔叔来了，想给妈妈买一朵月季花。"
+       ],
+       "thanks": [
+        "旁白",
+        "陈叔叔说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "中秋": {
+     "intro": [
+      "旁白",
+      "中秋节到啦，小店进了月饼和花灯！"
+     ],
+     "shelf": [
+      {
+       "id": "mooncake",
+       "art": "mooncake",
+       "say": [
+        "旁白",
+        "月饼"
+       ]
+      },
+      {
+       "id": "paperlantern",
+       "art": "paperlantern",
+       "say": [
+        "旁白",
+        "兔子灯"
+       ]
+      },
+      {
+       "id": "persimmon",
+       "art": "persimmon",
+       "say": [
+        "旁白",
+        "柿子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "mooncake",
+       "line": [
+        "旁白",
+        "中秋节，小兔子想要月饼。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "paperlantern",
+       "line": [
+        "旁白",
+        "小朋友来了，想提着灯看月亮！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "重阳": {
+     "intro": [
+      "旁白",
+      "重阳节到啦，小店进了菊花和重阳糕！"
+     ],
+     "shelf": [
+      {
+       "id": "chrysanthemum",
+       "art": "chrysanthemum",
+       "arg": "#e8b830",
+       "say": [
+        "旁白",
+        "菊花"
+       ]
+      },
+      {
+       "id": "cake",
+       "art": "cake",
+       "arg": 5,
+       "say": [
+        "旁白",
+        "重阳糕"
+       ]
+      },
+      {
+       "id": "zhuyu",
+       "art": "zhuyu",
+       "say": [
+        "旁白",
+        "茱萸"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "chrysanthemum",
+       "line": [
+        "旁白",
+        "王伯伯来了，重阳节，想买几枝菊花。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "cake",
+       "line": [
+        "旁白",
+        "张奶奶来了，想要一块重阳糕。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "冬至": {
+     "intro": [
+      "旁白",
+      "冬至到啦，小店进了饺子和汤圆！"
+     ],
+     "shelf": [
+      {
+       "id": "dumpling",
+       "art": "dumpling",
+       "say": [
+        "旁白",
+        "饺子"
+       ]
+      },
+      {
+       "id": "tangyuanball",
+       "art": "tangyuanball",
+       "say": [
+        "旁白",
+        "汤圆"
+       ]
+      },
+      {
+       "id": "scarf",
+       "art": "scarf",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "围巾"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "dumpling",
+       "line": [
+        "旁白",
+        "张奶奶来了，冬至要吃饺子。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "tangyuanball",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃软软的汤圆。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "腊八": {
+     "intro": [
+      "旁白",
+      "腊八到啦，小店进了熬粥的好料！"
+     ],
+     "shelf": [
+      {
+       "id": "jujube",
+       "art": "jujube",
+       "say": [
+        "旁白",
+        "红枣"
+       ]
+      },
+      {
+       "id": "peanut",
+       "art": "peanut",
+       "say": [
+        "旁白",
+        "花生"
+       ]
+      },
+      {
+       "id": "lotusseed",
+       "art": "lotusseed",
+       "say": [
+        "旁白",
+        "莲子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "jujube",
+       "line": [
+        "旁白",
+        "张奶奶来了，熬腊八粥，要红枣。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "peanut",
+       "line": [
+        "旁白",
+        "李阿姨来了，想买点花生。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    }
+   },
+   "done": [
+    "圆圆",
+    "小掌柜，看看今天，就知道卖什么啦！"
+   ]
+  },
+  "seedling": {
+   "t": "shop",
+   "pools": {
+    "春": {
+     "intro": [
+      "旁白",
+      "春天到啦，小店进了种子和风筝！"
+     ],
+     "shelf": [
+      {
+       "id": "kite",
+       "art": "kite",
+       "say": [
+        "旁白",
+        "风筝"
+       ]
+      },
+      {
+       "id": "umbrella",
+       "art": "umbrella",
+       "say": [
+        "旁白",
+        "雨伞"
+       ]
+      },
+      {
+       "id": "seedpack",
+       "art": "seedpack",
+       "say": [
+        "旁白",
+        "种子"
+       ]
+      },
+      {
+       "id": "rainboots",
+       "art": "rainboots",
+       "arg": "#e0a640",
+       "say": [
+        "旁白",
+        "雨靴"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "wind",
+       "want": "kite",
+       "line": [
+        "旁白",
+        "小朋友来了，刮春风啦，想放风筝！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "duck"
+       },
+       "weather": "rain",
+       "want": "umbrella",
+       "line": [
+        "旁白",
+        "春雨沙沙，小鸭子想要什么呢？"
+       ],
+       "thanks": [
+        "旁白",
+        "小鸭子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "seedpack",
+       "line": [
+        "旁白",
+        "李阿姨来了，想在院子里种点小菜。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "夏": {
+     "intro": [
+      "旁白",
+      "天好热，小店进了冰棍和草帽！"
+     ],
+     "shelf": [
+      {
+       "id": "popsicle",
+       "art": "popsicle",
+       "say": [
+        "旁白",
+        "冰棍"
+       ]
+      },
+      {
+       "id": "strawhat",
+       "art": "strawhat",
+       "say": [
+        "旁白",
+        "草帽"
+       ]
+      },
+      {
+       "id": "fan",
+       "art": "fan",
+       "say": [
+        "旁白",
+        "扇子"
+       ]
+      },
+      {
+       "id": "watermelon",
+       "art": "watermelon",
+       "say": [
+        "旁白",
+        "西瓜"
+       ]
+      },
+      {
+       "id": "beansoup",
+       "art": "beansoup",
+       "say": [
+        "旁白",
+        "绿豆汤"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "puppy"
+       },
+       "weather": "sun",
+       "want": "popsicle",
+       "line": [
+        "旁白",
+        "小狗来了，热得吐舌头，想吃凉凉的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小狗说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "weather": "sun",
+       "want": "strawhat",
+       "line": [
+        "旁白",
+        "王伯伯来了，大太阳晒得睁不开眼。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "weather": "sun",
+       "want": "fan",
+       "line": [
+        "旁白",
+        "李阿姨来了，热得冒汗，想扇扇风。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "sun",
+       "want": "watermelon",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃又甜又凉的！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "秋": {
+     "intro": [
+      "旁白",
+      "秋天到啦，小店进了水果和外套！"
+     ],
+     "shelf": [
+      {
+       "id": "carrot",
+       "art": "carrot",
+       "say": [
+        "旁白",
+        "胡萝卜"
+       ]
+      },
+      {
+       "id": "pear",
+       "art": "pear",
+       "say": [
+        "旁白",
+        "梨"
+       ]
+      },
+      {
+       "id": "coat",
+       "art": "coat",
+       "arg": "#c4726a",
+       "say": [
+        "旁白",
+        "外套"
+       ]
+      },
+      {
+       "id": "persimmon",
+       "art": "persimmon",
+       "say": [
+        "旁白",
+        "柿子"
+       ]
+      },
+      {
+       "id": "chestnut",
+       "art": "chestnut",
+       "say": [
+        "旁白",
+        "栗子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "carrot",
+       "line": [
+        "旁白",
+        "秋天到了，小兔子想吃脆脆的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "pear",
+       "line": [
+        "旁白",
+        "小朋友来了，天干干的，想吃水多的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "weather": "wind",
+       "want": "coat",
+       "line": [
+        "旁白",
+        "李阿姨来了，早晚变凉了，想添件衣服。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "persimmon",
+       "line": [
+        "旁白",
+        "王伯伯来了，想买些红红的果子。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "冬": {
+     "intro": [
+      "旁白",
+      "天冷啦，小店进了围巾和手套！"
+     ],
+     "shelf": [
+      {
+       "id": "scarf",
+       "art": "scarf",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "围巾"
+       ]
+      },
+      {
+       "id": "mittens",
+       "art": "mittens",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "手套"
+       ]
+      },
+      {
+       "id": "hotwaterbag",
+       "art": "hotwaterbag",
+       "say": [
+        "旁白",
+        "热水袋"
+       ]
+      },
+      {
+       "id": "navelorange",
+       "art": "navelorange",
+       "say": [
+        "旁白",
+        "脐橙"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kitten"
+       },
+       "weather": "snow",
+       "want": "scarf",
+       "line": [
+        "旁白",
+        "下雪啦，小猫冷得发抖。"
+       ],
+       "thanks": [
+        "旁白",
+        "小猫说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "weather": "snow",
+       "want": "mittens",
+       "line": [
+        "旁白",
+        "李阿姨来了，手冷冰冰的，想要暖手的。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "weather": "snow",
+       "want": "hotwaterbag",
+       "line": [
+        "旁白",
+        "王伯伯来了，天冷，想抱个暖的。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "navelorange",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃甜甜的赣南脐橙。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "春节": {
+     "intro": [
+      "旁白",
+      "快过年啦，小店进了好多年货！"
+     ],
+     "shelf": [
+      {
+       "id": "couplet",
+       "art": "couplet",
+       "say": [
+        "旁白",
+        "春联"
+       ]
+      },
+      {
+       "id": "fu",
+       "art": "fu",
+       "say": [
+        "旁白",
+        "福字"
+       ]
+      },
+      {
+       "id": "candy",
+       "art": "candy",
+       "say": [
+        "旁白",
+        "糖果"
+       ]
+      },
+      {
+       "id": "redenvelope",
+       "art": "redenvelope",
+       "say": [
+        "旁白",
+        "红包"
+       ]
+      },
+      {
+       "id": "lantern",
+       "art": "lantern",
+       "say": [
+        "旁白",
+        "红灯笼"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "couplet",
+       "line": [
+        "旁白",
+        "王伯伯来了，过年要贴春联！"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "fu",
+       "line": [
+        "旁白",
+        "李阿姨来了，想把福字贴在门上。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "candy",
+       "line": [
+        "旁白",
+        "小朋友来了，过年要吃糖果！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "girl"
+       },
+       "want": "redenvelope",
+       "line": [
+        "旁白",
+        "小姑娘来了，想要红红的红包。"
+       ],
+       "thanks": [
+        "旁白",
+        "小姑娘说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "元宵": {
+     "intro": [
+      "旁白",
+      "元宵节到啦，小店挂满了灯！"
+     ],
+     "shelf": [
+      {
+       "id": "paperlantern",
+       "art": "paperlantern",
+       "say": [
+        "旁白",
+        "兔子灯"
+       ]
+      },
+      {
+       "id": "lantern",
+       "art": "lantern",
+       "say": [
+        "旁白",
+        "红灯笼"
+       ]
+      },
+      {
+       "id": "tangyuanball",
+       "art": "tangyuanball",
+       "say": [
+        "旁白",
+        "汤圆"
+       ]
+      },
+      {
+       "id": "peanut",
+       "art": "peanut",
+       "say": [
+        "旁白",
+        "花生"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "paperlantern",
+       "line": [
+        "旁白",
+        "元宵节，小兔子想提个兔子灯。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "lantern",
+       "line": [
+        "旁白",
+        "小朋友来了，想要一盏红灯笼！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "tangyuanball",
+       "line": [
+        "旁白",
+        "张奶奶来了，今晚要煮汤圆。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "清明": {
+     "intro": [
+      "旁白",
+      "清明时节，小店进了青团、风筝和雨伞！"
+     ],
+     "shelf": [
+      {
+       "id": "kite",
+       "art": "kite",
+       "say": [
+        "旁白",
+        "风筝"
+       ]
+      },
+      {
+       "id": "umbrella",
+       "art": "umbrella",
+       "say": [
+        "旁白",
+        "雨伞"
+       ]
+      },
+      {
+       "id": "qingtuan",
+       "art": "qingtuan",
+       "say": [
+        "旁白",
+        "青团"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "wind",
+       "want": "kite",
+       "line": [
+        "旁白",
+        "小朋友来了，春风吹，想放风筝！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "duck"
+       },
+       "weather": "rain",
+       "want": "umbrella",
+       "line": [
+        "旁白",
+        "清明下小雨，小鸭子想要什么呢？"
+       ],
+       "thanks": [
+        "旁白",
+        "小鸭子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "qingtuan",
+       "line": [
+        "旁白",
+        "张奶奶来了，想买青团，绿绿的。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "端午": {
+     "intro": [
+      "旁白",
+      "端午节到啦，小店进了粽子和香囊！"
+     ],
+     "shelf": [
+      {
+       "id": "sachet",
+       "art": "sachet",
+       "say": [
+        "旁白",
+        "香囊"
+       ]
+      },
+      {
+       "id": "zongzi",
+       "art": "zongzi",
+       "say": [
+        "旁白",
+        "粽子"
+       ]
+      },
+      {
+       "id": "mugwort",
+       "art": "mugwort",
+       "say": [
+        "旁白",
+        "艾草"
+       ]
+      },
+      {
+       "id": "fan",
+       "art": "fan",
+       "say": [
+        "旁白",
+        "扇子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "sachet",
+       "line": [
+        "旁白",
+        "小朋友来了，想要一个香香的香囊。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "zongzi",
+       "line": [
+        "旁白",
+        "张奶奶来了，要包粽子过端午。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "mugwort",
+       "line": [
+        "旁白",
+        "李阿姨来了，想在门口挂艾草。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "weather": "sun",
+       "want": "fan",
+       "line": [
+        "旁白",
+        "王伯伯来了，天热了，想要把扇子。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "七夕": {
+     "intro": [
+      "旁白",
+      "七夕到啦，小店进了针线和小花！"
+     ],
+     "shelf": [
+      {
+       "id": "needle",
+       "art": "needle",
+       "say": [
+        "旁白",
+        "针线"
+       ]
+      },
+      {
+       "id": "rose",
+       "art": "rose",
+       "say": [
+        "旁白",
+        "月季花"
+       ]
+      },
+      {
+       "id": "candy",
+       "art": "candy",
+       "say": [
+        "旁白",
+        "糖果"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "girl"
+       },
+       "want": "needle",
+       "line": [
+        "旁白",
+        "小姑娘来了，七夕夜，想穿针玩。"
+       ],
+       "thanks": [
+        "旁白",
+        "小姑娘说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "man",
+        "arg": "#5a7fa6"
+       },
+       "want": "rose",
+       "line": [
+        "旁白",
+        "陈叔叔来了，想给妈妈买一朵月季花。"
+       ],
+       "thanks": [
+        "旁白",
+        "陈叔叔说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "candy",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃甜甜的糖果。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "中秋": {
+     "intro": [
+      "旁白",
+      "中秋节到啦，小店进了月饼和花灯！"
+     ],
+     "shelf": [
+      {
+       "id": "mooncake",
+       "art": "mooncake",
+       "say": [
+        "旁白",
+        "月饼"
+       ]
+      },
+      {
+       "id": "paperlantern",
+       "art": "paperlantern",
+       "say": [
+        "旁白",
+        "兔子灯"
+       ]
+      },
+      {
+       "id": "teapot",
+       "art": "teapot",
+       "say": [
+        "旁白",
+        "茶壶"
+       ]
+      },
+      {
+       "id": "pear",
+       "art": "pear",
+       "say": [
+        "旁白",
+        "梨"
+       ]
+      },
+      {
+       "id": "persimmon",
+       "art": "persimmon",
+       "say": [
+        "旁白",
+        "柿子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "mooncake",
+       "line": [
+        "旁白",
+        "中秋节，小兔子想要月饼。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "paperlantern",
+       "line": [
+        "旁白",
+        "小朋友来了，想提着灯看月亮！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "teapot",
+       "line": [
+        "旁白",
+        "王伯伯来了，赏月要泡一壶茶。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "pear",
+       "line": [
+        "旁白",
+        "张奶奶来了，想买几个梨，切给孩子们吃。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "重阳": {
+     "intro": [
+      "旁白",
+      "重阳节到啦，小店进了菊花和重阳糕！"
+     ],
+     "shelf": [
+      {
+       "id": "chrysanthemum",
+       "art": "chrysanthemum",
+       "arg": "#e8b830",
+       "say": [
+        "旁白",
+        "菊花"
+       ]
+      },
+      {
+       "id": "cake",
+       "art": "cake",
+       "arg": 5,
+       "say": [
+        "旁白",
+        "重阳糕"
+       ]
+      },
+      {
+       "id": "zhuyu",
+       "art": "zhuyu",
+       "say": [
+        "旁白",
+        "茱萸"
+       ]
+      },
+      {
+       "id": "teapot",
+       "art": "teapot",
+       "say": [
+        "旁白",
+        "茶壶"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "chrysanthemum",
+       "line": [
+        "旁白",
+        "王伯伯来了，重阳节，想买几枝菊花。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "cake",
+       "line": [
+        "旁白",
+        "张奶奶来了，想要一块重阳糕。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "zhuyu",
+       "line": [
+        "旁白",
+        "小朋友来了，想给爷爷插茱萸。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "teapot",
+       "line": [
+        "旁白",
+        "李阿姨来了，想泡菊花茶给老人喝。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "冬至": {
+     "intro": [
+      "旁白",
+      "冬至到啦，小店进了饺子和汤圆！"
+     ],
+     "shelf": [
+      {
+       "id": "dumpling",
+       "art": "dumpling",
+       "say": [
+        "旁白",
+        "饺子"
+       ]
+      },
+      {
+       "id": "tangyuanball",
+       "art": "tangyuanball",
+       "say": [
+        "旁白",
+        "汤圆"
+       ]
+      },
+      {
+       "id": "scarf",
+       "art": "scarf",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "围巾"
+       ]
+      },
+      {
+       "id": "hotwaterbag",
+       "art": "hotwaterbag",
+       "say": [
+        "旁白",
+        "热水袋"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "dumpling",
+       "line": [
+        "旁白",
+        "张奶奶来了，冬至要吃饺子。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "tangyuanball",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃软软的汤圆。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kitten"
+       },
+       "weather": "snow",
+       "want": "scarf",
+       "line": [
+        "旁白",
+        "天好冷，小猫想要围巾。"
+       ],
+       "thanks": [
+        "旁白",
+        "小猫说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "hotwaterbag",
+       "line": [
+        "旁白",
+        "王伯伯来了，晚上想暖暖脚。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "腊八": {
+     "intro": [
+      "旁白",
+      "腊八到啦，小店进了熬粥的好料！"
+     ],
+     "shelf": [
+      {
+       "id": "jujube",
+       "art": "jujube",
+       "say": [
+        "旁白",
+        "红枣"
+       ]
+      },
+      {
+       "id": "peanut",
+       "art": "peanut",
+       "say": [
+        "旁白",
+        "花生"
+       ]
+      },
+      {
+       "id": "garlic",
+       "art": "garlic",
+       "say": [
+        "旁白",
+        "腊八蒜"
+       ]
+      },
+      {
+       "id": "redbean",
+       "art": "redbean",
+       "say": [
+        "旁白",
+        "红豆"
+       ]
+      },
+      {
+       "id": "lotusseed",
+       "art": "lotusseed",
+       "say": [
+        "旁白",
+        "莲子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "jujube",
+       "line": [
+        "旁白",
+        "张奶奶来了，熬腊八粥，要红枣。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "peanut",
+       "line": [
+        "旁白",
+        "李阿姨来了，想买点花生。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "garlic",
+       "line": [
+        "旁白",
+        "王伯伯来了，想泡腊八蒜。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "redbean",
+       "line": [
+        "旁白",
+        "小朋友来了，想要红豆，煮粥甜甜的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    }
+   },
+   "done": [
+    "圆圆",
+    "小掌柜，看看今天，就知道卖什么啦！"
+   ]
+  },
+  "tree": {
+   "t": "shop",
+   "pools": {
+    "春": {
+     "intro": [
+      "旁白",
+      "春天到啦，小店进了种子和风筝！"
+     ],
+     "shelf": [
+      {
+       "id": "kite",
+       "art": "kite",
+       "say": [
+        "旁白",
+        "风筝"
+       ]
+      },
+      {
+       "id": "umbrella",
+       "art": "umbrella",
+       "say": [
+        "旁白",
+        "雨伞"
+       ]
+      },
+      {
+       "id": "seedpack",
+       "art": "seedpack",
+       "say": [
+        "旁白",
+        "种子"
+       ]
+      },
+      {
+       "id": "rainboots",
+       "art": "rainboots",
+       "arg": "#e0a640",
+       "say": [
+        "旁白",
+        "雨靴"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "wind",
+       "want": "kite",
+       "line": [
+        "旁白",
+        "小朋友来了，刮春风啦，想放风筝！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "duck"
+       },
+       "weather": "rain",
+       "want": "umbrella",
+       "line": [
+        "旁白",
+        "春雨沙沙，小鸭子想要什么呢？"
+       ],
+       "thanks": [
+        "旁白",
+        "小鸭子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "seedpack",
+       "line": [
+        "旁白",
+        "李阿姨来了，想在院子里种点小菜。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "夏": {
+     "intro": [
+      "旁白",
+      "天好热，小店进了冰棍和草帽！"
+     ],
+     "shelf": [
+      {
+       "id": "popsicle",
+       "art": "popsicle",
+       "say": [
+        "旁白",
+        "冰棍"
+       ]
+      },
+      {
+       "id": "strawhat",
+       "art": "strawhat",
+       "say": [
+        "旁白",
+        "草帽"
+       ]
+      },
+      {
+       "id": "fan",
+       "art": "fan",
+       "say": [
+        "旁白",
+        "扇子"
+       ]
+      },
+      {
+       "id": "watermelon",
+       "art": "watermelon",
+       "say": [
+        "旁白",
+        "西瓜"
+       ]
+      },
+      {
+       "id": "beansoup",
+       "art": "beansoup",
+       "say": [
+        "旁白",
+        "绿豆汤"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "puppy"
+       },
+       "weather": "sun",
+       "want": "popsicle",
+       "line": [
+        "旁白",
+        "小狗来了，热得吐舌头，想吃凉凉的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小狗说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "weather": "sun",
+       "want": "strawhat",
+       "line": [
+        "旁白",
+        "王伯伯来了，大太阳晒得睁不开眼。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "weather": "sun",
+       "want": "fan",
+       "line": [
+        "旁白",
+        "李阿姨来了，热得冒汗，想扇扇风。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "sun",
+       "want": "watermelon",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃又甜又凉的！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "秋": {
+     "intro": [
+      "旁白",
+      "秋天到啦，小店进了水果和外套！"
+     ],
+     "shelf": [
+      {
+       "id": "carrot",
+       "art": "carrot",
+       "say": [
+        "旁白",
+        "胡萝卜"
+       ]
+      },
+      {
+       "id": "pear",
+       "art": "pear",
+       "say": [
+        "旁白",
+        "梨"
+       ]
+      },
+      {
+       "id": "coat",
+       "art": "coat",
+       "arg": "#c4726a",
+       "say": [
+        "旁白",
+        "外套"
+       ]
+      },
+      {
+       "id": "persimmon",
+       "art": "persimmon",
+       "say": [
+        "旁白",
+        "柿子"
+       ]
+      },
+      {
+       "id": "chestnut",
+       "art": "chestnut",
+       "say": [
+        "旁白",
+        "栗子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "carrot",
+       "line": [
+        "旁白",
+        "秋天到了，小兔子想吃脆脆的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "pear",
+       "line": [
+        "旁白",
+        "小朋友来了，天干干的，想吃水多的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "weather": "wind",
+       "want": "coat",
+       "line": [
+        "旁白",
+        "李阿姨来了，早晚变凉了，想添件衣服。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "persimmon",
+       "line": [
+        "旁白",
+        "王伯伯来了，想买些红红的果子。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "冬": {
+     "intro": [
+      "旁白",
+      "天冷啦，小店进了围巾和手套！"
+     ],
+     "shelf": [
+      {
+       "id": "scarf",
+       "art": "scarf",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "围巾"
+       ]
+      },
+      {
+       "id": "mittens",
+       "art": "mittens",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "手套"
+       ]
+      },
+      {
+       "id": "hotwaterbag",
+       "art": "hotwaterbag",
+       "say": [
+        "旁白",
+        "热水袋"
+       ]
+      },
+      {
+       "id": "navelorange",
+       "art": "navelorange",
+       "say": [
+        "旁白",
+        "脐橙"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kitten"
+       },
+       "weather": "snow",
+       "want": "scarf",
+       "line": [
+        "旁白",
+        "下雪啦，小猫冷得发抖。"
+       ],
+       "thanks": [
+        "旁白",
+        "小猫说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "weather": "snow",
+       "want": "mittens",
+       "line": [
+        "旁白",
+        "李阿姨来了，手冷冰冰的，想要暖手的。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "weather": "snow",
+       "want": "hotwaterbag",
+       "line": [
+        "旁白",
+        "王伯伯来了，天冷，想抱个暖的。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "navelorange",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃甜甜的赣南脐橙。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "春节": {
+     "intro": [
+      "旁白",
+      "快过年啦，小店进了好多年货！"
+     ],
+     "shelf": [
+      {
+       "id": "couplet",
+       "art": "couplet",
+       "say": [
+        "旁白",
+        "春联"
+       ]
+      },
+      {
+       "id": "fu",
+       "art": "fu",
+       "say": [
+        "旁白",
+        "福字"
+       ]
+      },
+      {
+       "id": "candy",
+       "art": "candy",
+       "say": [
+        "旁白",
+        "糖果"
+       ]
+      },
+      {
+       "id": "redenvelope",
+       "art": "redenvelope",
+       "say": [
+        "旁白",
+        "红包"
+       ]
+      },
+      {
+       "id": "lantern",
+       "art": "lantern",
+       "say": [
+        "旁白",
+        "红灯笼"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "couplet",
+       "line": [
+        "旁白",
+        "王伯伯来了，过年要贴春联！"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "fu",
+       "line": [
+        "旁白",
+        "李阿姨来了，想把福字贴在门上。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "candy",
+       "line": [
+        "旁白",
+        "小朋友来了，过年要吃糖果！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "girl"
+       },
+       "want": "redenvelope",
+       "line": [
+        "旁白",
+        "小姑娘来了，想要红红的红包。"
+       ],
+       "thanks": [
+        "旁白",
+        "小姑娘说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "元宵": {
+     "intro": [
+      "旁白",
+      "元宵节到啦，小店挂满了灯！"
+     ],
+     "shelf": [
+      {
+       "id": "paperlantern",
+       "art": "paperlantern",
+       "say": [
+        "旁白",
+        "兔子灯"
+       ]
+      },
+      {
+       "id": "lantern",
+       "art": "lantern",
+       "say": [
+        "旁白",
+        "红灯笼"
+       ]
+      },
+      {
+       "id": "tangyuanball",
+       "art": "tangyuanball",
+       "say": [
+        "旁白",
+        "汤圆"
+       ]
+      },
+      {
+       "id": "peanut",
+       "art": "peanut",
+       "say": [
+        "旁白",
+        "花生"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "paperlantern",
+       "line": [
+        "旁白",
+        "元宵节，小兔子想提个兔子灯。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "lantern",
+       "line": [
+        "旁白",
+        "小朋友来了，想要一盏红灯笼！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "tangyuanball",
+       "line": [
+        "旁白",
+        "张奶奶来了，今晚要煮汤圆。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "清明": {
+     "intro": [
+      "旁白",
+      "清明时节，小店进了青团、风筝和雨伞！"
+     ],
+     "shelf": [
+      {
+       "id": "kite",
+       "art": "kite",
+       "say": [
+        "旁白",
+        "风筝"
+       ]
+      },
+      {
+       "id": "umbrella",
+       "art": "umbrella",
+       "say": [
+        "旁白",
+        "雨伞"
+       ]
+      },
+      {
+       "id": "qingtuan",
+       "art": "qingtuan",
+       "say": [
+        "旁白",
+        "青团"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "weather": "wind",
+       "want": "kite",
+       "line": [
+        "旁白",
+        "小朋友来了，春风吹，想放风筝！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "duck"
+       },
+       "weather": "rain",
+       "want": "umbrella",
+       "line": [
+        "旁白",
+        "清明下小雨，小鸭子想要什么呢？"
+       ],
+       "thanks": [
+        "旁白",
+        "小鸭子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "qingtuan",
+       "line": [
+        "旁白",
+        "张奶奶来了，想买青团，绿绿的。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "端午": {
+     "intro": [
+      "旁白",
+      "端午节到啦，小店进了粽子和香囊！"
+     ],
+     "shelf": [
+      {
+       "id": "sachet",
+       "art": "sachet",
+       "say": [
+        "旁白",
+        "香囊"
+       ]
+      },
+      {
+       "id": "zongzi",
+       "art": "zongzi",
+       "say": [
+        "旁白",
+        "粽子"
+       ]
+      },
+      {
+       "id": "mugwort",
+       "art": "mugwort",
+       "say": [
+        "旁白",
+        "艾草"
+       ]
+      },
+      {
+       "id": "fan",
+       "art": "fan",
+       "say": [
+        "旁白",
+        "扇子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "sachet",
+       "line": [
+        "旁白",
+        "小朋友来了，想要一个香香的香囊。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "zongzi",
+       "line": [
+        "旁白",
+        "张奶奶来了，要包粽子过端午。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "mugwort",
+       "line": [
+        "旁白",
+        "李阿姨来了，想在门口挂艾草。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "weather": "sun",
+       "want": "fan",
+       "line": [
+        "旁白",
+        "王伯伯来了，天热了，想要把扇子。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "七夕": {
+     "intro": [
+      "旁白",
+      "七夕到啦，小店进了针线和小花！"
+     ],
+     "shelf": [
+      {
+       "id": "needle",
+       "art": "needle",
+       "say": [
+        "旁白",
+        "针线"
+       ]
+      },
+      {
+       "id": "rose",
+       "art": "rose",
+       "say": [
+        "旁白",
+        "月季花"
+       ]
+      },
+      {
+       "id": "candy",
+       "art": "candy",
+       "say": [
+        "旁白",
+        "糖果"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "girl"
+       },
+       "want": "needle",
+       "line": [
+        "旁白",
+        "小姑娘来了，七夕夜，想穿针玩。"
+       ],
+       "thanks": [
+        "旁白",
+        "小姑娘说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "man",
+        "arg": "#5a7fa6"
+       },
+       "want": "rose",
+       "line": [
+        "旁白",
+        "陈叔叔来了，想给妈妈买一朵月季花。"
+       ],
+       "thanks": [
+        "旁白",
+        "陈叔叔说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "candy",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃甜甜的糖果。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "中秋": {
+     "intro": [
+      "旁白",
+      "中秋节到啦，小店进了月饼和花灯！"
+     ],
+     "shelf": [
+      {
+       "id": "mooncake",
+       "art": "mooncake",
+       "say": [
+        "旁白",
+        "月饼"
+       ]
+      },
+      {
+       "id": "paperlantern",
+       "art": "paperlantern",
+       "say": [
+        "旁白",
+        "兔子灯"
+       ]
+      },
+      {
+       "id": "teapot",
+       "art": "teapot",
+       "say": [
+        "旁白",
+        "茶壶"
+       ]
+      },
+      {
+       "id": "pear",
+       "art": "pear",
+       "say": [
+        "旁白",
+        "梨"
+       ]
+      },
+      {
+       "id": "persimmon",
+       "art": "persimmon",
+       "say": [
+        "旁白",
+        "柿子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "rabbit"
+       },
+       "want": "mooncake",
+       "line": [
+        "旁白",
+        "中秋节，小兔子想要月饼。"
+       ],
+       "thanks": [
+        "旁白",
+        "小兔子说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "paperlantern",
+       "line": [
+        "旁白",
+        "小朋友来了，想提着灯看月亮！"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "teapot",
+       "line": [
+        "旁白",
+        "王伯伯来了，赏月要泡一壶茶。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "pear",
+       "line": [
+        "旁白",
+        "张奶奶来了，想买几个梨，切给孩子们吃。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "重阳": {
+     "intro": [
+      "旁白",
+      "重阳节到啦，小店进了菊花和重阳糕！"
+     ],
+     "shelf": [
+      {
+       "id": "chrysanthemum",
+       "art": "chrysanthemum",
+       "arg": "#e8b830",
+       "say": [
+        "旁白",
+        "菊花"
+       ]
+      },
+      {
+       "id": "cake",
+       "art": "cake",
+       "arg": 5,
+       "say": [
+        "旁白",
+        "重阳糕"
+       ]
+      },
+      {
+       "id": "zhuyu",
+       "art": "zhuyu",
+       "say": [
+        "旁白",
+        "茱萸"
+       ]
+      },
+      {
+       "id": "teapot",
+       "art": "teapot",
+       "say": [
+        "旁白",
+        "茶壶"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "chrysanthemum",
+       "line": [
+        "旁白",
+        "王伯伯来了，重阳节，想买几枝菊花。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "cake",
+       "line": [
+        "旁白",
+        "张奶奶来了，想要一块重阳糕。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "zhuyu",
+       "line": [
+        "旁白",
+        "小朋友来了，想给爷爷插茱萸。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "teapot",
+       "line": [
+        "旁白",
+        "李阿姨来了，想泡菊花茶给老人喝。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "冬至": {
+     "intro": [
+      "旁白",
+      "冬至到啦，小店进了饺子和汤圆！"
+     ],
+     "shelf": [
+      {
+       "id": "dumpling",
+       "art": "dumpling",
+       "say": [
+        "旁白",
+        "饺子"
+       ]
+      },
+      {
+       "id": "tangyuanball",
+       "art": "tangyuanball",
+       "say": [
+        "旁白",
+        "汤圆"
+       ]
+      },
+      {
+       "id": "scarf",
+       "art": "scarf",
+       "arg": "#e0603a",
+       "say": [
+        "旁白",
+        "围巾"
+       ]
+      },
+      {
+       "id": "hotwaterbag",
+       "art": "hotwaterbag",
+       "say": [
+        "旁白",
+        "热水袋"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "dumpling",
+       "line": [
+        "旁白",
+        "张奶奶来了，冬至要吃饺子。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "tangyuanball",
+       "line": [
+        "旁白",
+        "小朋友来了，想吃软软的汤圆。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kitten"
+       },
+       "weather": "snow",
+       "want": "scarf",
+       "line": [
+        "旁白",
+        "天好冷，小猫想要围巾。"
+       ],
+       "thanks": [
+        "旁白",
+        "小猫说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "hotwaterbag",
+       "line": [
+        "旁白",
+        "王伯伯来了，晚上想暖暖脚。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    },
+    "腊八": {
+     "intro": [
+      "旁白",
+      "腊八到啦，小店进了熬粥的好料！"
+     ],
+     "shelf": [
+      {
+       "id": "jujube",
+       "art": "jujube",
+       "say": [
+        "旁白",
+        "红枣"
+       ]
+      },
+      {
+       "id": "peanut",
+       "art": "peanut",
+       "say": [
+        "旁白",
+        "花生"
+       ]
+      },
+      {
+       "id": "garlic",
+       "art": "garlic",
+       "say": [
+        "旁白",
+        "腊八蒜"
+       ]
+      },
+      {
+       "id": "redbean",
+       "art": "redbean",
+       "say": [
+        "旁白",
+        "红豆"
+       ]
+      },
+      {
+       "id": "lotusseed",
+       "art": "lotusseed",
+       "say": [
+        "旁白",
+        "莲子"
+       ]
+      }
+     ],
+     "customers": [
+      {
+       "who": {
+        "art": "oldwoman",
+        "arg": "#a07fb0"
+       },
+       "want": "jujube",
+       "line": [
+        "旁白",
+        "张奶奶来了，熬腊八粥，要红枣。"
+       ],
+       "thanks": [
+        "旁白",
+        "张奶奶说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "woman",
+        "arg": "#c4726a"
+       },
+       "want": "peanut",
+       "line": [
+        "旁白",
+        "李阿姨来了，想买点花生。"
+       ],
+       "thanks": [
+        "旁白",
+        "李阿姨说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "oldman",
+        "arg": "#7a8fa6"
+       },
+       "want": "garlic",
+       "line": [
+        "旁白",
+        "王伯伯来了，想泡腊八蒜。"
+       ],
+       "thanks": [
+        "旁白",
+        "王伯伯说：谢谢！给你一块钱。"
+       ]
+      },
+      {
+       "who": {
+        "art": "kid",
+        "arg": "#e0a640"
+       },
+       "want": "redbean",
+       "line": [
+        "旁白",
+        "小朋友来了，想要红豆，煮粥甜甜的。"
+       ],
+       "thanks": [
+        "旁白",
+        "小朋友说：谢谢！给你一块钱。"
+       ]
+      }
+     ]
+    }
+   },
+   "done": [
+    "圆圆",
+    "小掌柜，看看今天，就知道卖什么啦！"
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "今天，小店要卖什么呢？"
+  ],
+  "text": "出门前，和孩子看看日历和天气，猜一猜今天小店会进什么货：热了卖冰棍，快过年卖春联。路过小店时，让孩子自己指一指想买的东西。",
+  "safety": ""
+ },
+ "stamp": "小掌柜"
+}

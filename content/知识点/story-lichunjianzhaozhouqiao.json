@@ -1,0 +1,947 @@
+{
+ "id": "story-lichunjianzhaozhouqiao",
+ "title": "李春建赵州桥",
+ "season": "春",
+ "cover": {
+  "art": "stonebridge",
+  "bg": "#dde9ee"
+ },
+ "links": [
+  "story-libingxiudujiangyan",
+  "story-zhougongceying"
+ ],
+ "titleLine": [
+  "旁白",
+  "李春建赵州桥",
+  {
+   "py": "lǐ chūn jiàn zhào zhōu qiáo"
+  }
+ ],
+ "stamp": "赵州桥",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "house",
+      "x": 300,
+      "y": 600,
+      "s": 0.8,
+      "id": "hs"
+     },
+     {
+      "art": "boat",
+      "x": 800,
+      "y": 545,
+      "s": 0.8,
+      "id": "bt"
+     },
+     {
+      "art": "man",
+      "x": 1300,
+      "y": 650,
+      "s": 1,
+      "id": "lc",
+      "arg": "#8a5a3a"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.7,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1500,
+      "y": 660,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一千四百多年前，有一条河，河水又宽又深。",
+     {
+      "do": [
+       {
+        "id": "bt",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "河两边的人，想过河，可是没有桥。",
+     {
+      "do": [
+       {
+        "id": "lc",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "有位好工匠，叫李春，他说：我来造一座桥！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lc",
+        "act": "bounce"
+       }
+      ],
+      "py": "yǒu wèi hǎo gōng jiàng jiào lǐ chūn tā shuō wǒ lái zào yī zuò qiáo"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bt",
+     "line": [
+      "旁白",
+      "河里有小船。"
+     ],
+     "do": [
+      {
+       "id": "bt",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "lc",
+     "line": [
+      "旁白",
+      "这位是李春。",
+      {
+       "py": "zhè wèi shì lǐ chūn"
+      }
+     ],
+     "do": [
+      {
+       "id": "lc",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "河好宽，怎么过去呀？",
+      {
+       "py": "hé hǎo kuān zěn me guò qù ya"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "stone",
+      "x": 450,
+      "y": 640,
+      "s": 1.2,
+      "id": "sn"
+     },
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "lc",
+      "arg": "#8a5a3a"
+     },
+     {
+      "art": "man",
+      "x": 1150,
+      "y": 650,
+      "s": 1,
+      "id": "wk",
+      "arg": "#3d6fa5"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 200,
+      "y": 660,
+      "s": 0.7,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1500,
+      "y": 660,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "李春和大家，一块一块，搬来大石头。",
+     {
+      "do": [
+       {
+        "id": "sn",
+        "act": "shake"
+       }
+      ],
+      "py": "lǐ chūn hé dà jiā yī kuài yī kuài bān lái dà shí tou"
+     }
+    ],
+    [
+     "旁白",
+     "石头很重，要一块一块，摆得整整齐齐。",
+     {
+      "do": [
+       {
+        "id": "wk",
+        "act": "bounce"
+       }
+      ],
+      "py": "shí tou hěn zhòng yào yī kuài yī kuài bǎi de zhěng zhěng qí qí"
+     }
+    ],
+    [
+     "旁白",
+     "他们要把桥，造成一个弯弯的拱。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lc",
+        "act": "swing"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sn",
+     "line": [
+      "旁白",
+      "大石头，重重的。",
+      {
+       "py": "dà shí tou zhòng zhòng de"
+      }
+     ],
+     "do": [
+      {
+       "id": "sn",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "wk",
+     "line": [
+      "旁白",
+      "工匠们，一起搬石头。"
+     ],
+     "do": [
+      {
+       "id": "wk",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "lc",
+     "line": [
+      "旁白",
+      "李春，在想怎么摆。",
+      {
+       "py": "lǐ chūn zài xiǎng zěn me bǎi"
+      }
+     ],
+     "do": [
+      {
+       "id": "lc",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "stonebridge",
+      "x": 800,
+      "y": 640,
+      "s": 1.6,
+      "id": "sb",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 420,
+      "y": 650,
+      "s": 1,
+      "id": "lc",
+      "arg": "#8a5a3a"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "桥造好了！大大的一个圆拱，像一道彩虹。",
+     {
+      "do": [
+       {
+        "id": "sb",
+        "act": "show"
+       }
+      ],
+      "py": "qiáo zào hǎo le dà dà de yí gè yuán gǒng xiàng yī dào cǎi hóng"
+     }
+    ],
+    [
+     "旁白",
+     "大拱的两边，各有两个小拱。",
+     {
+      "do": [
+       {
+        "id": "sb",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "河水大的时候，水还能从小拱里流过去。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "hé shuǐ dà de shí hòu shuǐ hái néng cóng xiǎo gǒng lǐ liú guò qù"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sb",
+     "line": [
+      "旁白",
+      "赵州桥，是石头造的。",
+      {
+       "py": "zhào zhōu qiáo shì shí tou zào de"
+      }
+     ],
+     "do": [
+      {
+       "id": "sb",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "lc",
+     "line": [
+      "旁白",
+      "李春，笑着看自己造的桥。",
+      {
+       "py": "lǐ chūn xiào zhe kàn zì jǐ zào de qiáo"
+      }
+     ],
+     "do": [
+      {
+       "id": "lc",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "好像彩虹呀！",
+      {
+       "py": "hǎo xiàng cǎi hóng ya"
+      }
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "stonebridge",
+      "x": 800,
+      "y": 640,
+      "s": 1.6,
+      "id": "sb"
+     },
+     {
+      "art": "cart",
+      "x": 1150,
+      "y": 640,
+      "s": 0.7,
+      "id": "ct"
+     },
+     {
+      "char": "turtle",
+      "x": 450,
+      "y": 660,
+      "s": 0.9,
+      "id": "turtle"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "赵州桥，一千四百多年了，还好好地站着。",
+     {
+      "do": [
+       {
+        "id": "sb",
+        "act": "glow"
+       }
+      ],
+      "py": "zhào zhōu qiáo yī qiān sì bǎi duō nián le hái hǎo hǎo de zhàn zhe"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "车来车往，人来人往，它一直都在。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ct",
+        "act": "walk",
+        "dx": -300
+       }
+      ],
+      "py": "chē lái chē wǎng rén lái rén wǎng tā yì zhí dōu zài"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这么好的桥，是用手一块一块造出来的。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "zhè me hǎo de qiáo shì yòng shǒu yī kuài yī kuài zào chū lái de"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sb",
+     "line": [
+      "乌龟爷爷",
+      "一座老桥，站了一千四百多年。"
+     ],
+     "do": [
+      {
+       "id": "sb",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ct",
+     "line": [
+      "旁白",
+      "车，从桥上走过去。"
+     ],
+     "do": [
+      {
+       "id": "ct",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "一块一块石头，真了不起。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "桥、小船、石头，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "stonebridge",
+      "x": 700,
+      "y": 640,
+      "s": 1.3,
+      "id": "a"
+     },
+     {
+      "art": "boat",
+      "x": 1200,
+      "y": 545,
+      "s": 0.8,
+      "id": "b"
+     },
+     {
+      "art": "stone",
+      "x": 1450,
+      "y": 640,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "man",
+      "x": 300,
+      "y": 650,
+      "s": 1,
+      "id": "e",
+      "arg": "#8a5a3a"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "一座大石桥！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "小船从桥下过。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "一块大石头。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "这是工匠李春。",
+      {
+       "py": "zhè shì gōng jiàng lǐ chūn"
+      }
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "赵州桥是怎么造出来的？排一排！",
+     {
+      "py": "zhào zhōu qiáo shì zěn me zào chū lái de pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "stone",
+      "line": [
+       "旁白",
+       "搬来一块一块的大石头。"
+      ]
+     },
+     {
+      "art": "stonebridge",
+      "line": [
+       "旁白",
+       "把石头摆成一个大拱。"
+      ]
+     },
+     {
+      "art": "cart",
+      "line": [
+       "旁白",
+       "车和人，都能过桥啦。",
+       {
+        "py": "chē hé rén dōu néng guò qiáo la"
+       }
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "赵州桥，真结实！",
+     {
+      "py": "zhào zhōu qiáo zhēn jiē shí"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "赵州桥，是用什么造的？",
+       {
+        "py": "zhào zhōu qiáo shì yòng shén me zào de"
+       }
+      ],
+      "opts": [
+       {
+        "text": "石头",
+        "ok": true
+       },
+       {
+        "text": "木头"
+       },
+       {
+        "text": "纸"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "用石头造的。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "赵州桥是谁造的？",
+      {
+       "py": "zhào zhōu qiáo shì shuí zào de"
+      }
+     ],
+     "opts": [
+      {
+       "text": "李春",
+       "ok": true
+      },
+      {
+       "text": "鲁班"
+      },
+      {
+       "text": "张衡"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "相传是工匠李春。",
+      {
+       "py": "xiāng chuán shì gōng jiàng lǐ chūn"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "赵州桥的大拱旁边，有几个小拱？",
+      {
+       "py": "zhào zhōu qiáo de dà gǒng páng biān yǒu jǐ gè xiǎo gǒng"
+      }
+     ],
+     "opts": [
+      {
+       "text": "一边两个",
+       "ok": true
+      },
+      {
+       "text": "一边一个"
+      },
+      {
+       "text": "没有"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "大拱两边，各有两个小拱。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "赵州桥有多大年纪了？",
+      {
+       "py": "zhào zhōu qiáo yǒu duō dà nián jì le"
+      }
+     ],
+     "opts": [
+      {
+       "text": "一千四百多岁",
+       "ok": true
+      },
+      {
+       "text": "一百岁"
+      },
+      {
+       "text": "十岁"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "一千四百多年了，是很老很老的桥。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "赵州桥在哪条河上？",
+      {
+       "py": "zhào zhōu qiáo zài nǎ tiáo hé shàng"
+      }
+     ],
+     "opts": [
+      {
+       "text": "洨河",
+       "ok": true
+      },
+      {
+       "text": "长江"
+      },
+      {
+       "text": "赣江"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "在河北的洨河上。",
+      {
+       "py": "zài hé běi de xiáo hé shàng"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "弯弯的桥，为什么那么结实？",
+    {
+     "py": "wān wān de qiáo wèi shén me nà me jiē shí"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "stonebridge",
+      "x": 800,
+      "y": 640,
+      "s": 1.5,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1300,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "拱像我们的手臂，弯成一个弧。"
+    ],
+    [
+     "乌龟爷爷",
+     "上面的重量压下来，会顺着拱，分到两边的桥脚上。",
+     {
+      "py": "shàng miàn de zhòng liàng yā xià lái huì shùn zhe gǒng fēn dào liǎng biān de qiáo jiǎo shàng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以弯弯的拱，比平平的桥更能撑住。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "大拱旁边的小拱，有什么用？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "water": 540,
+    "items": [
+     {
+      "art": "stonebridge",
+      "x": 800,
+      "y": 640,
+      "s": 1.5,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1300,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "小拱让桥身变轻，也省下了很多石头。"
+    ],
+    [
+     "乌龟爷爷",
+     "下大雨河水猛涨的时候，水可以从小拱里流过去，桥不容易被冲坏。"
+    ],
+    [
+     "乌龟爷爷",
+     "大拱一个跨过整条河，河中间没有桥墩，船和水都好走。",
+     {
+      "py": "dà gǒng yí gè kuà guò zhěng tiáo hé hé zhōng jiān méi yǒu qiáo dūn chuán hé shuǐ dōu hǎo zǒu"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这样好的设计，是一千四百年前的工匠想出来的。",
+     {
+      "py": "zhè yàng hǎo de shè jì shì yī qiān sì bǎi nián qián de gōng jiàng xiǎng chū lái de"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来搭一座小桥！"
+  ],
+  "text": "用积木或几本硬硬的书当两边的桥脚，上面先搭一块平平的纸板，放一个小玩具，看纸板塌不塌；再把纸板弯成一个拱，放在桥脚上，看能撑住多重的东西。让孩子比一比，哪个更结实。",
+  "safety": "用软积木或纸板，重物别砸到脚和手；两岁的孩子不要把小零件放进嘴里。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

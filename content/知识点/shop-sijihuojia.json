@@ -1,0 +1,1092 @@
+{
+ "id": "shop-sijihuojia",
+ "module": "shop",
+ "title": "一年四季的货架",
+ "order": 4,
+ "bands": [
+  "sprout",
+  "seedling",
+  "tree"
+ ],
+ "lifeEducation": false,
+ "cover": {
+  "art": "watermelon",
+  "bg": "#e3efd9"
+ },
+ "titleLine": [
+  "旁白",
+  "一年四季的货架"
+ ],
+ "links": [
+  "jieqi-lichun",
+  "jieqi-xiazhi",
+  "jieqi-qiufen"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "kite",
+      "x": 1000,
+      "y": 520,
+      "id": "a",
+      "hidden": true
+     },
+     {
+      "art": "seedpack",
+      "x": 1180,
+      "y": 520,
+      "id": "b",
+      "hidden": true
+     },
+     {
+      "art": "tree",
+      "arg": "spring",
+      "x": 160,
+      "y": 600,
+      "s": 0.8,
+      "id": "tr"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "春天到了，小店的货架摆上了风筝和种子。",
+     {
+      "do": [
+       {
+        "id": "a",
+        "act": "show"
+       },
+       {
+        "id": "b",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "风筝，飞上天！种子，种进土里！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "kite"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "圆圆",
+      "风筝，春天放。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "种子袋，春天种。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "watermelon",
+      "x": 1000,
+      "y": 520,
+      "id": "a",
+      "hidden": true
+     },
+     {
+      "art": "fan",
+      "x": 1180,
+      "y": 520,
+      "id": "b",
+      "hidden": true
+     },
+     {
+      "art": "popsicle",
+      "x": 1330,
+      "y": 520,
+      "id": "c",
+      "hidden": true
+     },
+     {
+      "art": "tree",
+      "arg": "summer",
+      "x": 160,
+      "y": 600,
+      "s": 0.8,
+      "id": "tr"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "夏天到了，货架上换成了西瓜、扇子和冰棍。",
+     {
+      "do": [
+       {
+        "id": "a",
+        "act": "show"
+       },
+       {
+        "id": "b",
+        "act": "show"
+       },
+       {
+        "id": "c",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "好热呀，吃西瓜，扇扇子！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "西瓜，甜甜的。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "扇子，扇一扇就凉快。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "sway"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "mooncake",
+      "x": 1000,
+      "y": 520,
+      "id": "a",
+      "hidden": true
+     },
+     {
+      "art": "persimmon",
+      "x": 1180,
+      "y": 520,
+      "id": "b",
+      "hidden": true
+     },
+     {
+      "art": "tree",
+      "arg": "autumn",
+      "x": 160,
+      "y": 600,
+      "s": 0.8,
+      "id": "tr"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "秋天到了，货架上摆出了月饼和柿子。",
+     {
+      "do": [
+       {
+        "id": "a",
+        "act": "show"
+       },
+       {
+        "id": "b",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "月饼圆圆，柿子红红！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "mooncake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "圆圆",
+      "月饼，中秋吃。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "团团",
+      "柿子，红红的。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "snow",
+    "mountains": false,
+    "ground": "floor",
+    "weather": "snow",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "mittens",
+      "x": 1000,
+      "y": 520,
+      "id": "a",
+      "hidden": true
+     },
+     {
+      "art": "fu",
+      "x": 1180,
+      "y": 520,
+      "id": "b",
+      "hidden": true
+     },
+     {
+      "art": "couplet",
+      "arg": "single",
+      "x": 1340,
+      "y": 520,
+      "id": "c",
+      "hidden": true
+     },
+     {
+      "art": "tree",
+      "arg": "winter",
+      "x": 160,
+      "y": 600,
+      "s": 0.8,
+      "id": "tr"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "冬天到了，小店有了棉手套，还有过年的年货。",
+     {
+      "do": [
+       {
+        "id": "a",
+        "act": "show"
+       },
+       {
+        "id": "b",
+        "act": "show"
+       },
+       {
+        "id": "c",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "手套戴上，暖暖的！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "shiver"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "棉手套，冬天戴。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "福字，过年贴。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "sway"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": [
+   {
+    "t": "explore",
+    "intro": [
+     "圆圆",
+     "一年四季，小店卖不一样的东西。点一点！"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "shopshelf",
+       "x": 800,
+       "y": 660,
+       "s": 1.6,
+       "id": "shelf"
+      },
+      {
+       "art": "kite",
+       "x": 420,
+       "y": 560,
+       "id": "a"
+      },
+      {
+       "art": "watermelon",
+       "x": 620,
+       "y": 560,
+       "id": "b"
+      },
+      {
+       "art": "mooncake",
+       "x": 820,
+       "y": 560,
+       "id": "c"
+      },
+      {
+       "art": "mittens",
+       "x": 1020,
+       "y": 560,
+       "id": "d"
+      }
+     ]
+    },
+    "hot": [
+     {
+      "id": "a",
+      "line": [
+       "圆圆",
+       "风筝，春天放。"
+      ]
+     },
+     {
+      "id": "b",
+      "line": [
+       "团团",
+       "西瓜，夏天吃。"
+      ]
+     },
+     {
+      "id": "c",
+      "line": [
+       "圆圆",
+       "月饼，秋天吃。"
+      ]
+     },
+     {
+      "id": "d",
+      "line": [
+       "团团",
+       "手套，冬天戴。"
+      ]
+     }
+    ],
+    "need": 3
+   }
+  ],
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "旁白",
+     "把东西送到对的季节！"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": []
+    },
+    "targets": [
+     {
+      "id": "sp",
+      "art": "tree",
+      "arg": "spring",
+      "x": 300,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "id": "su",
+      "art": "tree",
+      "arg": "summer",
+      "x": 600,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "id": "au",
+      "art": "tree",
+      "arg": "autumn",
+      "x": 900,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "id": "wi",
+      "art": "tree",
+      "arg": "winter",
+      "x": 1200,
+      "y": 610,
+      "s": 0.9
+     }
+    ],
+    "pieces": [
+     {
+      "art": "kite",
+      "to": "sp",
+      "line": [
+       "旁白",
+       "春天放风筝。"
+      ]
+     },
+     {
+      "art": "watermelon",
+      "to": "su",
+      "line": [
+       "旁白",
+       "夏天吃西瓜。"
+      ]
+     },
+     {
+      "art": "mooncake",
+      "to": "au",
+      "line": [
+       "旁白",
+       "秋天吃月饼。"
+      ]
+     },
+     {
+      "art": "mittens",
+      "to": "wi",
+      "line": [
+       "旁白",
+       "冬天戴手套。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "小店的货架，跟着季节变！"
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "drag",
+    "intro": [
+     "旁白",
+     "货架要换季啦！把东西送到对的季节。"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": []
+    },
+    "targets": [
+     {
+      "id": "sp",
+      "art": "tree",
+      "arg": "spring",
+      "x": 300,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "id": "su",
+      "art": "tree",
+      "arg": "summer",
+      "x": 600,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "id": "au",
+      "art": "tree",
+      "arg": "autumn",
+      "x": 900,
+      "y": 610,
+      "s": 0.9
+     },
+     {
+      "id": "wi",
+      "art": "tree",
+      "arg": "winter",
+      "x": 1200,
+      "y": 610,
+      "s": 0.9
+     }
+    ],
+    "pieces": [
+     {
+      "art": "kite",
+      "to": "sp",
+      "line": [
+       "旁白",
+       "春天放风筝。"
+      ]
+     },
+     {
+      "art": "seedpack",
+      "to": "sp",
+      "line": [
+       "旁白",
+       "春天种种子。"
+      ]
+     },
+     {
+      "art": "watermelon",
+      "to": "su",
+      "line": [
+       "旁白",
+       "夏天吃西瓜。"
+      ]
+     },
+     {
+      "art": "fan",
+      "to": "su",
+      "line": [
+       "旁白",
+       "夏天要扇子。"
+      ]
+     },
+     {
+      "art": "mooncake",
+      "to": "au",
+      "line": [
+       "旁白",
+       "秋天吃月饼。"
+      ]
+     },
+     {
+      "art": "persimmon",
+      "to": "au",
+      "line": [
+       "旁白",
+       "秋天有柿子。"
+      ]
+     },
+     {
+      "art": "mittens",
+      "to": "wi",
+      "line": [
+       "旁白",
+       "冬天戴手套。"
+      ]
+     },
+     {
+      "art": "couplet",
+      "to": "wi",
+      "line": [
+       "旁白",
+       "冬天备年货，春联。"
+      ],
+      "arg": "single"
+     }
+    ],
+    "done": [
+     "旁白",
+     "一年四季，小店的货架都摆好了！"
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "旁白",
+     "春夏秋冬，按顺序点一点。"
+    ],
+    "cards": [
+     {
+      "art": "tree",
+      "arg": "spring",
+      "line": [
+       "旁白",
+       "春天"
+      ]
+     },
+     {
+      "art": "tree",
+      "arg": "summer",
+      "line": [
+       "旁白",
+       "夏天"
+      ]
+     },
+     {
+      "art": "tree",
+      "arg": "autumn",
+      "line": [
+       "旁白",
+       "秋天"
+      ]
+     },
+     {
+      "art": "tree",
+      "arg": "winter",
+      "line": [
+       "旁白",
+       "冬天"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么货架上的东西，一年四季不一样？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "kite",
+      "x": 900,
+      "y": 600
+     },
+     {
+      "art": "mittens",
+      "x": 1050,
+      "y": 600
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "因为天气一年四季不一样，要用的东西也不一样。"
+    ],
+    [
+     "乌龟爷爷",
+     "春天放风筝，夏天吃西瓜，秋天吃月饼，冬天戴手套。"
+    ],
+    [
+     "乌龟爷爷",
+     "奶奶就跟着季节，把货架换一换。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "小店怎么知道什么时候该进什么货？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "shopshelf",
+      "x": 1000,
+      "y": 640
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "奶奶看天气，看节日，还记得往年大家爱买什么。"
+    ],
+    [
+     "乌龟爷爷",
+     "快到夏天，就多进西瓜和扇子；快到冬天，就多进手套。"
+    ],
+    [
+     "乌龟爷爷",
+     "这样，邻居来了，总能买到要用的东西。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "夏天，货架上多摆什么好？"
+     ],
+     "opts": [
+      {
+       "art": "watermelon",
+       "label": "西瓜",
+       "ok": true
+      },
+      {
+       "art": "mittens",
+       "label": "棉手套"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "对，夏天热，要吃西瓜。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "看看家里的衣柜，每个季节穿什么？"
+  ],
+  "text": "换季的时候，和孩子一起整理衣柜：这个季节穿什么、收起什么。也可以问问奶奶，小店一年里每个季节最先摆出来的是什么。",
+  "safety": "整理东西时，小件物品别让两岁的孩子放进嘴里。"
+ },
+ "stamp": "四季"
+}

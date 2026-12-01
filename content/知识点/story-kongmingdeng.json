@@ -1,0 +1,1031 @@
+{
+ "id": "story-kongmingdeng",
+ "title": "孔明灯",
+ "season": "秋",
+ "cover": {
+  "art": "skylantern",
+  "bg": "#2a2f4a"
+ },
+ "links": [
+  "story-mozizuomuyuan",
+  "festival-yuanxiao"
+ ],
+ "titleLine": [
+  "旁白",
+  "孔明灯",
+  {
+   "py": "kǒng míng dēng"
+  }
+ ],
+ "stamp": "孔明灯",
+ "story": [
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "man",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "km",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "citywall",
+      "x": 450,
+      "y": 620,
+      "s": 1.2,
+      "id": "cw"
+     },
+     {
+      "art": "skylantern",
+      "x": 1250,
+      "y": 300,
+      "s": 1,
+      "id": "sl",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，有位聪明的人，叫诸葛亮，字孔明。",
+     {
+      "do": [
+       {
+        "id": "km",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu wèi cōng míng de rén jiào zhū gě liàng zì kǒng míng"
+     }
+    ],
+    [
+     "旁白",
+     "传说，有一次，他被敌人围在城里，出不去。",
+     {
+      "do": [
+       {
+        "id": "cw",
+        "act": "shake"
+       }
+      ],
+      "py": "chuán shuō yǒu yī cì tā bèi dí rén wéi zài chéng lǐ chū bù qù"
+     }
+    ],
+    [
+     "旁白",
+     "他想：怎么让外面的人，知道我们在这里？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "km",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "km",
+     "line": [
+      "旁白",
+      "这位是诸葛亮。",
+      {
+       "py": "zhè wèi shì zhū gě liàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "km",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "cw",
+     "line": [
+      "旁白",
+      "高高的城墙。"
+     ],
+     "do": [
+      {
+       "id": "cw",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "怎么送信出去呀？"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "man",
+      "x": 700,
+      "y": 650,
+      "s": 1,
+      "id": "km",
+      "arg": "#3d6fa5"
+     },
+     {
+      "art": "paper",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "pp"
+     },
+     {
+      "art": "skylantern",
+      "x": 1150,
+      "y": 300,
+      "s": 1.2,
+      "id": "sl",
+      "hidden": true
+     },
+     {
+      "art": "bamboo",
+      "x": 1380,
+      "y": 640,
+      "s": 0.8,
+      "id": "bb"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "传说，他用薄薄的纸，做成了一个大灯笼。",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "shake"
+       }
+      ],
+      "py": "chuán shuō tā yòng báo báo de zhǐ zuò chéng le yí gè dà dēng lóng"
+     }
+    ],
+    [
+     "旁白",
+     "大灯笼里，点上了火，热热的空气，把灯笼托起来。",
+     {
+      "do": [
+       {
+        "id": "sl",
+        "act": "show"
+       }
+      ],
+      "py": "dà dēng lóng lǐ diǎn shàng le huǒ rè rè de kōng qì bǎ dēng lóng tuō qǐ lái"
+     }
+    ],
+    [
+     "旁白",
+     "灯笼，慢慢地，飘上了天。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sl",
+        "act": "swing"
+       }
+      ],
+      "py": "dēng lóng màn màn de piāo shàng le tiān"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sl",
+     "line": [
+      "旁白",
+      "天灯，亮亮的，飘上去了。"
+     ],
+     "do": [
+      {
+       "id": "sl",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "pp",
+     "line": [
+      "旁白",
+      "薄薄的纸。",
+      {
+       "py": "báo báo de zhǐ"
+      }
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "km",
+     "line": [
+      "旁白",
+      "诸葛亮，抬头看灯。",
+      {
+       "py": "zhū gě liàng tái tóu kàn dēng"
+      }
+     ],
+     "do": [
+      {
+       "id": "km",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "night",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "skylantern",
+      "x": 500,
+      "y": 200,
+      "s": 1,
+      "id": "s1"
+     },
+     {
+      "art": "skylantern",
+      "x": 800,
+      "y": 260,
+      "s": 1.2,
+      "id": "s2"
+     },
+     {
+      "art": "skylantern",
+      "x": 1100,
+      "y": 180,
+      "s": 0.9,
+      "id": "s3"
+     },
+     {
+      "art": "citywall",
+      "x": 1350,
+      "y": 620,
+      "s": 0.9,
+      "id": "cw"
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "km",
+      "arg": "#3d6fa5"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "夜里，一盏、两盏、三盏，灯笼飘在空中。",
+     {
+      "do": [
+       {
+        "id": "s1",
+        "act": "glow"
+       },
+       {
+        "id": "s2",
+        "act": "glow"
+       },
+       {
+        "id": "s3",
+        "act": "glow"
+       }
+      ],
+      "py": "yè lǐ yī zhǎn liǎng zhǎn sān zhǎn dēng lóng piāo zài kōng zhōng"
+     }
+    ],
+    [
+     "旁白",
+     "后来，人们叫它孔明灯，用来传信，也用来祈福。",
+     {
+      "do": [
+       {
+        "id": "s2",
+        "act": "swing"
+       }
+      ],
+      "py": "hòu lái rén men jiào tā kǒng míng dēng yòng lái chuán xìn yě yòng lái qí fú"
+     }
+    ],
+    [
+     "旁白",
+     "这只是传说，我们听一听，不一定是真的。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "km",
+        "act": "nod"
+       }
+      ],
+      "py": "zhè zhǐ shì chuán shuō wǒ men tīng yī tīng bù yí dìng shì zhēn de"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "s1",
+     "line": [
+      "旁白",
+      "一盏孔明灯。",
+      {
+       "py": "yī zhǎn kǒng míng dēng"
+      }
+     ],
+     "do": [
+      {
+       "id": "s1",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "line": [
+      "旁白",
+      "又一盏，飘得高高的。",
+      {
+       "py": "yòu yī zhǎn piāo de gāo gāo de"
+      }
+     ],
+     "do": [
+      {
+       "id": "s2",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "line": [
+      "旁白",
+      "第三盏，也亮着。",
+      {
+       "py": "dì sān zhǎn yě liàng zhe"
+      }
+     ],
+     "do": [
+      {
+       "id": "s3",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "turtle"
+     },
+     {
+      "art": "skylantern",
+      "x": 450,
+      "y": 250,
+      "s": 1,
+      "id": "sl"
+     },
+     {
+      "art": "fire",
+      "x": 1200,
+      "y": 640,
+      "s": 0.5,
+      "id": "fr",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "孔明灯会飞，是因为里面的热空气，比外面的空气轻。",
+     {
+      "do": [
+       {
+        "id": "sl",
+        "act": "swing"
+       }
+      ],
+      "py": "kǒng míng dēng huì fēi shì yīn wèi lǐ miàn de rè kōng qì bǐ wài miàn de kōng qì qīng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "可是，孔明灯里有火，会掉下来着火，很危险。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "fr",
+        "act": "show"
+       }
+      ],
+      "py": "kě shì kǒng míng dēng lǐ yǒu huǒ huì diào xià lái zháo huǒ hěn wēi xiǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以，不在家里放，也不在屋里放，要听大人的话！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       },
+       {
+        "id": "fr",
+        "act": "hide"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sl",
+     "line": [
+      "乌龟爷爷",
+      "孔明灯，有火，不能自己玩。",
+      {
+       "py": "kǒng míng dēng yǒu huǒ bù néng zì jǐ wán"
+      }
+     ],
+     "do": [
+      {
+       "id": "sl",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "fr",
+     "line": [
+      "乌龟爷爷",
+      "火，只有大人能管。"
+     ],
+     "do": [
+      {
+       "id": "fr",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "记住：不玩火。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "天灯、城墙，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "dusk",
+    "mountains": "ink",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "skylantern",
+      "x": 500,
+      "y": 260,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "cloud",
+      "x": 900,
+      "y": 150,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "citywall",
+      "x": 1250,
+      "y": 620,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "man",
+      "x": 1450,
+      "y": 650,
+      "s": 1,
+      "id": "e",
+      "arg": "#3d6fa5"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "亮亮的天灯！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "云，在天上飘。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "城墙高高的。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "这是诸葛亮。",
+      {
+       "py": "zhè shì zhū gě liàng"
+      }
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "孔明灯，是怎么飞起来的？",
+       {
+        "py": "kǒng míng dēng shì zěn me fēi qǐ lái de"
+       }
+      ],
+      "opts": [
+       {
+        "text": "热空气往上飘",
+        "ok": true
+       },
+       {
+        "text": "小鸟拉着"
+       },
+       {
+        "text": "用手扔上去"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "灯里的热空气，比冷空气轻，会往上飘。",
+       {
+        "py": "dēng lǐ de rè kōng qì bǐ lěng kōng qì qīng huì wǎng shàng piāo"
+       }
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "孔明灯里面有火。我们可以自己在家放吗？",
+       {
+        "py": "kǒng míng dēng lǐ miàn yǒu huǒ wǒ men kě yǐ zì jǐ zài jiā fàng ma"
+       }
+      ],
+      "opts": [
+       {
+        "text": "不可以，听大人的",
+        "ok": true
+       },
+       {
+        "text": "可以，放在屋里"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "不可以。火很危险，很多地方还禁止放孔明灯。",
+       {
+        "py": "bù kě yǐ huǒ hěn wēi xiǎn hěn duō dì fāng hái jìn zhǐ fàng kǒng míng dēng"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "孔明灯的故事，排一排！",
+     {
+      "py": "kǒng míng dēng de gù shì pái yī pái"
+     }
+    ],
+    "cards": [
+     {
+      "art": "man",
+      "line": [
+       "旁白",
+       "诸葛亮想送信。",
+       {
+        "py": "zhū gě liàng xiǎng sòng xìn"
+       }
+      ]
+     },
+     {
+      "art": "skylantern",
+      "line": [
+       "旁白",
+       "做一个纸灯笼，飘上天。"
+      ]
+     },
+     {
+      "art": "citywall",
+      "line": [
+       "旁白",
+       "外面的人，看到了灯。"
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "传说，真有意思！",
+     {
+      "py": "chuán shuō zhēn yǒu yì si"
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "孔明灯，为什么能升上天？",
+      {
+       "py": "kǒng míng dēng wèi shén me néng shēng shàng tiān"
+      }
+     ],
+     "opts": [
+      {
+       "text": "里面的热空气更轻",
+       "ok": true
+      },
+      {
+       "text": "里面装满了水"
+      },
+      {
+       "text": "绑了气球"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "热空气比冷空气轻，所以往上飘。",
+      {
+       "py": "rè kōng qì bǐ lěng kōng qì qīng suǒ yǐ wǎng shàng piāo"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "我们为什么，不随便放孔明灯？",
+      {
+       "py": "wǒ men wèi shén me bù suí biàn fàng kǒng míng dēng"
+      }
+     ],
+     "opts": [
+      {
+       "text": "有火，容易着火",
+       "ok": true
+      },
+      {
+       "text": "太便宜"
+      },
+      {
+       "text": "太重了"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "它飘到哪里，会烧到哪里。山林、房子、车，都可能着火，所以很多地方不让放。",
+      {
+       "py": "tā piāo dào nǎ lǐ huì shāo dào nǎ lǐ shān lín fáng zi chē dōu kě néng zháo huǒ suǒ yǐ hěn duō dì fāng bù ràng fàng"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "孔明灯的名字，是怎么来的？",
+      {
+       "py": "kǒng míng dēng de míng zì shì zěn me lái de"
+      }
+     ],
+     "opts": [
+      {
+       "text": "传说是诸葛亮发明的",
+       "ok": true
+      },
+      {
+       "text": "孔子起的"
+      },
+      {
+       "text": "孔雀起的"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "诸葛亮，字孔明，所以叫孔明灯。",
+      {
+       "py": "zhū gě liàng zì kǒng míng suǒ yǐ jiào kǒng míng dēng"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "孔明灯的故事，书里写得很清楚吗？",
+      {
+       "py": "kǒng míng dēng de gù shì shū lǐ xiě de hěn qīng chǔ ma"
+      }
+     ],
+     "opts": [
+      {
+       "text": "不是，是民间传说",
+       "ok": true
+      },
+      {
+       "text": "是，三国志里写着"
+      },
+      {
+       "text": "是，三字经里写着"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "只是民间传说，我们当作故事来听。",
+      {
+       "py": "zhǐ shì mín jiān chuán shuō wǒ men dàng zuò gù shì lái tīng"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "热空气为什么会往上飘？",
+    {
+     "py": "rè kōng qì wèi shén me huì wǎng shàng piāo"
+    }
+   ],
+   "scene": {
+    "sky": "dusk",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "skylantern",
+      "x": 800,
+      "y": 300,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "空气，被热起来，就会变得轻轻的。",
+     {
+      "py": "kōng qì bèi rè qǐ lái jiù huì biàn de qīng qīng de"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "轻轻的热空气，就往上飘，托着灯笼。",
+     {
+      "py": "qīng qīng de rè kōng qì jiù wǎng shàng piāo tuō zhe dēng lóng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "就像水里的泡泡，会往上浮。",
+     {
+      "py": "jiù xiàng shuǐ lǐ de pào pào huì wǎng shàng fú"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么热空气，会比冷空气轻？",
+    {
+     "py": "wèi shén me rè kōng qì huì bǐ lěng kōng qì qīng"
+    }
+   ],
+   "scene": {
+    "sky": "dusk",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "skylantern",
+      "x": 800,
+      "y": 300,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "空气受热，会膨胀，同样大的地方，里面的空气就变少了。",
+     {
+      "py": "kōng qì shòu rè huì péng zhàng tóng yàng dà de dì fāng lǐ miàn de kōng qì jiù biàn shǎo le"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "空气少了，就比外面冷的空气轻。",
+     {
+      "py": "kōng qì shǎo le jiù bǐ wài miàn lěng de kōng qì qīng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "外面重的冷空气，把里面轻的热空气往上挤，灯笼就升起来了。",
+     {
+      "py": "wài miàn zhòng de lěng kōng qì bǎ lǐ miàn qīng de rè kōng qì wǎng shàng jǐ dēng lóng jiù shēng qǐ lái le"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "热气球，也是用同样的道理飞上天的。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来看看，热空气怎么往上走！",
+   {
+    "py": "wǒ men lái kàn kàn rè kōng qì zěn me wǎng shàng zǒu"
+   }
+  ],
+  "text": "大人端一杯热水（不烫手的温水也行），放在桌子中间，让孩子离远一点看冒出来的水汽往上飘。再用一张很薄的纸条剪成螺旋形，用线吊在热水杯上方一臂远，看它慢慢转动。注意：这个实验不要点火，不要放孔明灯。",
+  "safety": "绝不在家里点火放孔明灯；孔明灯容易引发火灾，很多地方已经禁止，听大人的；热水杯由大人拿，放稳，孩子离远；螺旋纸条别碰到热水。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

@@ -1,0 +1,1014 @@
+{
+ "id": "story-wangboyutengwangge",
+ "module": "story",
+ "title": "王勃与滕王阁",
+ "group": "我们江西",
+ "season": "秋",
+ "cover": {
+  "art": "tengwangge",
+  "bg": "#f6e3c9"
+ },
+ "links": [
+  "idiom-renjiediling",
+  "idiom-wuhuatianbao"
+ ],
+ "titleLine": [
+  "旁白",
+  "王勃与滕王阁"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": "autumn",
+    "ground": false,
+    "water": 620,
+    "items": [
+     {
+      "art": "tengwangge",
+      "x": 800,
+      "y": 610,
+      "s": 1.5,
+      "id": "tw"
+     },
+     {
+      "art": "lantern",
+      "x": 330,
+      "y": 500,
+      "s": 0.9,
+      "id": "lan"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 300,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "art": "lake",
+      "x": 800,
+      "y": 660,
+      "s": 1.2,
+      "id": "water"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "这是我们江西南昌的滕王阁，在江边，又高又美。",
+     {
+      "do": [
+       {
+        "id": "tw",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "这一天是重阳节，滕王阁里，要办一场大宴会。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lan",
+        "act": "glow"
+       }
+      ],
+      "py": "zhè yī tiān shì chóng yáng jié téng wáng gé lǐ yào bàn yī cháng dà yàn huì"
+     }
+    ],
+    [
+     "圆圆",
+     "好多客人要来啦！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "tw",
+     "line": [
+      "旁白",
+      "滕王阁，南昌的大楼阁。"
+     ],
+     "do": [
+      {
+       "id": "tw",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "lan",
+     "line": [
+      "旁白",
+      "灯笼挂起来。"
+     ],
+     "do": [
+      {
+       "id": "lan",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我们去看看！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 800,
+      "y": 650,
+      "s": 1.8,
+      "id": "table"
+     },
+     {
+      "art": "oldman",
+      "x": 450,
+      "y": 650,
+      "s": 1.1,
+      "arg": "#7a2f4a",
+      "id": "dd"
+     },
+     {
+      "art": "scholar",
+      "x": 1100,
+      "y": 650,
+      "s": 1,
+      "id": "wb"
+     },
+     {
+      "art": "paper",
+      "x": 760,
+      "y": 540,
+      "s": 1.1,
+      "id": "pp",
+      "hidden": true
+     },
+     {
+      "art": "brush",
+      "x": 880,
+      "y": 540,
+      "s": 0.9,
+      "id": "br",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 1380,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "宴会上，都督拿出纸和笔，请客人写一篇序。",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "show"
+       },
+       {
+        "id": "br",
+        "act": "show"
+       }
+      ],
+      "py": "yàn huì shàng dū dū ná chū zhǐ hé bǐ qǐng kè rén xiě yī piān xù"
+     }
+    ],
+    [
+     "旁白",
+     "客人们都客气地说：“我不写，我不写。”",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "dd",
+        "act": "swing"
+       }
+      ],
+      "py": "kè rén men dōu kè qì de shuō wǒ bù xiě wǒ bù xiě"
+     }
+    ],
+    [
+     "旁白",
+     "只有最年轻的王勃，笑着接过了笔。",
+     {
+      "do": [
+       {
+        "id": "wb",
+        "act": "walk",
+        "dx": -200
+       },
+       {
+        "id": "br",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "他胆子真大！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "dd",
+     "line": [
+      "旁白",
+      "这是都督，宴会的主人。",
+      {
+       "py": "zhè shì dū dū yàn huì de zhǔ rén"
+      }
+     ]
+    },
+    {
+     "id": "wb",
+     "line": [
+      "旁白",
+      "这是年轻的王勃。"
+     ],
+     "do": [
+      {
+       "id": "wb",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "br",
+     "line": [
+      "旁白",
+      "一支毛笔。"
+     ],
+     "do": [
+      {
+       "id": "br",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "autumn",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "table",
+      "x": 1100,
+      "y": 650,
+      "s": 1.3,
+      "id": "table"
+     },
+     {
+      "art": "scholar",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "wb"
+     },
+     {
+      "art": "oldman",
+      "x": 1000,
+      "y": 650,
+      "s": 1,
+      "arg": "#7a2f4a",
+      "id": "dd"
+     },
+     {
+      "art": "paper",
+      "x": 1100,
+      "y": 560,
+      "s": 0.9,
+      "id": "pp"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "王勃提笔就写，都督起先不太高兴，走开了。",
+     {
+      "do": [
+       {
+        "id": "wb",
+        "act": "bounce"
+       },
+       {
+        "id": "pp",
+        "act": "shake"
+       }
+      ],
+      "py": "wáng bó tí bǐ jiù xiě dū dū qǐ xiān bù tài gāo xìng zǒu kāi le"
+     }
+    ],
+    [
+     "旁白",
+     "他让人把王勃写的句子，一句一句告诉他。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "dd",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "可是听到一句，他吃了一惊，忍不住叫好！",
+     {
+      "do": [
+       {
+        "id": "dd",
+        "act": "bounce"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "wb",
+     "line": [
+      "旁白",
+      "王勃写得又快又好。",
+      {
+       "py": "wáng bó xiě de yòu kuài yòu hǎo"
+      }
+     ]
+    },
+    {
+     "id": "dd",
+     "line": [
+      "旁白",
+      "都督听着听着，认真起来。",
+      {
+       "py": "dū dū tīng zhe tīng zhe rèn zhēn qǐ lái"
+      }
+     ],
+     "do": [
+      {
+       "id": "dd",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "pp",
+     "line": [
+      "旁白",
+      "一张写满字的纸。"
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "dusk",
+    "mountains": false,
+    "ground": false,
+    "water": 600,
+    "items": [
+     {
+      "art": "tengwangge",
+      "x": 1250,
+      "y": 610,
+      "s": 1.1,
+      "id": "tw"
+     },
+     {
+      "art": "sunset",
+      "x": 500,
+      "y": 230,
+      "s": 1.6,
+      "id": "glow",
+      "hidden": true
+     },
+     {
+      "art": "duck",
+      "x": 450,
+      "y": 340,
+      "s": 0.9,
+      "id": "duck",
+      "hidden": true
+     },
+     {
+      "art": "lake",
+      "x": 800,
+      "y": 660,
+      "s": 1.4,
+      "id": "wat"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "是哪一句呢？是这一句：",
+     {
+      "do": [
+       {
+        "id": "glow",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白读诗",
+     "落霞与孤鹜齐飞，秋水共长天一色。",
+     {
+      "do": [
+       {
+        "id": "duck",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "duck",
+        "act": "glow"
+       }
+      ],
+      "py": "luò xiá yǔ gū wù qí fēi qiū shuǐ gòng cháng tiān yī sè"
+     }
+    ],
+    [
+     "旁白",
+     "落霞，是傍晚红红的云。孤鹜，是一只野鸭。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "glow",
+        "act": "glow"
+       }
+      ],
+      "py": "luò xiá shì bàng wǎn hóng hóng de yún gū wù shì yī zhī yě yā"
+     }
+    ],
+    [
+     "旁白",
+     "红云和野鸭一起飞，江水和天，连成一种颜色。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "duck",
+        "act": "move",
+        "dx": 250
+       }
+      ],
+      "py": "hóng yún hé yě yā yì qǐ fēi jiāng shuǐ hé tiān lián chéng yī zhǒng yán sè"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "glow",
+     "line": [
+      "旁白",
+      "红红的晚霞。"
+     ],
+     "do": [
+      {
+       "id": "glow",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "duck",
+     "line": [
+      "旁白",
+      "一只野鸭，在天上飞。"
+     ],
+     "do": [
+      {
+       "id": "duck",
+       "act": "move",
+       "dx": 200
+      }
+     ]
+    },
+    {
+     "id": "wat",
+     "line": [
+      "旁白",
+      "江水，蓝蓝的，连着天。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "ink",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1.2,
+      "id": "turtle"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.9,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 450,
+      "y": 660,
+      "s": 0.9,
+      "id": "yy"
+     },
+     {
+      "art": "tengwangge",
+      "x": 1450,
+      "y": 600,
+      "s": 0.5,
+      "id": "tw"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "都督说：“这真是天才！”",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ],
+      "py": "dū dū shuō zhè zhēn shì tiān cái"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "后来，《滕王阁序》传了下来，滕王阁也出了名。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tw",
+        "act": "glow"
+       }
+      ],
+      "py": "hòu lái téng wáng gé xù chuán le xià lái téng wáng gé yě chū le míng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "“人杰地灵”“物华天宝”，也是这篇文章里的话。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "我们江西，有好多宝贝。"
+     ]
+    },
+    {
+     "id": "tw",
+     "line": [
+      "旁白",
+      "滕王阁。"
+     ],
+     "do": [
+      {
+       "id": "tw",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "傍晚的江边，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "dusk",
+    "mountains": false,
+    "ground": false,
+    "water": 600,
+    "items": [
+     {
+      "art": "tengwangge",
+      "x": 350,
+      "y": 610,
+      "s": 1,
+      "id": "a"
+     },
+     {
+      "art": "sunset",
+      "x": 800,
+      "y": 260,
+      "s": 1.4,
+      "id": "b"
+     },
+     {
+      "art": "duck",
+      "x": 1100,
+      "y": 380,
+      "s": 0.9,
+      "id": "c",
+      "anim": "float"
+     },
+     {
+      "art": "lake",
+      "x": 900,
+      "y": 660,
+      "s": 1.3,
+      "id": "d"
+     },
+     {
+      "art": "cloud",
+      "x": 1350,
+      "y": 200,
+      "s": 1,
+      "id": "e",
+      "anim": "float"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "高高的滕王阁！"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "红红的晚霞。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "野鸭在飞。"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "旁白",
+      "江水蓝蓝的。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "一朵云。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "王勃在哪座楼阁里写了文章？"
+      ],
+      "opts": [
+       {
+        "art": "tengwangge",
+        "label": "滕王阁",
+        "ok": true
+       },
+       {
+        "art": "pagoda",
+        "label": "宝塔"
+       },
+       {
+        "art": "tower",
+        "label": "红楼阁"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是南昌的滕王阁。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“落霞与孤鹜齐飞”，天上有什么在飞？"
+      ],
+      "opts": [
+       {
+        "art": "duck",
+        "label": "野鸭",
+        "ok": true
+       },
+       {
+        "art": "cat",
+        "label": "小猫"
+       }
+      ],
+      "after": [
+       "旁白",
+       "是一只野鸭，在红红的晚霞里飞。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "intro": [
+     "圆圆",
+     "我们一起读这一句！"
+    ],
+    "record": true,
+    "lines": [
+     [
+      "旁白读诗",
+      "落霞与孤鹜齐飞，"
+     ],
+     [
+      "旁白读诗",
+      "秋水共长天一色。"
+     ]
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "滕王阁在我们江西哪里？"
+      ],
+      "opts": [
+       {
+        "text": "南昌",
+        "ok": true
+       },
+       {
+        "text": "九江"
+       },
+       {
+        "text": "景德镇"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "在南昌。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "王勃是哪个朝代的人？"
+      ],
+      "opts": [
+       {
+        "text": "唐朝",
+        "ok": true
+       },
+       {
+        "text": "宋朝"
+       },
+       {
+        "text": "明朝"
+       }
+      ],
+      "after": [
+       "旁白",
+       "他是唐朝人。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "王勃写的文章叫什么？"
+      ],
+      "opts": [
+       {
+        "text": "滕王阁序",
+        "ok": true
+       },
+       {
+        "text": "石钟山记"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "叫《滕王阁序》。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "“落霞”是什么？"
+      ],
+      "opts": [
+       {
+        "text": "晚霞",
+        "ok": true
+       },
+       {
+        "text": "落下的花"
+       },
+       {
+        "text": "雪"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "落霞，是傍晚红红的云霞。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "傍晚的天，为什么红红的？"
+   ],
+   "scene": {
+    "sky": "dusk",
+    "mountains": false,
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sunset",
+      "x": 800,
+      "y": 350,
+      "s": 2
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.8
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "太阳光里，有很多种颜色。"
+    ],
+    [
+     "乌龟爷爷",
+     "傍晚，太阳斜斜的，光要穿过很厚的空气。"
+    ],
+    [
+     "乌龟爷爷",
+     "蓝色的光被挡掉了，红红黄黄的光，就留给我们看啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "团团",
+    "为什么远远看去，江水和天连成一色？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": false,
+    "items": [
+     {
+      "art": "lake",
+      "x": 800,
+      "y": 640,
+      "s": 1.8
+     },
+     {
+      "art": "cloud",
+      "x": 800,
+      "y": 200,
+      "s": 1.4
+     },
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.8
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "平静的江水，像一面大镜子，会把天空照进去。"
+    ],
+    [
+     "乌龟爷爷",
+     "天是蓝的，水里的影子也是蓝的。"
+    ],
+    [
+     "乌龟爷爷",
+     "水和天，在很远很远的地方，好像连在一起。"
+    ],
+    [
+     "乌龟爷爷",
+     "这一句，是王勃真的看见的江边秋景。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "傍晚的时候，我们一起看看晚霞！"
+  ],
+  "text": "傍晚带孩子看看天边：晚霞是什么颜色？有没有鸟飞过？可以让孩子把“落霞与孤鹜齐飞”说一遍，再用彩笔画一幅红红的晚霞。",
+  "safety": "看晚霞要在安全的地方，不要直视太阳；水边要有大人陪着。"
+ },
+ "stamp": "滕王阁"
+}

@@ -1,0 +1,753 @@
+{
+ "id": "idiom-huatuanjincu",
+ "module": "idiom",
+ "title": "花团锦簇",
+ "group": "颜色",
+ "cover": {
+  "art": "flowerbasket",
+  "bg": "#fbe4ea"
+ },
+ "links": [
+  "idiom-wanziqianhong",
+  "idiom-chaziyanhong"
+ ],
+ "titleLine": [
+  "旁白",
+  "花团锦簇"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "peony",
+      "x": 640,
+      "y": 645,
+      "s": 1.1,
+      "id": "p1",
+      "hidden": true
+     },
+     {
+      "art": "peony",
+      "x": 930,
+      "y": 645,
+      "s": 1.0,
+      "id": "p2",
+      "hidden": true
+     },
+     {
+      "art": "flowers",
+      "x": 510,
+      "y": 665,
+      "s": 1.5,
+      "id": "f1",
+      "hidden": true
+     },
+     {
+      "art": "flowers",
+      "x": 790,
+      "y": 668,
+      "s": 1.7,
+      "id": "f2",
+      "hidden": true
+     },
+     {
+      "art": "flowers",
+      "x": 1070,
+      "y": 665,
+      "s": 1.5,
+      "id": "f3",
+      "hidden": true
+     },
+     {
+      "art": "rose",
+      "x": 1180,
+      "y": 640,
+      "s": 0.9,
+      "id": "ro",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 260,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 665,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "一丛、两丛，好多花挤在一起开。",
+     {
+      "do": [
+       {
+        "id": "f1",
+        "act": "grow"
+       },
+       {
+        "id": "f2",
+        "act": "grow"
+       },
+       {
+        "id": "f3",
+        "act": "grow"
+       },
+       {
+        "id": "p1",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "团团的花像花球，一层又一层！",
+     {
+      "do": [
+       {
+        "id": "p2",
+        "act": "grow"
+       },
+       {
+        "id": "ro",
+        "act": "grow"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "花团锦簇，又多又密又鲜艳！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "p1",
+     "line": [
+      "旁白",
+      "大朵牡丹。"
+     ],
+     "do": [
+      {
+       "id": "p1",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "line": [
+      "圆圆",
+      "一团小花。"
+     ],
+     "do": [
+      {
+       "id": "f2",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "ro",
+     "line": [
+      "团团",
+      "红月季！"
+     ],
+     "do": [
+      {
+       "id": "ro",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "earth",
+    "items": [
+     {
+      "art": "gate",
+      "x": 800,
+      "y": 600,
+      "s": 1.5,
+      "id": "gt"
+     },
+     {
+      "art": "flowerbasket",
+      "x": 450,
+      "y": 650,
+      "s": 1.1,
+      "id": "b1",
+      "hidden": true
+     },
+     {
+      "art": "flowerbasket",
+      "x": 1150,
+      "y": 650,
+      "s": 1.1,
+      "id": "b2",
+      "hidden": true
+     },
+     {
+      "art": "lantern",
+      "x": 680,
+      "y": 430,
+      "s": 0.9,
+      "id": "l1",
+      "hidden": true
+     },
+     {
+      "art": "lantern",
+      "x": 920,
+      "y": 430,
+      "s": 0.9,
+      "id": "l2",
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "x": 270,
+      "y": 655,
+      "s": 1,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1360,
+      "y": 665,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "过节了，门口摆满了花篮。",
+     {
+      "do": [
+       {
+        "id": "b1",
+        "act": "show"
+       },
+       {
+        "id": "b2",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "花团锦簇，门口变得真喜庆！",
+     {
+      "do": [
+       {
+        "id": "l1",
+        "act": "hang"
+       },
+       {
+        "id": "l2",
+        "act": "hang"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "huā tuán jǐn cù mén kǒu biàn de zhēn xǐ qìng"
+     }
+    ],
+    [
+     "团团",
+     "我也来送一朵花！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "walk",
+        "dx": -80
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "也能形容衣裳、景色五彩鲜艳。",
+     "树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "b1",
+     "line": [
+      "旁白",
+      "左边一篮花。"
+     ],
+     "do": [
+      {
+       "id": "b1",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "line": [
+      "圆圆",
+      "右边一篮花。"
+     ],
+     "do": [
+      {
+       "id": "b2",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "line": [
+      "团团",
+      "红灯笼！"
+     ],
+     "do": [
+      {
+       "id": "l1",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "花儿一团团，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "flowerbasket",
+      "x": 340,
+      "y": 650,
+      "s": 1.2,
+      "id": "a"
+     },
+     {
+      "art": "peony",
+      "x": 660,
+      "y": 645,
+      "s": 1.2,
+      "id": "b"
+     },
+     {
+      "art": "flowers",
+      "x": 960,
+      "y": 660,
+      "s": 1.8,
+      "id": "c"
+     },
+     {
+      "art": "butterfly",
+      "x": 1270,
+      "y": 400,
+      "s": 1.6,
+      "id": "d"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "一篮花。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "大牡丹。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "一团小花。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "团团",
+      "蝴蝶！"
+     ],
+     "do": [
+      {
+       "id": "d",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "把花送进花篮里！"
+    ],
+    "scene": {
+     "sky": "spring",
+     "mountains": "green",
+     "ground": "spring",
+     "items": []
+    },
+    "targets": [
+     {
+      "id": "k",
+      "art": "flowerbasket",
+      "x": 800,
+      "y": 600,
+      "s": 2.0
+     }
+    ],
+    "pieces": [
+     {
+      "art": "peony",
+      "to": "k",
+      "line": [
+       "旁白",
+       "放进一朵牡丹。"
+      ]
+     },
+     {
+      "art": "chrysanthemum",
+      "to": "k",
+      "line": [
+       "旁白",
+       "放进一朵菊花。"
+      ]
+     },
+     {
+      "art": "lotus",
+      "to": "k",
+      "line": [
+       "旁白",
+       "放进一朵荷花。"
+      ]
+     }
+    ],
+    "done": [
+     "团团",
+     "花篮花团锦簇啦！"
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪一幅是花团锦簇？"
+      ],
+      "opts": [
+       {
+        "art": "flowerbasket",
+        "label": "好多花挤在一起",
+        "ok": true
+       },
+       {
+        "art": "stick",
+        "label": "一根光树枝"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "花又多又密又鲜艳。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "跟我一起读一读吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "花团锦簇"
+     ],
+     [
+      "旁白读诗",
+      "门口花团锦簇。"
+     ]
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "花团锦簇里的“锦”，原来指什么？"
+      ],
+      "opts": [
+       {
+        "art": "loom",
+        "label": "有花纹的丝织品",
+        "ok": true
+       },
+       {
+        "art": "bigpot",
+        "label": "一口锅"
+       },
+       {
+        "art": "stone",
+        "label": "一块石头"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "锦是织着漂亮花纹的丝绸。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪一句话用对了花团锦簇？"
+      ],
+      "opts": [
+       {
+        "art": "peony",
+        "label": "广场上花团锦簇",
+        "ok": true
+       },
+       {
+        "art": "desert",
+        "label": "沙漠里光秃秃花团锦簇"
+       },
+       {
+        "art": "inkstone",
+        "label": "砚台花团锦簇"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "又多又鲜艳，才这么说。"
+      ]
+     },
+     {
+      "q": [
+       "乌龟爷爷",
+       "做丝绸的丝，是谁吐出来的？"
+      ],
+      "opts": [
+       {
+        "art": "silkworm",
+        "label": "蚕宝宝",
+        "ok": true
+       },
+       {
+        "art": "bee",
+        "label": "小蜜蜂"
+       },
+       {
+        "art": "snail",
+        "label": "蜗牛"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "蚕吐丝，丝能织成绸和锦。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么很多花爱挤在一起开？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "spring",
+    "items": [
+     {
+      "art": "flowers",
+      "x": 560,
+      "y": 660,
+      "s": 2.2,
+      "id": "f1"
+     },
+     {
+      "art": "flowers",
+      "x": 820,
+      "y": 665,
+      "s": 2.4,
+      "id": "f2"
+     },
+     {
+      "art": "bee",
+      "x": 1000,
+      "y": 420,
+      "s": 1.6,
+      "id": "be"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "一朵小花，蜜蜂不容易看见。"
+    ],
+    [
+     "乌龟爷爷",
+     "很多花凑成一团，颜色一大片。"
+    ],
+    [
+     "乌龟爷爷",
+     "蜜蜂远远看见，就飞来帮忙传花粉。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "“锦”是怎么做出来的？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "silkworm",
+      "x": 480,
+      "y": 650,
+      "s": 1.6,
+      "id": "sw"
+     },
+     {
+      "art": "loom",
+      "x": 860,
+      "y": 640,
+      "s": 1.2,
+      "id": "lm"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "蚕宝宝吃桑叶，长大后吐丝结茧。"
+    ],
+    [
+     "乌龟爷爷",
+     "人们从茧里抽出细细的丝。"
+    ],
+    [
+     "乌龟爷爷",
+     "把丝染上颜色，放到织机上。"
+    ],
+    [
+     "乌龟爷爷",
+     "一根一根织出花纹，就是漂亮的锦。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们扎一个小花团吧！"
+  ],
+  "text": "用彩纸揉成许多小纸花，和孩子一起密密地粘在纸盘上，做成“花团锦簇”挂起来。",
+  "safety": "胶水、小纸团不放嘴里；剪刀由大人用。"
+ },
+ "stamp": "锦簇"
+}

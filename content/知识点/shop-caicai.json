@@ -1,0 +1,1251 @@
+{
+ "id": "shop-caicai",
+ "module": "shop",
+ "title": "猜猜我要买什么",
+ "order": 5,
+ "bands": [
+  "sprout",
+  "seedling",
+  "tree"
+ ],
+ "lifeEducation": false,
+ "cover": {
+  "art": "mooncake",
+  "bg": "#f4e6c8"
+ },
+ "titleLine": [
+  "旁白",
+  "猜猜我要买什么"
+ ],
+ "links": [
+  "festival-zhongqiu",
+  "festival-chunjie"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "puppy",
+      "x": 1450,
+      "y": 660,
+      "id": "pp",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "小店里来了一位爱猜谜的客人。",
+     {
+      "do": [
+       {
+        "id": "pp",
+        "act": "enter",
+        "from": "right"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他不说买什么，只说一个谜语：圆圆的、甜甜的，中秋节吃。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "我猜到啦！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pp",
+     "line": [
+      "团团",
+      "小狗也爱猜谜语。"
+     ],
+     "do": [
+      {
+       "id": "pp",
+       "act": "hop"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "猜一猜，是什么？"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "mooncake",
+      "x": 1000,
+      "y": 560,
+      "id": "mc",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "圆圆",
+     "是月饼！圆圆的，甜甜的，中秋节吃。",
+     {
+      "do": [
+       {
+        "id": "mc",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "客人笑了：对啦！叮，一块钱。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "jar",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "mc",
+     "line": [
+      "团团",
+      "月饼，圆圆的。"
+     ],
+     "do": [
+      {
+       "id": "mc",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "jar",
+     "line": [
+      "旁白",
+      "叮！"
+     ],
+     "do": [
+      {
+       "id": "jar",
+       "act": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "rain",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "art": "shopshelf",
+      "x": 1150,
+      "y": 640,
+      "s": 1.3,
+      "id": "shelf"
+     },
+     {
+      "art": "soysauce",
+      "x": 916,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "saltbag",
+      "x": 1072,
+      "y": 333,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "drinkbottle",
+      "x": 1228,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "soysauce",
+      "x": 1384,
+      "y": 333,
+      "s": 0.55,
+      "noShadow": true
+     },
+     {
+      "art": "candy",
+      "x": 916,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "notebook",
+      "x": 1072,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "eggtray",
+      "x": 1228,
+      "y": 474,
+      "s": 0.45,
+      "noShadow": true
+     },
+     {
+      "art": "toothbrush",
+      "x": 1384,
+      "y": 474,
+      "s": 0.5,
+      "noShadow": true
+     },
+     {
+      "art": "counter",
+      "x": 430,
+      "y": 650,
+      "id": "ctr"
+     },
+     {
+      "art": "coinjar",
+      "x": 430,
+      "y": 575,
+      "id": "jar"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 720,
+      "y": 660,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 930,
+      "y": 660,
+      "id": "tt"
+     },
+     {
+      "art": "umbrella",
+      "x": 1000,
+      "y": 560,
+      "id": "um",
+      "hidden": true
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "下一位客人说：下雨天撑开，晴天收起来。",
+     {
+      "do": [
+       {
+        "id": "um",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "是伞！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "猜谜语卖东西，真有趣。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "jar",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "um",
+     "line": [
+      "圆圆",
+      "雨伞，下雨撑开。"
+     ],
+     "do": [
+      {
+       "id": "um",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也会猜！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": [
+   {
+    "t": "explore",
+    "intro": [
+     "圆圆",
+     "小店里藏着好多东西。点一点！"
+    ],
+    "scene": {
+     "sky": "day",
+     "mountains": false,
+     "ground": "floor",
+     "items": [
+      {
+       "art": "shopshelf",
+       "x": 800,
+       "y": 660,
+       "s": 1.6,
+       "id": "shelf"
+      },
+      {
+       "art": "mooncake",
+       "x": 420,
+       "y": 560,
+       "id": "a"
+      },
+      {
+       "art": "umbrella",
+       "x": 620,
+       "y": 560,
+       "id": "b"
+      },
+      {
+       "art": "mittens",
+       "x": 820,
+       "y": 560,
+       "id": "c"
+      },
+      {
+       "art": "couplet",
+       "x": 1020,
+       "y": 560,
+       "id": "d",
+       "arg": "single"
+      }
+     ]
+    },
+    "hot": [
+     {
+      "id": "a",
+      "line": [
+       "圆圆",
+       "月饼，圆圆的。"
+      ]
+     },
+     {
+      "id": "b",
+      "line": [
+       "团团",
+       "雨伞，下雨用。"
+      ]
+     },
+     {
+      "id": "c",
+      "line": [
+       "圆圆",
+       "手套，戴在手上。"
+      ]
+     },
+     {
+      "id": "d",
+      "line": [
+       "团团",
+       "春联，红红的。"
+      ]
+     }
+    ],
+    "need": 3
+   },
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "客人想买什么？看看他头上的小图。"
+    ],
+    "shelf": [
+     {
+      "id": "m",
+      "art": "mooncake",
+      "say": [
+       "旁白",
+       "月饼"
+      ]
+     },
+     {
+      "id": "u",
+      "art": "umbrella",
+      "say": [
+       "旁白",
+       "雨伞"
+      ]
+     },
+     {
+      "id": "c",
+      "art": "carrot",
+      "say": [
+       "旁白",
+       "胡萝卜"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "rabbit"
+      },
+      "want": "c",
+      "line": [
+       "旁白",
+       "小兔说：我要吃脆脆的、橙橙的。"
+      ],
+      "thanks": [
+       "圆圆",
+       "是胡萝卜！给你！"
+      ]
+     },
+     {
+      "who": {
+       "art": "duck"
+      },
+      "weather": "rain",
+      "want": "u",
+      "line": [
+       "旁白",
+       "小鸭子说：下雨天，我要撑开。"
+      ],
+      "thanks": [
+       "团团",
+       "是雨伞！给你！"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "你真会猜！"
+    ]
+   }
+  ],
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "旁白",
+       "客人说：圆圆的、甜甜的，中秋节吃。"
+      ],
+      "opts": [
+       {
+        "art": "mooncake",
+        "label": "月饼",
+        "ok": true
+       },
+       {
+        "art": "watermelon",
+        "label": "西瓜"
+       },
+       {
+        "art": "umbrella",
+        "label": "雨伞"
+       },
+       {
+        "art": "kite",
+        "label": "风筝"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "对，是月饼！"
+      ]
+     },
+     {
+      "q": [
+       "旁白",
+       "客人说：下雨天撑开，晴天收起来。"
+      ],
+      "opts": [
+       {
+        "art": "umbrella",
+        "label": "雨伞",
+        "ok": true
+       },
+       {
+        "art": "scarf",
+        "label": "围巾"
+       },
+       {
+        "art": "popsicle",
+        "label": "冰棍"
+       },
+       {
+        "art": "strawhat",
+        "label": "草帽"
+       }
+      ],
+      "after": [
+       "团团",
+       "对，是雨伞！"
+      ]
+     },
+     {
+      "q": [
+       "旁白",
+       "客人说：冬天戴在手上，暖暖的。"
+      ],
+      "opts": [
+       {
+        "art": "mittens",
+        "label": "手套",
+        "ok": true
+       },
+       {
+        "art": "fan",
+        "label": "扇子"
+       },
+       {
+        "art": "kite",
+        "label": "风筝"
+       },
+       {
+        "art": "redenvelope",
+        "label": "红包"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "对，是手套！"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "客人只说谜语，你来猜，把东西拿给他。"
+    ],
+    "shelf": [
+     {
+      "id": "m",
+      "art": "mooncake",
+      "say": [
+       "旁白",
+       "月饼"
+      ]
+     },
+     {
+      "id": "u",
+      "art": "umbrella",
+      "say": [
+       "旁白",
+       "雨伞"
+      ]
+     },
+     {
+      "id": "g",
+      "art": "mittens",
+      "say": [
+       "旁白",
+       "手套"
+      ]
+     },
+     {
+      "id": "c",
+      "art": "couplet",
+      "say": [
+       "旁白",
+       "春联"
+      ],
+      "arg": "single"
+     },
+     {
+      "id": "k",
+      "art": "kite",
+      "say": [
+       "旁白",
+       "风筝"
+      ]
+     },
+     {
+      "id": "w",
+      "art": "watermelon",
+      "say": [
+       "旁白",
+       "西瓜"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "oldman",
+       "arg": "#7a8fa6"
+      },
+      "want": "k",
+      "line": [
+       "旁白",
+       "王伯伯说：春天天上飞，有一根线牵着。"
+      ],
+      "thanks": [
+       "旁白",
+       "王伯伯笑了：对，是风筝！给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "kid",
+       "arg": "#e0a640"
+      },
+      "want": "w",
+      "line": [
+       "旁白",
+       "小朋友说：绿绿的皮，红红的瓤，夏天吃。"
+      ],
+      "thanks": [
+       "旁白",
+       "小朋友笑了：对，是西瓜！给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "woman",
+       "arg": "#c4726a"
+      },
+      "want": "m",
+      "line": [
+       "旁白",
+       "李阿姨说：圆圆的、甜甜的，中秋节吃。"
+      ],
+      "thanks": [
+       "旁白",
+       "李阿姨笑了：对，是月饼！给你一块钱。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "你是猜谜小掌柜！"
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "旁白",
+       "客人说：圆圆的、甜甜的，中秋节吃。"
+      ],
+      "opts": [
+       {
+        "art": "mooncake",
+        "label": "月饼",
+        "ok": true
+       },
+       {
+        "art": "watermelon",
+        "label": "西瓜"
+       },
+       {
+        "art": "umbrella",
+        "label": "雨伞"
+       },
+       {
+        "art": "kite",
+        "label": "风筝"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "对，是月饼！"
+      ]
+     },
+     {
+      "q": [
+       "旁白",
+       "客人说：下雨天撑开，晴天收起来。"
+      ],
+      "opts": [
+       {
+        "art": "umbrella",
+        "label": "雨伞",
+        "ok": true
+       },
+       {
+        "art": "scarf",
+        "label": "围巾"
+       },
+       {
+        "art": "popsicle",
+        "label": "冰棍"
+       },
+       {
+        "art": "strawhat",
+        "label": "草帽"
+       }
+      ],
+      "after": [
+       "团团",
+       "对，是雨伞！"
+      ]
+     },
+     {
+      "q": [
+       "旁白",
+       "客人说：冬天戴在手上，暖暖的。"
+      ],
+      "opts": [
+       {
+        "art": "mittens",
+        "label": "手套",
+        "ok": true
+       },
+       {
+        "art": "fan",
+        "label": "扇子"
+       },
+       {
+        "art": "kite",
+        "label": "风筝"
+       },
+       {
+        "art": "redenvelope",
+        "label": "红包"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "对，是手套！"
+      ]
+     },
+     {
+      "q": [
+       "旁白",
+       "客人说：红红的纸，写着吉祥话，过年贴在门上。"
+      ],
+      "opts": [
+       {
+        "art": "couplet",
+        "arg": "single",
+        "label": "春联",
+        "ok": true
+       },
+       {
+        "art": "notebook",
+        "label": "本子"
+       },
+       {
+        "art": "zongzi",
+        "label": "粽子"
+       },
+       {
+        "art": "mooncake",
+        "label": "月饼"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，是春联！"
+      ]
+     },
+     {
+      "q": [
+       "旁白",
+       "客人说：绿绿的皮，红红的瓤，夏天吃，甜甜的。"
+      ],
+      "opts": [
+       {
+        "art": "watermelon",
+        "label": "西瓜",
+        "ok": true
+       },
+       {
+        "art": "orange",
+        "label": "橘子"
+       },
+       {
+        "art": "persimmon",
+        "label": "柿子"
+       },
+       {
+        "art": "carrot",
+        "label": "胡萝卜"
+       }
+      ],
+      "after": [
+       "团团",
+       "对，是西瓜！"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "shop",
+    "intro": [
+     "旁白",
+     "客人只说谜语，你来猜，把东西拿给他。"
+    ],
+    "shelf": [
+     {
+      "id": "m",
+      "art": "mooncake",
+      "say": [
+       "旁白",
+       "月饼"
+      ]
+     },
+     {
+      "id": "u",
+      "art": "umbrella",
+      "say": [
+       "旁白",
+       "雨伞"
+      ]
+     },
+     {
+      "id": "g",
+      "art": "mittens",
+      "say": [
+       "旁白",
+       "手套"
+      ]
+     },
+     {
+      "id": "c",
+      "art": "couplet",
+      "say": [
+       "旁白",
+       "春联"
+      ],
+      "arg": "single"
+     },
+     {
+      "id": "k",
+      "art": "kite",
+      "say": [
+       "旁白",
+       "风筝"
+      ]
+     },
+     {
+      "id": "w",
+      "art": "watermelon",
+      "say": [
+       "旁白",
+       "西瓜"
+      ]
+     }
+    ],
+    "customers": [
+     {
+      "who": {
+       "art": "oldman",
+       "arg": "#7a8fa6"
+      },
+      "want": "k",
+      "line": [
+       "旁白",
+       "王伯伯说：春天天上飞，有一根线牵着。"
+      ],
+      "thanks": [
+       "旁白",
+       "王伯伯笑了：对，是风筝！给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "kid",
+       "arg": "#e0a640"
+      },
+      "want": "w",
+      "line": [
+       "旁白",
+       "小朋友说：绿绿的皮，红红的瓤，夏天吃。"
+      ],
+      "thanks": [
+       "旁白",
+       "小朋友笑了：对，是西瓜！给你一块钱。"
+      ]
+     },
+     {
+      "who": {
+       "art": "woman",
+       "arg": "#c4726a"
+      },
+      "want": "m",
+      "line": [
+       "旁白",
+       "李阿姨说：圆圆的、甜甜的，中秋节吃。"
+      ],
+      "thanks": [
+       "旁白",
+       "李阿姨笑了：对，是月饼！给你一块钱。"
+      ]
+     }
+    ],
+    "done": [
+     "圆圆",
+     "你是猜谜小掌柜！"
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "谜语是什么呀？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "mooncake",
+      "x": 900,
+      "y": 620
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "谜语，就是不直接说名字，只说它长什么样、做什么用。"
+    ],
+    [
+     "乌龟爷爷",
+     "听一听，想一想，就能猜出来。"
+    ],
+    [
+     "乌龟爷爷",
+     "猜对了，就能把东西拿给客人啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "怎么才能猜对谜语？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "floor",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1350,
+      "y": 660,
+      "s": 0.9
+     },
+     {
+      "art": "umbrella",
+      "x": 900,
+      "y": 620
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "先听清楚：它是什么样子的，是什么颜色的，什么时候用。"
+    ],
+    [
+     "乌龟爷爷",
+     "比如“下雨天撑开”，想一想，下雨天要用什么？"
+    ],
+    [
+     "乌龟爷爷",
+     "抓住这些小线索，就能猜到啦。"
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "“冬天戴在手上，暖暖的”，是什么？"
+     ],
+     "opts": [
+      {
+       "art": "mittens",
+       "label": "手套",
+       "ok": true
+      },
+      {
+       "art": "fan",
+       "label": "扇子"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "对，是手套。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "团团",
+   "和爸爸妈妈玩猜谜：你说样子，我来猜！"
+  ],
+  "text": "和孩子玩“猜猜我要买什么”：大人说一样东西的样子或用处，不说名字，让孩子猜；再换孩子来出题。",
+  "safety": "玩的时候用安全的东西，小物件别让两岁的孩子放进嘴里。"
+ },
+ "stamp": "猜谜"
+}

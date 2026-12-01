@@ -1,0 +1,877 @@
+{
+ "id": "story-huaisubajiaolianzi",
+ "title": "怀素芭蕉练字",
+ "season": "夏",
+ "cover": {
+  "art": "banana",
+  "bg": "#e6f0d6"
+ },
+ "links": [
+  "story-wangxizhichimo",
+  "story-wangxianzhixiewanshibagangshui"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "thatchhut",
+      "x": 420,
+      "y": 640,
+      "s": 1.1,
+      "id": "hut"
+     },
+     {
+      "art": "man",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "su",
+      "arg": "#8a8a7a"
+     },
+     {
+      "art": "brush",
+      "x": 1050,
+      "y": 560,
+      "s": 0.9,
+      "id": "br"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1350,
+      "y": 660,
+      "s": 0.85,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，有个小朋友叫怀素。",
+     {
+      "do": [
+       {
+        "id": "su",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu gè xiǎo péng yǒu jiào huái sù"
+     }
+    ],
+    [
+     "旁白",
+     "他最爱写字，可是家里很穷，买不起纸。",
+     {
+      "do": [
+       {
+        "id": "su",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "没有纸，怎么写字呀？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "su",
+     "line": [
+      "旁白",
+      "怀素，爱写字的小朋友。",
+      {
+       "py": "huái sù ài xiě zì de xiǎo péng yǒu"
+      }
+     ],
+     "do": [
+      {
+       "id": "su",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "hut",
+     "line": [
+      "旁白",
+      "他家的小茅屋。"
+     ]
+    },
+    {
+     "id": "br",
+     "line": [
+      "旁白",
+      "有笔，却没有纸。"
+     ],
+     "do": [
+      {
+       "id": "br",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "banana",
+      "x": 900,
+      "y": 640,
+      "s": 0.9,
+      "id": "ban",
+      "hidden": true
+     },
+     {
+      "art": "banana",
+      "x": 1250,
+      "y": 640,
+      "s": 0.7,
+      "id": "ban2",
+      "hidden": true
+     },
+     {
+      "art": "hoe",
+      "x": 500,
+      "y": 640,
+      "s": 0.9,
+      "id": "hoe"
+     },
+     {
+      "art": "man",
+      "x": 700,
+      "y": 650,
+      "s": 1,
+      "id": "su",
+      "arg": "#8a8a7a"
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "怀素想了个办法：在院子里，种上芭蕉树！",
+     {
+      "do": [
+       {
+        "id": "ban",
+        "act": "grow"
+       }
+      ],
+      "py": "huái sù xiǎng le gè bàn fǎ zài yuàn zi lǐ zhòng shàng bā jiāo shù"
+     }
+    ],
+    [
+     "旁白",
+     "芭蕉的叶子，又大又绿，又平。",
+     {
+      "do": [
+       {
+        "id": "ban2",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "大叶子，能不能写字呀？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ban",
+     "line": [
+      "旁白",
+      "芭蕉树，叶子大大的。"
+     ],
+     "do": [
+      {
+       "id": "ban",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "hoe",
+     "line": [
+      "旁白",
+      "用锄头种树。"
+     ],
+     "do": [
+      {
+       "id": "hoe",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我看到了大叶子！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "banana",
+      "x": 1100,
+      "y": 640,
+      "s": 1,
+      "id": "ban"
+     },
+     {
+      "art": "leaf",
+      "x": 700,
+      "y": 560,
+      "s": 2,
+      "id": "lf",
+      "arg": "#6aa84f",
+      "hidden": true
+     },
+     {
+      "art": "man",
+      "x": 500,
+      "y": 650,
+      "s": 1,
+      "id": "su",
+      "arg": "#8a8a7a"
+     },
+     {
+      "art": "inkstone",
+      "x": 800,
+      "y": 630,
+      "s": 0.7,
+      "id": "ink"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1450,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "他摘下一片大叶子，放在面前。",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "蘸着墨，在叶子上，一笔一笔地写。",
+     {
+      "do": [
+       {
+        "id": "su",
+        "act": "nod"
+       },
+       {
+        "id": "ink",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "写满了，再摘一片，天天练，不停歇。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lf",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "绿绿的叶子，当成了纸！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lf",
+     "line": [
+      "旁白",
+      "叶子上，写满了字。"
+     ],
+     "do": [
+      {
+       "id": "lf",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "ban",
+     "line": [
+      "旁白",
+      "叶子摘了，还会长出来。",
+      {
+       "py": "yè zi zhāi le hái huì zhǎng chū lái"
+      }
+     ],
+     "do": [
+      {
+       "id": "ban",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "ink",
+     "line": [
+      "旁白",
+      "砚台里有墨。",
+      {
+       "py": "yàn tāi lǐ yǒu mò"
+      }
+     ],
+     "do": [
+      {
+       "id": "ink",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "banana",
+      "x": 1150,
+      "y": 640,
+      "s": 1,
+      "id": "ban"
+     },
+     {
+      "art": "man",
+      "x": 650,
+      "y": 650,
+      "s": 1,
+      "id": "su",
+      "arg": "#8a8a7a"
+     },
+     {
+      "art": "scroll",
+      "x": 900,
+      "y": 630,
+      "s": 0.8,
+      "id": "sc",
+      "hidden": true
+     },
+     {
+      "art": "brush",
+      "x": 450,
+      "y": 560,
+      "s": 0.8,
+      "id": "br"
+     },
+     {
+      "char": "tuantuan",
+      "x": 300,
+      "y": 660,
+      "s": 0.85,
+      "id": "tt"
+     },
+     {
+      "char": "turtle",
+      "x": 1480,
+      "y": 660,
+      "s": 0.7,
+      "id": "turtle"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "怀素一直练，一直练，字越写越好。",
+     {
+      "do": [
+       {
+        "id": "su",
+        "act": "nod"
+       }
+      ],
+      "py": "huái sù yì zhí liàn yì zhí liàn zì yuè xiě yuè hǎo"
+     }
+    ],
+    [
+     "旁白",
+     "后来，他成了有名的书法家，写的草书，像风一样快。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sc",
+        "act": "show"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "他住过的地方，人们还叫它“绿天庵”。",
+     "树"
+    ],
+    [
+     "乌龟爷爷",
+     "没有纸也不怕，只要肯想办法，肯练习！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "sc",
+     "line": [
+      "旁白",
+      "写好的字，卷起来。"
+     ],
+     "do": [
+      {
+       "id": "sc",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "su",
+     "line": [
+      "旁白",
+      "怀素笑了。",
+      {
+       "py": "huái sù xiào le"
+      }
+     ],
+     "do": [
+      {
+       "id": "su",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我也想办法！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "大大的芭蕉叶，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "banana",
+      "x": 500,
+      "y": 640,
+      "s": 1,
+      "id": "a"
+     },
+     {
+      "art": "inkstone",
+      "x": 900,
+      "y": 630,
+      "s": 0.9,
+      "id": "b"
+     },
+     {
+      "art": "brush",
+      "x": 1150,
+      "y": 570,
+      "s": 1,
+      "id": "c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "好大的叶子！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "sway"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "砚台。",
+      {
+       "py": "yàn tāi"
+      }
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "毛笔。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "swing"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "怀素没有纸，在什么上面写字？",
+       {
+        "py": "huái sù méi yǒu zhǐ zài shén me shàng miàn xiě zì"
+       }
+      ],
+      "opts": [
+       {
+        "art": "banana",
+        "label": "芭蕉叶",
+        "ok": true
+       },
+       {
+        "art": "bed",
+        "label": "床上"
+       },
+       {
+        "art": "cup",
+        "label": "杯子"
+       }
+      ],
+      "after": [
+       "旁白",
+       "他在芭蕉叶上写字。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "怀素是怎么得到叶子的？",
+       {
+        "py": "huái sù shì zěn me dé dào yè zi de"
+       }
+      ],
+      "opts": [
+       {
+        "text": "自己种芭蕉树",
+        "ok": true
+       },
+       {
+        "text": "从别人那里偷"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "他自己在院子里种了好多芭蕉树。",
+       {
+        "py": "tā zì jǐ zài yuàn zi lǐ zhòng le hǎo duō bā jiāo shù"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "怀素写的，是哪一种字体？",
+       {
+        "py": "huái sù xiě de shì nǎ yī zhǒng zì tǐ"
+       }
+      ],
+      "opts": [
+       {
+        "text": "草书",
+        "ok": true
+       },
+       {
+        "text": "楷书"
+       },
+       {
+        "text": "篆书"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "草书，写得又快又连贯。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "怀素是哪个朝代的人？",
+       {
+        "py": "huái sù shì nǎ ge cháo dài de rén"
+       }
+      ],
+      "opts": [
+       {
+        "text": "唐朝",
+        "ok": true
+       },
+       {
+        "text": "汉朝"
+       },
+       {
+        "text": "清朝"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "唐朝，他是有名的书法家。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "芭蕉叶是什么样子的？"
+      ],
+      "opts": [
+       {
+        "text": "又长又大又平",
+        "ok": true
+       },
+       {
+        "text": "又小又尖"
+       },
+       {
+        "text": "像针一样"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "芭蕉的叶子，可以有一个人那么长。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么芭蕉的叶子，这么大？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "banana",
+      "x": 600,
+      "y": 640,
+      "s": 0.8,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "芭蕉长在又热又湿的地方，大叶子能多晒到太阳。"
+    ],
+    [
+     "乌龟爷爷",
+     "太阳是植物的“饭”，叶子越大，吃得越多，长得越快。",
+     {
+      "py": "tài yáng shì zhí wù de fàn yè zi yuè dà chī de yuè duō zhǎng de yuè kuài"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "芭蕉的叶子，为什么会裂开，一条一条的？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 1100,
+      "y": 660,
+      "s": 1,
+      "id": "t"
+     },
+     {
+      "art": "banana",
+      "x": 600,
+      "y": 640,
+      "s": 0.8,
+      "id": "b"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "芭蕉叶又大又薄，风一吹，容易撕成一条一条。"
+    ],
+    [
+     "乌龟爷爷",
+     "这样风能从缝里穿过去，大叶子就不会被吹断。"
+    ],
+    [
+     "乌龟爷爷",
+     "我们江西夏天雨水多，芭蕉长得很好。",
+     {
+      "py": "wǒ men jiāng xī xià tiān yǔ shuǐ duō bā jiāo zhǎng de hěn hǎo"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来找一找，可以当纸的东西！"
+  ],
+  "text": "和孩子在家里找找“能写字、画画的东西”：旧报纸、纸盒、大叶子（如芭蕉叶、荷叶，只用地上掉落或家里有的）。用清水画笔在叶子上画一画，看水痕。",
+  "safety": "不要随意折别人家的树叶和花草；用清水代替墨；小朋友不要把叶子放进嘴里。"
+ },
+ "stamp": "芭蕉",
+ "module": "story",
+ "group": "古代小朋友和历史",
+ "titleLine": [
+  "旁白",
+  "怀素芭蕉练字",
+  {
+   "py": "huái sù bā jiāo liàn zì"
+  }
+ ]
+}

@@ -1,0 +1,1094 @@
+{
+ "id": "story-huangdaopo",
+ "title": "黄道婆",
+ "season": "秋",
+ "cover": {
+  "art": "cotton",
+  "bg": "#f1ece0"
+ },
+ "links": [
+  "story-sangumaolu",
+  "story-bishengzaohuozi"
+ ],
+ "titleLine": [
+  "旁白",
+  "黄道婆",
+  {
+   "py": "huáng dào pó"
+  }
+ ],
+ "stamp": "棉布",
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "woman",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "hd",
+      "arg": "#7a5a8c"
+     },
+     {
+      "art": "cotton",
+      "x": 450,
+      "y": 630,
+      "s": 1.1,
+      "id": "ct",
+      "hidden": true
+     },
+     {
+      "art": "house",
+      "x": 1250,
+      "y": 610,
+      "s": 0.9,
+      "id": "hs"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "很久以前，松江有位婆婆，叫黄道婆。",
+     {
+      "do": [
+       {
+        "id": "hd",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián sōng jiāng yǒu wèi pó po jiào huáng dào pó"
+     }
+    ],
+    [
+     "旁白",
+     "她年轻的时候，去了很远很远的南方海边。",
+     {
+      "do": [
+       {
+        "id": "hd",
+        "act": "walk",
+        "dx": 150
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "她在那里，学会了怎么把棉花，变成布。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ct",
+        "act": "show"
+       }
+      ],
+      "py": "tā zài nà lǐ xué huì le zěn me bǎ mián huā biàn chéng bù"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "hd",
+     "line": [
+      "旁白",
+      "这位是黄道婆。",
+      {
+       "py": "zhè wèi shì huáng dào pó"
+      }
+     ],
+     "do": [
+      {
+       "id": "hd",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "ct",
+     "line": [
+      "旁白",
+      "白白软软的棉花。"
+     ],
+     "do": [
+      {
+       "id": "ct",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "棉花，像一朵朵小白云！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "field",
+    "items": [
+     {
+      "art": "cotton",
+      "x": 560,
+      "y": 630,
+      "s": 1.3,
+      "id": "ct"
+     },
+     {
+      "art": "woman",
+      "x": 900,
+      "y": 650,
+      "s": 1,
+      "id": "hd",
+      "arg": "#7a5a8c"
+     },
+     {
+      "art": "hill",
+      "x": 1300,
+      "y": 640,
+      "s": 0.9,
+      "id": "hl"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "棉花，是从棉花桃里长出来的。",
+     {
+      "do": [
+       {
+        "id": "ct",
+        "act": "grow"
+       }
+      ],
+      "py": "mián huā shì cóng mián huā táo lǐ zhǎng chū lái de"
+     }
+    ],
+    [
+     "旁白",
+     "摘下来，轻轻软软，像一团雪。",
+     {
+      "do": [
+       {
+        "id": "hd",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "可是，这团棉花，要怎么穿在身上呢？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "ct",
+     "line": [
+      "旁白",
+      "摸一摸，软软的。"
+     ],
+     "do": [
+      {
+       "id": "ct",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "hd",
+     "line": [
+      "旁白",
+      "黄道婆，在摘棉花。",
+      {
+       "py": "huáng dào pó zài zhāi mián huā"
+      }
+     ],
+     "do": [
+      {
+       "id": "hd",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "我想摸摸看！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "loom",
+      "x": 800,
+      "y": 640,
+      "s": 1.2,
+      "id": "lm"
+     },
+     {
+      "art": "woman",
+      "x": 1250,
+      "y": 650,
+      "s": 1,
+      "id": "hd",
+      "arg": "#7a5a8c"
+     },
+     {
+      "art": "cotton",
+      "x": 440,
+      "y": 630,
+      "s": 1,
+      "id": "ct"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     },
+     {
+      "art": "spinningwheel",
+      "x": 1000,
+      "y": 640,
+      "s": 1.0,
+      "id": "sw"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "先把棉花里的籽挑出来，把棉花弹松。",
+     {
+      "do": [
+       {
+        "id": "ct",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "再把棉花，搓成一根一根细细的线。",
+     {
+      "do": [
+       {
+        "id": "hd",
+        "act": "swing"
+       },
+       {
+        "id": "sw",
+        "act": "spin"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "最后，在织布机上，一梭一梭，织成布。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "lm",
+        "act": "shake"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "lm",
+     "line": [
+      "旁白",
+      "织布机，吱呀吱呀。"
+     ],
+     "do": [
+      {
+       "id": "lm",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ct",
+     "line": [
+      "旁白",
+      "软软的棉花。"
+     ],
+     "do": [
+      {
+       "id": "ct",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "线变成布啦！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "sw",
+     "line": [
+      "旁白",
+      "纺车，嗡嗡嗡，纺出线。"
+     ],
+     "do": [
+      {
+       "id": "sw",
+       "act": "spin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "woman",
+      "x": 700,
+      "y": 650,
+      "s": 1,
+      "id": "hd",
+      "arg": "#7a5a8c"
+     },
+     {
+      "art": "loom",
+      "x": 1100,
+      "y": 640,
+      "s": 1.1,
+      "id": "lm"
+     },
+     {
+      "art": "woman",
+      "x": 450,
+      "y": 650,
+      "s": 0.9,
+      "id": "nb",
+      "arg": "#c2563a"
+     },
+     {
+      "art": "coat",
+      "x": 1380,
+      "y": 600,
+      "s": 1,
+      "id": "ct2",
+      "hidden": true
+     },
+     {
+      "char": "tuantuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.7,
+      "id": "tt"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1500,
+      "y": 660,
+      "s": 0.7,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "后来，黄道婆回到了松江老家。",
+     {
+      "do": [
+       {
+        "id": "hd",
+        "act": "walk",
+        "dx": 100
+       }
+      ],
+      "py": "hòu lái huáng dào pó huí dào le sōng jiāng lǎo jiā"
+     }
+    ],
+    [
+     "旁白",
+     "她把学会的办法，教给了乡亲们。",
+     {
+      "do": [
+       {
+        "id": "nb",
+        "act": "nod"
+       }
+      ],
+      "py": "tā bǎ xué huì de bàn fǎ jiāo gěi le xiāng qīn men"
+     }
+    ],
+    [
+     "旁白",
+     "大家织出了漂亮的布，做成了暖暖的衣裳。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "ct2",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "hd",
+     "line": [
+      "旁白",
+      "黄道婆，一个字一个字地教。",
+      {
+       "py": "huáng dào pó yí gè zì yí gè zì de jiāo"
+      }
+     ],
+     "do": [
+      {
+       "id": "hd",
+       "act": "nod"
+      }
+     ]
+    },
+    {
+     "id": "lm",
+     "line": [
+      "旁白",
+      "织布机，一直在响。"
+     ],
+     "do": [
+      {
+       "id": "lm",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ct2",
+     "line": [
+      "旁白",
+      "棉布做的衣裳，暖暖的。"
+     ],
+     "do": [
+      {
+       "id": "ct2",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "char": "turtle",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "turtle"
+     },
+     {
+      "art": "coat",
+      "x": 500,
+      "y": 600,
+      "s": 1.1,
+      "id": "co",
+      "arg": "#c2563a"
+     },
+     {
+      "art": "cotton",
+      "x": 1150,
+      "y": 630,
+      "s": 1,
+      "id": "ct"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "棉布又软又暖，从那以后，很多人都穿上了。",
+     {
+      "do": [
+       {
+        "id": "co",
+        "act": "glow"
+       }
+      ],
+      "py": "mián bù yòu ruǎn yòu nuǎn cóng nà yǐ hòu hěn duō rén dōu chuān shàng le"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "松江的棉布，后来很有名。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "turtle",
+        "act": "nod"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "你身上穿的衣服，是不是也有棉花做的？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "co",
+     "line": [
+      "旁白",
+      "暖暖的棉衣。"
+     ],
+     "do": [
+      {
+       "id": "co",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ct",
+     "line": [
+      "旁白",
+      "棉花。"
+     ],
+     "do": [
+      {
+       "id": "ct",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "turtle",
+     "line": [
+      "乌龟爷爷",
+      "摸摸你的衣服。"
+     ],
+     "do": [
+      {
+       "id": "turtle",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "棉花、织布机、衣服，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "cotton",
+      "x": 450,
+      "y": 630,
+      "s": 1.1,
+      "id": "a"
+     },
+     {
+      "art": "loom",
+      "x": 850,
+      "y": 640,
+      "s": 1.1,
+      "id": "b"
+     },
+     {
+      "art": "coat",
+      "x": 1200,
+      "y": 600,
+      "s": 1.1,
+      "id": "c",
+      "arg": "#c2563a"
+     },
+     {
+      "art": "woman",
+      "x": 1400,
+      "y": 650,
+      "s": 0.9,
+      "id": "e",
+      "arg": "#7a5a8c"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "软软的棉花。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "织布机，吱呀吱呀。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "暖暖的衣服。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "这是黄道婆。",
+      {
+       "py": "zhè shì huáng dào pó"
+      }
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "wave"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "order",
+    "intro": [
+     "圆圆",
+     "棉花是怎么变成衣服的？排一排！"
+    ],
+    "cards": [
+     {
+      "art": "cotton",
+      "line": [
+       "旁白",
+       "摘下白白的棉花。"
+      ]
+     },
+     {
+      "art": "spinningwheel",
+      "line": [
+       "旁白",
+       "在纺车上搓成线，再织成布。"
+      ]
+     },
+     {
+      "art": "coat",
+      "line": [
+       "旁白",
+       "做成暖暖的衣服。"
+      ]
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "黄道婆，真能干！",
+     {
+      "py": "huáng dào pó zhēn néng gàn"
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "棉花摸起来，是什么感觉？",
+       {
+        "py": "mián huā mō qǐ lái shì shén me gǎn jué"
+       }
+      ],
+      "opts": [
+       {
+        "text": "软软的",
+        "ok": true
+       },
+       {
+        "text": "硬硬的"
+       },
+       {
+        "text": "扎扎的"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "软软的，暖暖的。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "黄道婆是哪里人？",
+      {
+       "py": "huáng dào pó shì nǎ lǐ rén"
+      }
+     ],
+     "opts": [
+      {
+       "text": "松江",
+       "ok": true
+      },
+      {
+       "text": "北京"
+      },
+      {
+       "text": "四川"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "松江，就是现在的上海一带。"
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "黄道婆去海南，学会了什么？",
+      {
+       "py": "huáng dào pó qù hǎi nán xué huì le shén me"
+      }
+     ],
+     "opts": [
+      {
+       "text": "纺棉织布",
+       "ok": true
+      },
+      {
+       "text": "造纸"
+      },
+      {
+       "text": "做瓷器"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "她跟那里的人，学会了纺棉、织布。",
+      {
+       "py": "tā gēn nà lǐ de rén xué huì le fǎng mián zhī bù"
+      }
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "黄道婆是哪个朝代的人？",
+      {
+       "py": "huáng dào pó shì nǎ ge cháo dài de rén"
+      }
+     ],
+     "opts": [
+      {
+       "text": "元朝",
+       "ok": true
+      },
+      {
+       "text": "秦朝"
+      },
+      {
+       "text": "清朝"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "元朝，大约七百多年前。",
+      {
+       "py": "yuán cháo dà yuē qī bǎi duō nián qián"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "棉线是从哪里来的？"
+     ],
+     "opts": [
+      {
+       "text": "棉花",
+       "ok": true
+      },
+      {
+       "text": "蚕茧"
+      },
+      {
+       "text": "竹子"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "棉花搓成线。蚕茧抽出来的是丝。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么棉衣这么暖？",
+    {
+     "py": "wèi shén me mián yī zhè me nuǎn"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "cotton",
+      "x": 800,
+      "y": 630,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "棉花软软的，里面藏着很多小小的空隙。",
+     {
+      "py": "mián huā ruǎn ruǎn de lǐ miàn cáng zhe hěn duō xiǎo xiǎo de kòng xì"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "空隙里装着空气，把我们身上的热气留住。",
+     {
+      "py": "kòng xì lǐ zhuāng zhe kōng qì bǎ wǒ men shēn shàng de rè qì liú zhù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "所以棉衣暖暖的。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么棉花能搓成线？",
+    {
+     "py": "wèi shén me mián huā néng cuō chéng xiàn"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "floor",
+    "items": [
+     {
+      "art": "cotton",
+      "x": 800,
+      "y": 630,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "棉花是很多很细很细的小纤维。"
+    ],
+    [
+     "乌龟爷爷",
+     "把纤维拉长，再拧一拧，纤维互相抱紧，就变成了一根线。",
+     {
+      "py": "bǎ xiān wéi lā cháng zài níng yī níng xiān wéi hù xiāng bào jǐn jiù biàn chéng le yī gēn xiàn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "线一根一根交叉地织在一起，就是布。",
+     {
+      "py": "xiàn yī gēn yī gēn jiāo chā de zhī zài yì qǐ jiù shì bù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "黄道婆还改进了工具，让纺线织布又快又好。",
+     {
+      "py": "huáng dào pó hái gǎi jìn le gōng jù ràng fǎng xiàn zhī bù yòu kuài yòu hǎo"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们来摸摸棉花，搓搓线！"
+  ],
+  "text": "找一团脱脂棉花，让孩子摸一摸、闻一闻。再拉出一小缕，大人帮着一边拉一边拧，看棉花变成一根细线，一拽还不容易断。再看看衣服的布面，找找一根一根的线。",
+  "safety": "棉花、线头别放进嘴里或鼻子里（两岁的孩子大人全程看着）；线别缠在手指和脖子上；不用剪刀，或由大人剪。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}

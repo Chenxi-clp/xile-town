@@ -1,0 +1,739 @@
+{
+ "id": "idiom-yiwangwuji",
+ "module": "idiom",
+ "title": "一望无际",
+ "group": "颜色",
+ "cover": {
+  "art": "paddy",
+  "bg": "#eaf1cc"
+ },
+ "links": [
+  "poem-dengguanquelou",
+  "poem-chileige",
+  "idiom-qingshanlvshui"
+ ],
+ "titleLine": [
+  "旁白",
+  "一望无际",
+  {
+   "py": "yī wàng wú jì"
+  }
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "field",
+    "items": [
+     {
+      "art": "paddy",
+      "x": 300,
+      "y": 545,
+      "s": 1.0,
+      "id": "f1",
+      "hidden": true
+     },
+     {
+      "art": "paddy",
+      "x": 900,
+      "y": 540,
+      "s": 1.0,
+      "id": "f2",
+      "hidden": true
+     },
+     {
+      "art": "paddy",
+      "x": 1500,
+      "y": 545,
+      "s": 1.0,
+      "id": "f3",
+      "hidden": true
+     },
+     {
+      "art": "paddy",
+      "x": 200,
+      "y": 625,
+      "s": 1.2,
+      "id": "f4",
+      "hidden": true
+     },
+     {
+      "art": "paddy",
+      "x": 920,
+      "y": 630,
+      "s": 1.2,
+      "id": "f5",
+      "hidden": true
+     },
+     {
+      "art": "paddy",
+      "x": 1640,
+      "y": 625,
+      "s": 1.2,
+      "id": "f6",
+      "hidden": true
+     },
+     {
+      "art": "sun",
+      "x": 1300,
+      "y": 200,
+      "s": 0.8,
+      "id": "su"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 500,
+      "y": 665,
+      "s": 0.95,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 720,
+      "y": 668,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "田里的稻苗，一片连着一片。",
+     {
+      "do": [
+       {
+        "id": "f1",
+        "act": "grow"
+       },
+       {
+        "id": "f2",
+        "act": "grow"
+       },
+       {
+        "id": "f3",
+        "act": "grow"
+       },
+       {
+        "id": "f4",
+        "act": "grow"
+       },
+       {
+        "id": "f5",
+        "act": "grow"
+       },
+       {
+        "id": "f6",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "看呀看，看不到边，这就是一望无际。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       },
+       {
+        "id": "tt",
+        "act": "jump"
+       }
+      ],
+      "py": "kàn ya kàn kàn bú dào biān zhè jiù shì yī wàng wú jì"
+     }
+    ],
+    [
+     "圆圆",
+     "“际”就是边，一眼望不到边。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "f2",
+     "line": [
+      "旁白",
+      "绿绿的稻田。"
+     ],
+     "do": [
+      {
+       "id": "f2",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "su",
+     "line": [
+      "团团",
+      "太阳照着田野。"
+     ],
+     "do": [
+      {
+       "id": "su",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我踮起脚看！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "water": 430,
+    "ground": false,
+    "items": [
+     {
+      "art": "sailboat",
+      "x": 900,
+      "y": 540,
+      "s": 0.8,
+      "id": "bt",
+      "hidden": true
+     },
+     {
+      "art": "gull",
+      "x": 1180,
+      "y": 500,
+      "s": 1.0,
+      "id": "gl",
+      "hidden": true
+     },
+     {
+      "art": "stonebridge",
+      "x": 350,
+      "y": 690,
+      "s": 1.4,
+      "id": "br"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 280,
+      "y": 570,
+      "s": 0.85,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 450,
+      "y": 575,
+      "s": 0.7,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "我们来到鄱阳湖边，水面好宽好宽。",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wave"
+       },
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "圆圆",
+     "一望无际，小船变得小小的！",
+     {
+      "do": [
+       {
+        "id": "bt",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "gl",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ],
+      "py": "yī wàng wú jì xiǎo chuán biàn de xiǎo xiǎo de"
+     }
+    ],
+    [
+     "团团",
+     "那一边在哪里呀？",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "形容地方非常辽阔，就用一望无际。",
+     "树",
+     {
+      "py": "xíng róng dì fāng fēi cháng liáo kuò jiù yòng yī wàng wú jì"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bt",
+     "line": [
+      "旁白",
+      "小船在远处。"
+     ],
+     "do": [
+      {
+       "id": "bt",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "gl",
+     "line": [
+      "圆圆",
+      "水鸟飞来啦。"
+     ],
+     "do": [
+      {
+       "id": "gl",
+       "act": "bounce"
+      }
+     ]
+    },
+    {
+     "id": "br",
+     "line": [
+      "旁白",
+      "桥上看得远。",
+      {
+       "py": "qiáo shàng kàn de yuǎn"
+      }
+     ],
+     "do": [
+      {
+       "id": "br",
+       "act": "glow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "宽宽的地方，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "field",
+    "items": [
+     {
+      "art": "paddy",
+      "x": 380,
+      "y": 640,
+      "s": 1.0,
+      "id": "a"
+     },
+     {
+      "art": "sea",
+      "x": 980,
+      "y": 640,
+      "s": 1.0,
+      "id": "b"
+     },
+     {
+      "art": "sailboat",
+      "x": 990,
+      "y": 600,
+      "s": 0.7,
+      "id": "c"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 665,
+      "s": 0.85,
+      "id": "tt"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "大稻田。"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "圆圆",
+      "大海水。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "旁白",
+      "小帆船。"
+     ],
+     "do": [
+      {
+       "id": "c",
+       "act": "swing"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "好大呀！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪个地方能说一望无际？",
+       {
+        "py": "nǎ ge dì fāng néng shuō yī wàng wú jì"
+       }
+      ],
+      "opts": [
+       {
+        "art": "sea",
+        "label": "大海",
+        "ok": true
+       },
+       {
+        "art": "bowl",
+        "label": "小碗"
+       },
+       {
+        "art": "rabbithole",
+        "label": "兔子洞"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "大海看不到边。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "一望无际的“际”，是什么意思？",
+       {
+        "py": "yī wàng wú jì de jì shì shén me yì si"
+       }
+      ],
+      "opts": [
+       {
+        "text": "边",
+        "ok": true
+       },
+       {
+        "text": "花"
+       }
+      ],
+      "after": [
+       "团团",
+       "际，就是边。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "record": true,
+    "intro": [
+     "圆圆",
+     "跟我一起读一读吧！"
+    ],
+    "lines": [
+     [
+      "旁白读诗",
+      "一望无际",
+      {
+       "py": "yī wàng wú jì"
+      }
+     ],
+     [
+      "旁白读诗",
+      "稻田一望无际。",
+      {
+       "py": "dào tián yī wàng wú jì"
+      }
+     ]
+    ]
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "乌龟爷爷",
+       "一望无际，形容什么？",
+       {
+        "py": "yī wàng wú jì xíng róng shén me"
+       }
+      ],
+      "opts": [
+       {
+        "text": "广阔",
+        "ok": true
+       },
+       {
+        "text": "很窄"
+       },
+       {
+        "text": "很高"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "形容非常辽阔。"
+      ]
+     },
+     {
+      "q": [
+       "乌龟爷爷",
+       "中国最大的淡水湖，是哪一个？"
+      ],
+      "opts": [
+       {
+        "text": "鄱阳湖",
+        "ok": true
+       },
+       {
+        "text": "西湖"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "是我们江西的鄱阳湖。"
+      ]
+     },
+     {
+      "q": [
+       "圆圆",
+       "哪一句话用对了一望无际？",
+       {
+        "py": "nǎ yī jù huà yòng duì le yī wàng wú jì"
+       }
+      ],
+      "opts": [
+       {
+        "art": "rapeseed",
+        "label": "油菜花田一望无际",
+        "ok": true
+       },
+       {
+        "art": "teapot",
+        "label": "茶壶一望无际"
+       },
+       {
+        "art": "smalldoor",
+        "label": "小门洞一望无际"
+       }
+      ],
+      "after": [
+       "圆圆",
+       "又宽又远看不到边，才这么说。"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "怎样能看得更远？",
+    {
+     "py": "zěn yàng néng kàn de gèng yuǎn"
+    }
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "pavilion",
+      "x": 620,
+      "y": 620,
+      "s": 0.8,
+      "id": "pv"
+     },
+     {
+      "art": "tower",
+      "x": 920,
+      "y": 620,
+      "s": 1.2,
+      "id": "tw"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "站在地上，树和房子会挡住眼睛。"
+    ],
+    [
+     "乌龟爷爷",
+     "爬到高高的楼上，挡着的东西就少了。"
+    ],
+    [
+     "乌龟爷爷",
+     "所以站得高，看得远。",
+     {
+      "py": "suǒ yǐ zhàn de gāo kàn de yuǎn"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么看不到大海的那一边？"
+   ],
+   "scene": {
+    "sky": "day",
+    "mountains": false,
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sea",
+      "x": 720,
+      "y": 630,
+      "s": 1.4,
+      "id": "se"
+     },
+     {
+      "art": "sailboat",
+      "x": 720,
+      "y": 570,
+      "s": 0.8,
+      "id": "bt"
+     },
+     {
+      "char": "turtle",
+      "x": 1320,
+      "y": 655,
+      "s": 0.9,
+      "id": "tu"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "大海太宽了，对岸离得非常远。",
+     {
+      "py": "dà hǎi tài kuān le duì àn lí de fēi cháng yuǎn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "而且我们住的地球，是一个大大的球。"
+    ],
+    [
+     "乌龟爷爷",
+     "海面跟着地球弯下去，远处就被挡住了。"
+    ],
+    [
+     "乌龟爷爷",
+     "船开远了，常常先看不见下面的船身。"
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "我们去看看宽宽的地方吧！"
+  ],
+  "text": "带孩子到田野、湖边或楼顶看远处，让他用手搭个“小望远镜”，说说最远看到了什么。再画一张一望无际的田野。",
+  "safety": "登高要在有栏杆的地方、大人抱好看好；水边牵紧手。"
+ },
+ "stamp": "无际"
+}

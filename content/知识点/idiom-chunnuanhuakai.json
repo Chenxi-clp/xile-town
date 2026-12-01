@@ -1,0 +1,713 @@
+{
+ "id": "idiom-chunnuanhuakai",
+ "module": "idiom",
+ "title": "春暖花开",
+ "group": "季节",
+ "season": "春",
+ "cover": {
+  "art": "peachblossom",
+  "bg": "#fde7ee"
+ },
+ "links": [
+  "jieqi-chunfen",
+  "poem-juejux",
+  "idiom-chunhuidadi"
+ ],
+ "titleLine": [
+  "旁白",
+  "春暖花开"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sun",
+      "id": "sun",
+      "x": 1300,
+      "y": 200,
+      "s": 0.9,
+      "hidden": true
+     },
+     {
+      "art": "peachblossom",
+      "id": "pb",
+      "x": 300,
+      "y": 600,
+      "s": 1.0,
+      "hidden": true
+     },
+     {
+      "art": "rapeseed",
+      "id": "r1",
+      "x": 620,
+      "y": 630,
+      "s": 1.2,
+      "hidden": true
+     },
+     {
+      "art": "rapeseed",
+      "id": "r2",
+      "x": 740,
+      "y": 650,
+      "s": 1.1,
+      "hidden": true
+     },
+     {
+      "art": "flowers",
+      "id": "fl",
+      "x": 1350,
+      "y": 640,
+      "s": 1.4,
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 940,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 1120,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "太阳暖暖的，春天来啦！",
+     {
+      "do": [
+       {
+        "id": "sun",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "桃花开了，油菜花也开了。",
+     {
+      "do": [
+       {
+        "id": "pb",
+        "act": "grow"
+       },
+       {
+        "id": "r1",
+        "act": "grow"
+       },
+       {
+        "id": "r2",
+        "act": "grow"
+       },
+       {
+        "id": "fl",
+        "act": "grow"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "天气暖和，花儿开放，叫春暖花开。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "sun",
+        "act": "glow"
+       }
+      ]
+     }
+    ],
+    [
+     "团团",
+     "好香呀！",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "nod"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pb",
+     "line": [
+      "旁白",
+      "粉粉的桃花。"
+     ]
+    },
+    {
+     "id": "r1",
+     "line": [
+      "圆圆",
+      "黄黄的油菜花。"
+     ]
+    },
+    {
+     "id": "sun",
+     "line": [
+      "旁白",
+      "太阳暖洋洋。"
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "willow",
+      "id": "wl",
+      "x": 220,
+      "y": 600,
+      "s": 1.0
+     },
+     {
+      "art": "rapeseed",
+      "id": "r1",
+      "x": 1350,
+      "y": 640,
+      "s": 1.2
+     },
+     {
+      "art": "butterfly",
+      "id": "bf",
+      "x": 1100,
+      "y": 350,
+      "s": 1.5,
+      "hidden": true
+     },
+     {
+      "art": "kite",
+      "id": "kt",
+      "x": 700,
+      "y": 310,
+      "s": 1.0,
+      "hidden": true
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 520,
+      "y": 660,
+      "s": 1.0,
+      "wear": [
+       "coat"
+      ]
+     },
+     {
+      "char": "tuantuan",
+      "id": "tt",
+      "x": 900,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "圆圆",
+     "脱掉厚棉袄，真轻快！",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "wear",
+        "what": "coat",
+        "on": false
+       },
+       {
+        "id": "yy",
+        "act": "jump"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "我们去田野里放风筝。",
+     {
+      "do": [
+       {
+        "id": "kt",
+        "act": "show"
+       },
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "kite"
+       },
+       {
+        "id": "kt",
+        "act": "swing"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "蝴蝶也飞出来玩啦。",
+     {
+      "do": [
+       {
+        "id": "bf",
+        "act": "enter",
+        "from": "right"
+       },
+       {
+        "id": "bf",
+        "act": "bounce"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "春暖花开，最适合出门看风景。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "wave"
+       }
+      ]
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这就是成语“春暖花开”。"
+    ],
+    [
+     "乌龟爷爷",
+     "意思是春天暖和，百花盛开。",
+     "苗树"
+    ],
+    [
+     "乌龟爷爷",
+     "人们常用它来说春天好风景，比如春暖花开，我们去郊游。",
+     "苗树"
+    ]
+   ],
+   "hot": [
+    {
+     "id": "kt",
+     "line": [
+      "圆圆",
+      "风筝飞高高！"
+     ]
+    },
+    {
+     "id": "bf",
+     "line": [
+      "团团",
+      "蝴蝶！"
+     ]
+    },
+    {
+     "id": "wl",
+     "line": [
+      "旁白",
+      "柳条绿绿的。"
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "春天到啦，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "peachblossom",
+      "id": "a",
+      "x": 320,
+      "y": 610,
+      "s": 1.0
+     },
+     {
+      "art": "rapeseed",
+      "id": "b",
+      "x": 650,
+      "y": 630,
+      "s": 1.6
+     },
+     {
+      "art": "butterfly",
+      "id": "c",
+      "x": 950,
+      "y": 380,
+      "s": 1.8
+     },
+     {
+      "art": "swallow",
+      "id": "d",
+      "x": 1280,
+      "y": 280,
+      "s": 1.5
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "旁白",
+      "桃花。"
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "油菜花。"
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "团团",
+      "蝴蝶飞！"
+     ]
+    },
+    {
+     "id": "d",
+     "line": [
+      "圆圆",
+      "小燕子。"
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "哪一个，是春暖花开？"
+      ],
+      "opts": [
+       {
+        "art": "peachblossom",
+        "label": "花儿开了",
+        "ok": true
+       },
+       {
+        "art": "snowman",
+        "label": "堆雪人"
+       },
+       {
+        "art": "maple",
+        "label": "红枫叶"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，花开了，天暖了，是春天。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "让草地开满花。"
+    ],
+    "targets": [
+     {
+      "id": "g",
+      "art": "grass",
+      "x": 800,
+      "y": 540,
+      "s": 3.0
+     }
+    ],
+    "pieces": [
+     {
+      "art": "flowers",
+      "to": "g",
+      "line": [
+       "旁白",
+       "小花开啦。"
+      ]
+     },
+     {
+      "art": "rapeseed",
+      "to": "g",
+      "line": [
+       "旁白",
+       "油菜花开啦。"
+      ]
+     },
+     {
+      "art": "butterfly",
+      "to": "g",
+      "line": [
+       "旁白",
+       "蝴蝶来啦。"
+      ]
+     }
+    ],
+    "done": [
+     "旁白",
+     "春暖花开，真好看！"
+    ],
+    "scene": {
+     "sky": "spring",
+     "mountains": "green",
+     "ground": "grass",
+     "items": []
+    }
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "春暖花开"
+     ]
+    ],
+    "record": true
+   }
+  ],
+  "tree": [
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "圆圆",
+       "春暖花开，说的是哪个季节？"
+      ],
+      "opts": [
+       {
+        "text": "春天",
+        "ok": true
+       },
+       {
+        "text": "秋天"
+       },
+       {
+        "text": "冬天"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "天气暖了，百花开了，是春天。"
+      ]
+     },
+     {
+      "q": [
+       "团团",
+       "春分前后，我们江西田里什么花多？"
+      ],
+      "opts": [
+       {
+        "art": "rapeseed",
+        "label": "油菜花",
+        "ok": true
+       },
+       {
+        "art": "chrysanthemum",
+        "label": "菊花"
+       }
+      ],
+      "after": [
+       "旁白",
+       "对，黄灿灿的油菜花。"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "readalong",
+    "lines": [
+     [
+      "旁白读诗",
+      "春暖花开"
+     ]
+    ],
+    "record": true
+   }
+  ]
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "为什么春天花儿开得多？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "sun",
+      "id": "s",
+      "x": 1000,
+      "y": 240,
+      "s": 1.0
+     },
+     {
+      "art": "rapeseed",
+      "id": "r",
+      "x": 600,
+      "y": 630,
+      "s": 1.6
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "春天太阳照得久了，天气暖和了。"
+    ],
+    [
+     "乌龟爷爷",
+     "雨水也多起来，花草喝得饱饱的。"
+    ],
+    [
+     "乌龟爷爷",
+     "很多花就赶着开放啦。"
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "蜜蜂为什么爱找花？"
+   ],
+   "scene": {
+    "sky": "spring",
+    "mountains": "green",
+    "ground": "grass",
+    "items": [
+     {
+      "art": "rapeseed",
+      "id": "r",
+      "x": 620,
+      "y": 630,
+      "s": 1.6
+     },
+     {
+      "art": "bee",
+      "id": "b",
+      "x": 820,
+      "y": 370,
+      "s": 1.4
+     },
+     {
+      "char": "yuanyuan",
+      "id": "yy",
+      "x": 350,
+      "y": 660,
+      "s": 1.0
+     },
+     {
+      "char": "turtle",
+      "id": "turtle",
+      "x": 1250,
+      "y": 660,
+      "s": 1.0
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "花里有甜甜的花蜜，还有花粉。"
+    ],
+    [
+     "乌龟爷爷",
+     "蜜蜂来采蜜，身上沾了花粉。"
+    ],
+    [
+     "乌龟爷爷",
+     "它飞到另一朵花上，帮花传了粉。",
+     {
+      "py": "tā fēi dào lìng yī duǒ huā shàng bāng huā chuán le fěn"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "传了粉，花才能结出种子。",
+     {
+      "py": "chuán le fěn huā cái néng jiē chū zhǒng zi"
+     }
+    ]
+   ],
+   "qs": [
+    {
+     "q": [
+      "团团",
+      "蜜蜂帮花做什么？"
+     ],
+     "opts": [
+      {
+       "text": "传花粉",
+       "ok": true
+      },
+      {
+       "text": "浇水"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "蜜蜂帮花传花粉。"
+     ]
+    }
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "出门找一找，哪里的花开了？"
+  ],
+  "text": "春天带孩子出门找三种不同颜色的花，看一看、闻一闻，回家画下来。现在不是春天的话，先看看图片说一说。",
+  "safety": "花只看不摘不放嘴里；看到蜜蜂不要用手抓。花粉过敏的孩子少靠近。"
+ },
+ "stamp": "春暖"
+}

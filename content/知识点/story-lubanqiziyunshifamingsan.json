@@ -1,0 +1,817 @@
+{
+ "id": "story-lubanqiziyunshifamingsan",
+ "title": "鲁班妻子云氏发明伞",
+ "season": "夏",
+ "cover": {
+  "art": "umbrella",
+  "bg": "#e6eef2"
+ },
+ "links": [
+  "story-lubanzaoju",
+  "story-liuanyudoufu"
+ ],
+ "titleLine": [
+  "旁白",
+  "鲁班妻子云氏发明伞",
+  {
+   "py": "lǔ bān qī zǐ yún shì fā míng sǎn"
+  }
+ ],
+ "stamp": "雨伞",
+ "bands": [
+  "sprout",
+  "seedling",
+  "tree"
+ ],
+ "story": [
+  {
+   "scene": {
+    "sky": "rain",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "rain",
+    "items": [
+     {
+      "art": "pavilion",
+      "x": 1000,
+      "y": 620,
+      "s": 1,
+      "id": "pv"
+     },
+     {
+      "art": "man",
+      "x": 700,
+      "y": 650,
+      "s": 1,
+      "id": "lb",
+      "arg": "#8a5a3a"
+     },
+     {
+      "art": "woman",
+      "x": 450,
+      "y": 650,
+      "s": 1,
+      "id": "ys",
+      "arg": "#c2563a"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "哗啦哗啦，下雨了。",
+     {
+      "do": [
+       {
+        "id": "ys",
+        "act": "shiver"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "很久以前，有个巧匠，叫鲁班，他的妻子，叫云氏。",
+     {
+      "do": [
+       {
+        "id": "lb",
+        "act": "wave"
+       }
+      ],
+      "py": "hěn jiǔ yǐ qián yǒu gè qiǎo jiàng jiào lǔ bān tā de qī zǐ jiào yún shì"
+     }
+    ],
+    [
+     "旁白",
+     "鲁班会盖亭子，让路上的人，躲雨。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "pv",
+        "act": "glow"
+       }
+      ],
+      "py": "lǔ bān huì gài tíng zi ràng lù shàng de rén duǒ yǔ"
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "pv",
+     "line": [
+      "旁白",
+      "亭子，下雨天能躲雨。"
+     ],
+     "do": [
+      {
+       "id": "pv",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "lb",
+     "line": [
+      "旁白",
+      "这位是鲁班。",
+      {
+       "py": "zhè wèi shì lǔ bān"
+      }
+     ],
+     "do": [
+      {
+       "id": "lb",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "id": "ys",
+     "line": [
+      "旁白",
+      "这位是云氏。",
+      {
+       "py": "zhè wèi shì yún shì"
+      }
+     ],
+     "do": [
+      {
+       "id": "ys",
+       "act": "nod"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "rain",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "rain",
+    "items": [
+     {
+      "art": "woman",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "ys",
+      "arg": "#c2563a"
+     },
+     {
+      "art": "bamboo",
+      "x": 450,
+      "y": 620,
+      "s": 1,
+      "id": "bb"
+     },
+     {
+      "art": "umbrella",
+      "x": 1100,
+      "y": 560,
+      "s": 1,
+      "id": "um",
+      "hidden": true
+     },
+     {
+      "art": "pavilion",
+      "x": 1400,
+      "y": 620,
+      "s": 0.8,
+      "id": "pv"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 250,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1420,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "云氏想：要是亭子，能带着走就好了。",
+     {
+      "do": [
+       {
+        "id": "ys",
+        "act": "nod"
+       }
+      ],
+      "py": "yún shì xiǎng yào shì tíng zi néng dài zhe zǒu jiù hǎo le"
+     }
+    ],
+    [
+     "旁白",
+     "她用竹条，做了一个小小的亭子架。",
+     {
+      "do": [
+       {
+        "id": "bb",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "上面再蒙上一块布，一撑，就开了。",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "um",
+        "act": "show"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "bb",
+     "line": [
+      "旁白",
+      "竹条，又轻又有韧劲。"
+     ],
+     "do": [
+      {
+       "id": "bb",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "um",
+     "line": [
+      "旁白",
+      "撑开，就是一把伞。"
+     ],
+     "do": [
+      {
+       "id": "um",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "ys",
+     "line": [
+      "旁白",
+      "云氏，想了个好办法。",
+      {
+       "py": "yún shì xiǎng le gè hǎo bàn fǎ"
+      }
+     ],
+     "do": [
+      {
+       "id": "ys",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": {
+    "sky": "rain",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "rain",
+    "items": [
+     {
+      "art": "woman",
+      "x": 800,
+      "y": 650,
+      "s": 1,
+      "id": "ys",
+      "arg": "#c2563a"
+     },
+     {
+      "art": "umbrella",
+      "x": 800,
+      "y": 540,
+      "s": 1.2,
+      "id": "um"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 450,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     },
+     {
+      "char": "tuantuan",
+      "x": 1150,
+      "y": 660,
+      "s": 0.8,
+      "id": "tt"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "旁白",
+     "伞一撑，雨点打在伞上，滴滴答答。",
+     {
+      "do": [
+       {
+        "id": "um",
+        "act": "shake"
+       }
+      ]
+     }
+    ],
+    [
+     "旁白",
+     "雨都被挡住了，身上干干的。",
+     {
+      "do": [
+       {
+        "id": "tt",
+        "act": "hold",
+        "what": "umbrella"
+       }
+      ],
+      "py": "yǔ dōu bèi dǎng zhù le shēn shàng gān gān de"
+     }
+    ],
+    [
+     "旁白",
+     "下雨天，我们也要打伞！",
+     "苗树",
+     {
+      "do": [
+       {
+        "id": "yy",
+        "act": "hold",
+        "what": "umbrella"
+       }
+      ]
+     }
+    ]
+   ],
+   "hot": [
+    {
+     "id": "um",
+     "line": [
+      "旁白",
+      "伞，会挡雨。",
+      {
+       "py": "sǎn huì dǎng yǔ"
+      }
+     ],
+     "do": [
+      {
+       "id": "um",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "yy",
+     "line": [
+      "圆圆",
+      "我也有一把伞！"
+     ],
+     "do": [
+      {
+       "id": "yy",
+       "act": "jump"
+      }
+     ]
+    },
+    {
+     "id": "tt",
+     "line": [
+      "团团",
+      "雨滴答，伞不怕！"
+     ],
+     "do": [
+      {
+       "id": "tt",
+       "act": "jump"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "play": {
+  "sprout": {
+   "t": "explore",
+   "intro": [
+    "圆圆",
+    "下雨了，点一点！"
+   ],
+   "need": 3,
+   "scene": {
+    "sky": "rain",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "rain",
+    "items": [
+     {
+      "art": "umbrella",
+      "x": 450,
+      "y": 560,
+      "s": 1.1,
+      "id": "a"
+     },
+     {
+      "art": "pavilion",
+      "x": 900,
+      "y": 620,
+      "s": 1,
+      "id": "b"
+     },
+     {
+      "art": "bamboo",
+      "x": 1250,
+      "y": 620,
+      "s": 1,
+      "id": "c"
+     },
+     {
+      "art": "cloud",
+      "x": 700,
+      "y": 150,
+      "s": 1,
+      "id": "e"
+     }
+    ]
+   },
+   "hot": [
+    {
+     "id": "a",
+     "line": [
+      "团团",
+      "一把伞！"
+     ],
+     "do": [
+      {
+       "id": "a",
+       "act": "shake"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "line": [
+      "旁白",
+      "亭子，能躲雨。"
+     ],
+     "do": [
+      {
+       "id": "b",
+       "act": "glow"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "line": [
+      "圆圆",
+      "竹子，做伞骨。"
+     ]
+    },
+    {
+     "id": "e",
+     "line": [
+      "旁白",
+      "云里的水，落下来。"
+     ],
+     "do": [
+      {
+       "id": "e",
+       "act": "bounce"
+      }
+     ]
+    }
+   ]
+  },
+  "seedling": [
+   {
+    "t": "drag",
+    "intro": [
+     "圆圆",
+     "下雨啦，给团团和圆圆撑上伞！",
+     {
+      "py": "xià yǔ la gěi tuán tuán hé yuán yuán chēng shàng sǎn"
+     }
+    ],
+    "done": [
+     "乌龟爷爷",
+     "云氏的伞，真好用！",
+     {
+      "py": "yún shì de sǎn zhēn hǎo yòng"
+     }
+    ],
+    "scene": {
+     "sky": "rain",
+     "mountains": "green",
+     "ground": "grass",
+     "weather": "rain",
+     "items": []
+    },
+    "targets": [
+     {
+      "id": "yy",
+      "art": "girl",
+      "x": 500,
+      "y": 650,
+      "s": 1.2
+     },
+     {
+      "id": "tt",
+      "art": "boy",
+      "x": 1100,
+      "y": 650,
+      "s": 1.2
+     }
+    ],
+    "pieces": [
+     {
+      "art": "umbrella",
+      "to": "yy",
+      "line": [
+       "圆圆",
+       "我有伞了，不怕雨。"
+      ]
+     },
+     {
+      "art": "umbrella",
+      "to": "tt",
+      "line": [
+       "团团",
+       "我也有伞，真好！",
+       {
+        "py": "wǒ yě yǒu sǎn zhēn hǎo"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "choose",
+    "qs": [
+     {
+      "q": [
+       "团团",
+       "雨伞，是什么样子的？"
+      ],
+      "opts": [
+       {
+        "art": "umbrella",
+        "ok": true
+       },
+       {
+        "art": "kite"
+       },
+       {
+        "art": "bowl"
+       }
+      ],
+      "after": [
+       "乌龟爷爷",
+       "撑开，就能挡雨。"
+      ]
+     }
+    ]
+   }
+  ],
+  "tree": {
+   "t": "choose",
+   "qs": [
+    {
+     "q": [
+      "圆圆",
+      "传说中，伞是谁发明的？",
+      {
+       "py": "chuán shuō zhōng sǎn shì shuí fā míng de"
+      }
+     ],
+     "opts": [
+      {
+       "text": "鲁班的妻子云氏",
+       "ok": true
+      },
+      {
+       "text": "孔融"
+      },
+      {
+       "text": "张衡"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "传说是鲁班的妻子云氏。",
+      {
+       "py": "chuán shuō shì lǔ bān de qī zǐ yún shì"
+      }
+     ]
+    },
+    {
+     "q": [
+      "团团",
+      "云氏最早，是用什么做的伞骨？",
+      {
+       "py": "yún shì zuì zǎo shì yòng shén me zuò de sǎn gǔ"
+      }
+     ],
+     "opts": [
+      {
+       "text": "竹条",
+       "ok": true
+      },
+      {
+       "text": "铁条"
+      },
+      {
+       "text": "塑料"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "竹条，又轻又有韧劲。"
+     ]
+    },
+    {
+     "q": [
+      "圆圆",
+      "鲁班是有名的什么人？",
+      {
+       "py": "lǔ bān shì yǒu míng de shén me rén"
+      }
+     ],
+     "opts": [
+      {
+       "text": "巧匠，会做木工",
+       "ok": true
+      },
+      {
+       "text": "画家"
+      },
+      {
+       "text": "诗人"
+      }
+     ],
+     "after": [
+      "乌龟爷爷",
+      "他是古代有名的巧匠。"
+     ]
+    }
+   ]
+  }
+ },
+ "why": {
+  "seedling": {
+   "q": [
+    "团团",
+    "伞为什么能挡雨？",
+    {
+     "py": "sǎn wèi shén me néng dǎng yǔ"
+    }
+   ],
+   "scene": {
+    "sky": "rain",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "rain",
+    "items": [
+     {
+      "art": "umbrella",
+      "x": 800,
+      "y": 540,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "伞面上的布，水过不去。"
+    ],
+    [
+     "乌龟爷爷",
+     "雨滴落在伞上，顺着伞面滑下去。",
+     {
+      "py": "yǔ dī luò zài sǎn shàng shùn zhe sǎn miàn huá xià qù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "伞下面，就是干干的。",
+     {
+      "py": "sǎn xià miàn jiù shì gàn gàn de"
+     }
+    ]
+   ]
+  },
+  "tree": {
+   "q": [
+    "圆圆",
+    "为什么伞面是圆圆弯弯的？",
+    {
+     "py": "wèi shén me sǎn miàn shì yuán yuán wān wān de"
+    }
+   ],
+   "scene": {
+    "sky": "rain",
+    "mountains": "green",
+    "ground": "grass",
+    "weather": "rain",
+    "items": [
+     {
+      "art": "umbrella",
+      "x": 800,
+      "y": 540,
+      "s": 1.3,
+      "id": "k"
+     },
+     {
+      "char": "yuanyuan",
+      "x": 1200,
+      "y": 660,
+      "s": 0.8,
+      "id": "yy"
+     }
+    ]
+   },
+   "lines": [
+    [
+     "乌龟爷爷",
+     "圆圆的伞面，能遮住更大的地方。",
+     {
+      "py": "yuán yuán de sǎn miàn néng zhē zhù gèng dà de dì fāng"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "弯弯的，雨滴落上去，会顺着伞边，流到地上去。",
+     {
+      "py": "wān wān de yǔ dī luò shàng qù huì shùn zhe sǎn biān liú dào dì shàng qù"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "伞骨能收起来，不用的时候，细细的一条，好带着走。",
+     {
+      "py": "sǎn gǔ néng shōu qǐ lái bù yòng de shí hòu xì xì de yī tiáo hǎo dài zhe zǒu"
+     }
+    ],
+    [
+     "乌龟爷爷",
+     "这是古人的好办法，到现在还在用。",
+     {
+      "py": "zhè shì gǔ rén de hǎo bàn fǎ dào xiàn zài hái zài yòng"
+     }
+    ]
+   ]
+  }
+ },
+ "hands": {
+  "line": [
+   "圆圆",
+   "下雨的时候，我们来听雨点的声音！"
+  ],
+  "text": "下雨天，在大人陪着下打着伞走一走，听雨点打在伞上的声音；回家后，在撑开的伞上洒一点水，看水珠滚下来。再收起伞，看它怎么一折一折变小。",
+  "safety": "雨天路滑，让孩子牵着大人的手；伞尖朝下，别对着人；伞的收放口会夹手，由大人帮忙；打雷时别撑伞在空旷的地方。"
+ },
+ "module": "story",
+ "group": "科学和发明"
+}
