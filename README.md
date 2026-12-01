@@ -2,7 +2,7 @@
 
 一个离线运行的安卓 App。二十四节气、传统节日、古诗、成语、故事和识字都放进了一座水墨小镇里，2 到 9 岁的孩子不识字也能自己点着听、自己玩。
 
-我做它是为了家里的两个孩子。**这个项目里，产品定义、需求拆解、内容把关和每一轮验收是我做的；代码、内容初稿、插图和配音流水线由 AI（Claude Code）完成。**从第一版设计文档到 1.8.2，用了 4 天，出了 13 个版本。
+我做它是为了家里的两个孩子。这个项目里，**产品定义、需求拆解、内容把关和每一轮验收是我做的；代码、内容初稿、插图和配音流水线由 AI（Claude Code）完成**。从第一版设计文档到 1.8.2，用了 4 天，出了 13 个版本。
 
 > *An offline Android app that teaches young children Chinese traditional culture (solar terms, festivals, classical poems, idioms, stories, characters) inside an ink-painting town. I owned the product: requirements, content review, acceptance testing and iteration decisions. Claude Code wrote the code, drafted the content and built the voice pipeline. 13 releases in 4 days.*
 
